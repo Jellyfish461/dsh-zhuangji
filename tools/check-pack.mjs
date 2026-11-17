@@ -15,7 +15,7 @@
  *      `x-display` 引用的 icon/locales 真实存在、permissions 结构合法。
  */
 
-import { execFileSync } from "node:child_process";
+import { execSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -54,11 +54,11 @@ const required = [
 let packed = [];
 try {
   // --json 的输出是一行 JSON；stderr 里可能有 pnpm 的提示，忽略
-  // 固定命令字符串（无外部输入）——避免 shell:true + args 的 DEP0190 警告
-  const out = execFileSync("npm pack --dry-run --json", {
+  // 固定命令字符串（无外部输入）跨平台交给 shell 解析；
+  // execFileSync 不会拆命令字符串，在 Linux CI 上会把整串当成可执行文件名。
+  const out = execSync("npm pack --dry-run --json", {
     cwd: PKG_DIR,
     encoding: "utf8",
-    shell: process.platform === "win32",
   });
   const parsed = JSON.parse(out.slice(out.indexOf("[")));
   packed = parsed[0]?.files?.map((f) => f.path.replace(/\\/g, "/")) ?? [];
