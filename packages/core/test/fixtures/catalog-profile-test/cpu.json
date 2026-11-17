@@ -1,0 +1,3070 @@
+{
+  "version": "profile-2026-10-19",
+  "updatedAt": "2026-10-19T13:07:21.313Z",
+  "parts": [
+    {
+      "id": "part-cpu-loongson-3a5000",
+      "category": "cpu",
+      "variantKey": "cpu:loongson:3a5000",
+      "brand": "龙芯",
+      "brandKey": "loongson",
+      "model": "龙芯 3A5000",
+      "modelKey": "3a5000",
+      "aliases": [
+        "3A5000",
+        "Loongson 3A5000",
+        "龙芯3A5000"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "FCBGA1712",
+        "cores": 4,
+        "threads": 4,
+        "baseClockGhz": 2.5,
+        "boostClockGhz": null,
+        "tdpW": 35,
+        "pl2W": null,
+        "hasIgpu": false,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "LoongArch（龙芯3号）"
+      },
+      "lifecycle": "current",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/cpu/index1381613.shtml",
+          "fetchedAt": "2026-10-13T16:20:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-10-13T16:20:00+08:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-5-5000-5600gt",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-5-5000-5600gt",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 5600GT",
+      "modelKey": "ryzen-5-5000-5600gt",
+      "aliases": [
+        "100-100001488BOX",
+        "AMD Ryzen™ 5 5600GT",
+        "Ryzen 5 5600GT",
+        "100100001488BOX",
+        "AMD Ryzen 5 5600GT"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 3.6,
+        "boostClockGhz": 4.6,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Cezanne"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/b9d94d66-3b82-42bc-ab7a-e2e14c2e94a7.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-5-9000-9600x",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-5-9000-9600x",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 9600X",
+      "modelKey": "ryzen-5-9000-9600x",
+      "aliases": [
+        "100-100001405WOF",
+        "AMD Ryzen™ 5 9600X",
+        "100100001405WOF",
+        "AMD Ryzen 5 9600X"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 3.9,
+        "boostClockGhz": 5.4,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Granite Ridge"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/cc0a0e08-bc25-4539-af92-952cced58623.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-7-5000-5700x3d",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-7-5000-5700x3d",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 7 5700X3D",
+      "modelKey": "ryzen-7-5000-5700x3d",
+      "aliases": [
+        "100-100001503WOF",
+        "AMD Ryzen™ 5 5700X3D",
+        "Ryzen 7 5700X3D",
+        "AMD Ryzen 7 5700X3D"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 3,
+        "boostClockGhz": 4.1,
+        "tdpW": 105,
+        "pl2W": 142,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Vermeer"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/e11970e8-4f2c-426d-872c-92c0f4160ec4.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-7-5000-5800xt",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-7-5000-5800xt",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 7 5800XT",
+      "modelKey": "ryzen-7-5000-5800xt",
+      "aliases": [
+        "100-100001582BOX",
+        "AMD Ryzen™ 7 5800XT",
+        "100100001582BOX",
+        "AMD Ryzen 7 5800XT"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 3.8,
+        "boostClockGhz": 4.8,
+        "tdpW": 105,
+        "pl2W": 142,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Vermeer"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/af8ed8d9-6678-4f1b-a6f1-1e0a75821f57.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-7-7000-7700x3d",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-7-7000-7700x3d",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 7 7700X3D",
+      "modelKey": "ryzen-7-7000-7700x3d",
+      "aliases": [
+        "100-100002235WOF",
+        "AMD Ryzen 7 7700X3D",
+        "100100002235WOF"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 4,
+        "boostClockGhz": 4.5,
+        "tdpW": 120,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raphael"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/24b3997b-1de2-42f5-a680-07818370a0da.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-7-9000-9700x",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-7-9000-9700x",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 7 9700X",
+      "modelKey": "ryzen-7-9000-9700x",
+      "aliases": [
+        "100-100001404WOF",
+        "9700X",
+        "AMD Ryzen™ 7 9700X",
+        "100100001404WOF",
+        "AMD Ryzen 7 9700X"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 3.8,
+        "boostClockGhz": 5.5,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Granite Ridge"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/09086e21-4979-41ba-a451-3f8bb1c9cc55.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-7-9000-9800x3d",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-7-9000-9800x3d",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 7 9800X3D",
+      "modelKey": "ryzen-7-9000-9800x3d",
+      "aliases": [
+        "100-1000001084WOF",
+        "AMD Ryzen 7 9800X3D",
+        "100-100001084WOF",
+        "100100001084WOF"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 4.7,
+        "boostClockGhz": 5.2,
+        "tdpW": 120,
+        "pl2W": 162,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Granite Ridge"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/7ab840c3-8c52-4ced-a65c-7b0922ca479e.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-9-5000-5900xt",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-9-5000-5900xt",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 9 5900XT",
+      "modelKey": "ryzen-9-5000-5900xt",
+      "aliases": [
+        "100-100001581WOF",
+        "AMD Ryzen™ 9 5900XT",
+        "AMD Ryzen 9 5900XT"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM4",
+        "cores": 16,
+        "threads": 32,
+        "baseClockGhz": 3.3,
+        "boostClockGhz": 4.8,
+        "tdpW": 105,
+        "pl2W": 142,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Vermeer"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/99464443-aee0-4b34-bb27-dc7e2594943c.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-9-9000-9950x3d",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-9-9000-9950x3d",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 9 9950X3D",
+      "modelKey": "ryzen-9-9000-9950x3d",
+      "aliases": [
+        "100-100000719WOF",
+        "Ryzen ™ 9 9950X 3D",
+        "100-000000719",
+        "AMD Ryzen 9 9950X3D"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 16,
+        "threads": 32,
+        "baseClockGhz": 4.3,
+        "boostClockGhz": 5.7,
+        "tdpW": 170,
+        "pl2W": 230,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Granite Ridge"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/cf33502b-5930-4faa-b387-835d0c65efc1.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i3-14000-14100",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i3-14000-14100",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i3 14100",
+      "modelKey": "core-i3-14000-14100",
+      "aliases": [
+        "BX8071514100",
+        "Intel Core i3 14100"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1700",
+        "cores": 4,
+        "threads": 8,
+        "baseClockGhz": 3.5,
+        "boostClockGhz": 4.7,
+        "tdpW": 60,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5",
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raptor Cove"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/6030a0b4-dc81-4bd6-bc2c-819e643f3a7d.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-5-200-245k",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-5-200-245k",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 5 245K",
+      "modelKey": "core-ultra-5-200-245k",
+      "aliases": [
+        "BX80768245K",
+        "Intel Core Ultra 5 245K"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 14,
+        "threads": 14,
+        "baseClockGhz": 4.2,
+        "boostClockGhz": 5.2,
+        "tdpW": 125,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Lion Cove / Skymont"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/7cbf59b4-fe0b-4941-8d69-51bb87d8fe51.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-7-200-265kf",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-7-200-265kf",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 7 265KF",
+      "modelKey": "core-ultra-7-200-265kf",
+      "aliases": [
+        "BX80768265KF",
+        "Intel Core Ultra 7 265KF"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 20,
+        "threads": 20,
+        "baseClockGhz": 3.9,
+        "boostClockGhz": 5.5,
+        "tdpW": 125,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Lion Cove / Skymont"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/f5b522d1-aeea-4809-ab0b-b57aec6ba58e.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-9-200-285k",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-9-200-285k",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 9 285K",
+      "modelKey": "core-ultra-9-200-285k",
+      "aliases": [
+        "BX80768285K",
+        "Intel® Core™ Ultra 9",
+        "Intel Core Ultra 9 285K"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 24,
+        "threads": 24,
+        "baseClockGhz": 3.7,
+        "boostClockGhz": 5.5,
+        "tdpW": 125,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Lion Cove / Skymont"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/e2cf2532-8c57-4ec2-96fb-4aaa846c8ca6.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i7-7000-7820x",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i7-7000-7820x",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i7 7820X",
+      "modelKey": "core-i7-7000-7820x",
+      "aliases": [
+        "CD8067303611000",
+        "Intel Core i7 7820X"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA2066",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 3.6,
+        "boostClockGhz": 4.5,
+        "tdpW": 140,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Skylake-X"
+      },
+      "lifecycle": "current",
+      "releaseYear": 20117,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/9ee32220-f378-49ac-bf96-d6e2477e2063.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-7-9000-9850x3d",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-7-9000-9850x3d",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 7 9850X3D",
+      "modelKey": "ryzen-7-9000-9850x3d",
+      "aliases": [
+        "100-100001973WOF",
+        "AMD Ryzen 7 9850X3D"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 4.7,
+        "boostClockGhz": 5.6,
+        "tdpW": 120,
+        "pl2W": 162,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Granite Ridge"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/e4a66aac-5c74-4833-958d-32719b9ad077.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-9-9000-9950x3d2",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-9-9000-9950x3d2",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 9 9950X3D2",
+      "modelKey": "ryzen-9-9000-9950x3d2",
+      "aliases": [
+        "100-100001978WOF",
+        "100-000001978",
+        "AMD Ryzen 9 9950X3D2 Dual Edition",
+        "AMD Ryzen 9 9950X3D2"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 16,
+        "threads": 32,
+        "baseClockGhz": 4.3,
+        "boostClockGhz": 5.6,
+        "tdpW": 200,
+        "pl2W": 270,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Granite Ridge"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/e88eb56d-8a6b-44d4-87c4-7846f12dbe0b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-5-200-250k-plus",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-5-200-250k-plus",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 5 250K Plus",
+      "modelKey": "core-ultra-5-200-250k-plus",
+      "aliases": [
+        "BX80768250K",
+        "Intel Core Ultra 5 250K Plus"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 18,
+        "threads": 18,
+        "baseClockGhz": 4.2,
+        "boostClockGhz": 5.3,
+        "tdpW": 125,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Lion Cove / Skymont"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/42bf3737-1201-40d1-bfd8-7bf606507deb.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-7-200-270k-plus",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-7-200-270k-plus",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 7 270K Plus",
+      "modelKey": "core-ultra-7-200-270k-plus",
+      "aliases": [
+        "BX80768270K",
+        "Intel Core Ultra 7 270K Plus"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 24,
+        "threads": 24,
+        "baseClockGhz": 3.7,
+        "boostClockGhz": 5.5,
+        "tdpW": 125,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Lion Cove / Skymont"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/9b2f142a-6a8f-46bd-a0aa-4b842a20fa18.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-5-7000-7500x3d",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-5-7000-7500x3d",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 7500X3D",
+      "modelKey": "ryzen-5-7000-7500x3d",
+      "aliases": [
+        "100-100001904WOF",
+        "1001000001904WOF",
+        "AMD Ryzen 5 7500X3D"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 4,
+        "boostClockGhz": 4.5,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raphael"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/3af33662-8d17-4e72-bdd9-200604b9db7b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-5-9000-9600",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-5-9000-9600",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 9600",
+      "modelKey": "ryzen-5-9000-9600",
+      "aliases": [
+        "100-100000718BOX",
+        "AMD Ryzen 5 9600"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 3.8,
+        "boostClockGhz": 5.2,
+        "tdpW": 65,
+        "pl2W": 0,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Granite Ridge"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/103ad632-4a9b-4126-9ed9-9d7ef4793060.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-9-9000-9900x3d",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-9-9000-9900x3d",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 9 9900X3D",
+      "modelKey": "ryzen-9-9000-9900x3d",
+      "aliases": [
+        "100-1000001368WOF",
+        "AMD-Ryzen-9-9900X3D",
+        "100-100001368WOF",
+        "AMD Ryzen 9 9900X3D"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 12,
+        "threads": 24,
+        "baseClockGhz": 4.4,
+        "boostClockGhz": 5.5,
+        "tdpW": 120,
+        "pl2W": 230,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Granite Ridge"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/8fcefb4e-6fa9-4b70-8fa7-5679a9e15e9c.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-threadripper-9000-9970x",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-threadripper-9000-9970x",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen Threadripper 9970X",
+      "modelKey": "ryzen-threadripper-9000-9970x",
+      "aliases": [
+        "Ryzen Threadripper 9970X",
+        "100-000001594WOF",
+        "100-100001594WOF",
+        "AMD Ryzen Threadripper 9970X"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "sTR5",
+        "cores": 32,
+        "threads": 64,
+        "baseClockGhz": 4,
+        "boostClockGhz": 5.4,
+        "tdpW": 350,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Shimada Peak"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/1e7fa8c2-6f78-4b98-8b92-33066f7734e2.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-threadripper-9000-9985wx",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-threadripper-9000-9985wx",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen Threadripper 9985WX",
+      "modelKey": "ryzen-threadripper-9000-9985wx",
+      "aliases": [
+        "AMD Ryzen Threadripper PRO 9985WX",
+        "100-100000722WOF",
+        "AMD Ryzen Threadripper 9985WX"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "sTR5",
+        "cores": 64,
+        "threads": 128,
+        "baseClockGhz": 3.2,
+        "boostClockGhz": 5.4,
+        "tdpW": 350,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Shimada Peak"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/0991a38e-8dca-4222-b693-acffcb1a4a0a.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-threadripper-pro-9000-9945wx",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-threadripper-pro-9000-9945wx",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen Threadripper PRO 9945WX",
+      "modelKey": "ryzen-threadripper-pro-9000-9945wx",
+      "aliases": [
+        "Ryzen Threadripper PRO 9945WX",
+        "AMD Ryzen Threadripper PRO 9945WX"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "sTR5",
+        "cores": 12,
+        "threads": 24,
+        "baseClockGhz": 4.7,
+        "boostClockGhz": 5.4,
+        "tdpW": 350,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Shimada Peak"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/2c739528-49a0-4e78-8046-993ae71f3167.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-threadripper-pro-9000-9965wx",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-threadripper-pro-9000-9965wx",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen Threadripper PRO 9965WX",
+      "modelKey": "ryzen-threadripper-pro-9000-9965wx",
+      "aliases": [
+        "Ryzen Threadripper PRO 9965WX",
+        "100-100000724WOF",
+        "AMD Ryzen Threadripper PRO 9965WX"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "sTR5",
+        "cores": 24,
+        "threads": 48,
+        "baseClockGhz": 4.2,
+        "boostClockGhz": 5.4,
+        "tdpW": 350,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Shimada Peak"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/b5cbaa67-8991-4ab6-9a7c-8fbcb1609861.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-threadripper-pro-9000-9995wx",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-threadripper-pro-9000-9995wx",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen Threadripper PRO 9995WX",
+      "modelKey": "ryzen-threadripper-pro-9000-9995wx",
+      "aliases": [
+        "AMD Ryzen Threadripper PRO 9995WX",
+        "100-100001361WOF"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "sTR5",
+        "cores": 96,
+        "threads": 192,
+        "baseClockGhz": 2.5,
+        "boostClockGhz": 5.4,
+        "tdpW": 350,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Shimada Peak"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/7c436acd-e411-40a5-9c9d-3c668029996e.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-threadripper-9000-9955wx",
+      "category": "cpu",
+      "variantKey": "cpu:amd:threadripper-9000-9955wx",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen Threadripper PRO 9955WX",
+      "modelKey": "threadripper-9000-9955wx",
+      "aliases": [
+        "Ryzen Threadripper PRO 9955WX",
+        "100-100000725WOF",
+        "AMD Ryzen Threadripper PRO 9955WX"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "sTR5",
+        "cores": 16,
+        "threads": 32,
+        "baseClockGhz": 4.5,
+        "boostClockGhz": 5.4,
+        "tdpW": 350,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Shimada Peak"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/a1839f54-8d05-4b94-b1ab-6dcc43705dcd.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-threadripper-9000-9960x",
+      "category": "cpu",
+      "variantKey": "cpu:amd:threadripper-9000-9960x",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen Threadripper 9960X",
+      "modelKey": "threadripper-9000-9960x",
+      "aliases": [
+        "100-100001595WOF",
+        "100-000001595WOF",
+        "AMD Ryzen Threadripper 9960X"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "sTR5",
+        "cores": 24,
+        "threads": 48,
+        "baseClockGhz": 4.2,
+        "boostClockGhz": 5.4,
+        "tdpW": 350,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Shimada Peak"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/609f5722-7ed9-4e97-b65e-34b6af535107.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-threadripper-9000-9975wx",
+      "category": "cpu",
+      "variantKey": "cpu:amd:threadripper-9000-9975wx",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen Threadripper PRO 9975WX",
+      "modelKey": "threadripper-9000-9975wx",
+      "aliases": [
+        "Ryzen Threadripper PRO 9975WX",
+        "100-100000723WOF",
+        "AMD Ryzen Threadripper PRO 9975WX"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "sTR5",
+        "cores": 32,
+        "threads": 64,
+        "baseClockGhz": 4,
+        "boostClockGhz": 5.4,
+        "tdpW": 350,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Shimada Peak"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/e36d7473-1150-4097-a96b-3dfd5837ce75.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-threadripper-9000-9980x",
+      "category": "cpu",
+      "variantKey": "cpu:amd:threadripper-9000-9980x",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen Threadripper 9980X",
+      "modelKey": "threadripper-9000-9980x",
+      "aliases": [
+        "AMD Ryzen Threadripper 9980X",
+        "100-000001593WOF",
+        "100-100001593WOF"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "sTR5",
+        "cores": 64,
+        "threads": 128,
+        "baseClockGhz": 3.2,
+        "boostClockGhz": 5.4,
+        "tdpW": 350,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Shimada Peak"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/007a5a23-1e12-45b7-90d0-565b80876539.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-5-200-225",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-5-200-225",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 5 225",
+      "modelKey": "core-ultra-5-200-225",
+      "aliases": [
+        "BX80768225",
+        "Intel Core Ultra 5 225"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 10,
+        "threads": 10,
+        "baseClockGhz": 3.3,
+        "boostClockGhz": 4.9,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Arrow Lake-S"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/cbbbe76c-fdcf-49bf-8aa9-f04962e659f3.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-5-200-225f",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-5-200-225f",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 5 225F",
+      "modelKey": "core-ultra-5-200-225f",
+      "aliases": [
+        "BX80768225F",
+        "Intel Core Ultra 5 225F"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 10,
+        "threads": 10,
+        "baseClockGhz": 3.3,
+        "boostClockGhz": 4.9,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Lion Cove / Skymont"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/2a6bfb8f-72ee-4a6b-9f03-a6b92c6893b5.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-5-200-235",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-5-200-235",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 5 235",
+      "modelKey": "core-ultra-5-200-235",
+      "aliases": [
+        "BX80768235",
+        "Intel Core Ultra 5 235"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 14,
+        "threads": 14,
+        "baseClockGhz": 3.4,
+        "boostClockGhz": 5,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Arrow Lake-S"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/6d3271f1-8116-48cc-906b-f0faa1f6313d.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-7-200-265",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-7-200-265",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 7 265",
+      "modelKey": "core-ultra-7-200-265",
+      "aliases": [
+        "BX80768265",
+        "Intel Core Ultra 7 265"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 20,
+        "threads": 20,
+        "baseClockGhz": 2.4,
+        "boostClockGhz": 5.3,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Lion Cove"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/954f813a-ea12-440d-9159-854a65bcbde3.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-7-200-265f",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-7-200-265f",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 7 265F",
+      "modelKey": "core-ultra-7-200-265f",
+      "aliases": [
+        "BX80768265F",
+        "BX80768265F dup",
+        "Intel Core Ultra 7 265F"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 20,
+        "threads": 20,
+        "baseClockGhz": 2.4,
+        "boostClockGhz": 5.3,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Arrow Lake-S"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/894887e4-ef92-4a69-a9c0-757340b8f6e6.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-9-200-285",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-9-200-285",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 9 285",
+      "modelKey": "core-ultra-9-200-285",
+      "aliases": [
+        "BX80768285",
+        "Intel Core Ultra 9 285"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 24,
+        "threads": 24,
+        "baseClockGhz": 2.5,
+        "boostClockGhz": 5.6,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Lion Cove / Skymont"
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/d71a770f-6ff6-4174-97c8-d7995a70e339.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-amd-ryzen-5-8000-8500g",
+      "category": "cpu",
+      "variantKey": "cpu:amd:amd-ryzen-5-8000-8500g",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 8500G",
+      "modelKey": "amd-ryzen-5-8000-8500g",
+      "aliases": [
+        "100-100000931BOX",
+        "AMD Ryzen™ 5 8500G",
+        "Ryzen 5 8500G",
+        "100100000931BOX",
+        "AMD Ryzen 5 8500G"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 4.1,
+        "boostClockGhz": 5,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Phoenix"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/5b3f1331-be66-43b0-b094-ac032d946b0c.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-amd-ryzen-9-9000-9950x",
+      "category": "cpu",
+      "variantKey": "cpu:amd:amd-ryzen-9-9000-9950x",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 9 9950X",
+      "modelKey": "amd-ryzen-9-9000-9950x",
+      "aliases": [
+        "100-100001277WOF",
+        "AMD Ryzen™ 9 9950X",
+        "AMD Ryzen 9 9950X"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 16,
+        "threads": 32,
+        "baseClockGhz": 4.3,
+        "boostClockGhz": 5.7,
+        "tdpW": 170,
+        "pl2W": 230,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Granite Ridge"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/ee2ac384-a2d9-4324-88af-d4765e604bcf.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-epyc-4000-4464p",
+      "category": "cpu",
+      "variantKey": "cpu:amd:epyc-4000-4464p",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD EPYC 4464P",
+      "modelKey": "epyc-4000-4464p",
+      "aliases": [
+        "100-100001478WOF",
+        "AMD EPYC 4464P"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 12,
+        "threads": 24,
+        "baseClockGhz": 3.7,
+        "boostClockGhz": 5.4,
+        "tdpW": 65,
+        "pl2W": 0,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raphael"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/616b97e2-782a-4a0c-80cf-f8b56a9cf18b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-epyc-4000-4484px",
+      "category": "cpu",
+      "variantKey": "cpu:amd:epyc-4000-4484px",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD EPYC 4484PX OEM/Tray",
+      "modelKey": "epyc-4000-4484px",
+      "aliases": [
+        "100-100001482WOF",
+        "AMD EPYC 4484PX OEM/Tray"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 12,
+        "threads": 24,
+        "baseClockGhz": 4.4,
+        "boostClockGhz": 5.6,
+        "tdpW": 120,
+        "pl2W": 162,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raphael"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/c0c9ae6f-6eac-4740-8b6c-06db912c1ff8.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-epyc-4000-4584px",
+      "category": "cpu",
+      "variantKey": "cpu:amd:epyc-4000-4584px",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD EPYC 4584PX",
+      "modelKey": "epyc-4000-4584px",
+      "aliases": [
+        "100-100001481WOF",
+        "100-000001481",
+        "AMD EPYC 4584PX"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 16,
+        "threads": 32,
+        "baseClockGhz": 4.2,
+        "boostClockGhz": 5.7,
+        "tdpW": 120,
+        "pl2W": 162,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raphael"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/15164378-8aa4-48d3-970d-c832589ac734.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-epyc-4004-4244p",
+      "category": "cpu",
+      "variantKey": "cpu:amd:epyc-4004-4244p",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD EPYC 4244P",
+      "modelKey": "epyc-4004-4244p",
+      "aliases": [
+        "100-100001480WOF",
+        "AMD EPYC 4244P"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 3.8,
+        "boostClockGhz": 5.1,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raphael"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/c2d5377e-bf6e-42e7-a19e-87a8df32dac5.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-epyc-4004-4344p",
+      "category": "cpu",
+      "variantKey": "cpu:amd:epyc-4004-4344p",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD EPYC 4344P",
+      "modelKey": "epyc-4004-4344p",
+      "aliases": [
+        "100-100001479WOF",
+        "4344P",
+        "AMD EPYC 4344P"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 3.8,
+        "boostClockGhz": 5.3,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raphael"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/0a10243d-8440-4921-8e3f-cf459674effb.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-epyc-4004-4364p",
+      "category": "cpu",
+      "variantKey": "cpu:amd:epyc-4004-4364p",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD EPYC 4364P",
+      "modelKey": "epyc-4004-4364p",
+      "aliases": [
+        "100-100001477WOF",
+        "4364P",
+        "AMD EPYC 4364P"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 4.5,
+        "boostClockGhz": 5.4,
+        "tdpW": 105,
+        "pl2W": 142,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raphael"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/c315b361-a062-410e-9108-de12a2e800d0.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-epyc-4564p-4564p",
+      "category": "cpu",
+      "variantKey": "cpu:amd:epyc-4564p-4564p",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD EPYC 4564P",
+      "modelKey": "epyc-4564p-4564p",
+      "aliases": [
+        "100-100001476WOF",
+        "100-000000790",
+        "AMD EPYC 4564P"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 16,
+        "threads": 32,
+        "baseClockGhz": 4.5,
+        "boostClockGhz": 5.7,
+        "tdpW": 170,
+        "pl2W": 230,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raphael"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/48e1de64-e4a3-484b-8de6-edc06c83df06.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-5-5000-5500gt",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-5-5000-5500gt",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 5500GT",
+      "modelKey": "ryzen-5-5000-5500gt",
+      "aliases": [
+        "100-100001489BOX",
+        "AMD Ryzen™ 5 5500GT",
+        "Ryzen 5 5500GT",
+        "AMD Ryzen 5 5500GT"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 3.6,
+        "boostClockGhz": 4.4,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Cezanne"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/d0a9a88a-e191-44de-8678-ad32c2d2e4bb.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-5-5000-5600t",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-5-5000-5600t",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 5600T OEM/Tray",
+      "modelKey": "ryzen-5-5000-5600t",
+      "aliases": [
+        "100-000001584",
+        "AMD Ryzen 5 5600T OEM/Tray"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 3.5,
+        "boostClockGhz": 4.5,
+        "tdpW": 65,
+        "pl2W": 0,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Vermeer"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/576892a0-c32b-4fc1-b85a-d09ae7c77824.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-5-5000-5600xt",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-5-5000-5600xt",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 5600XT",
+      "modelKey": "ryzen-5-5000-5600xt",
+      "aliases": [
+        "100-100001585BOX",
+        "10861342",
+        "AMD Ryzen 5 5600XT"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 3.7,
+        "boostClockGhz": 4.7,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Vermeer"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/6e0c030f-3100-4cce-a94c-b0120527114e.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-5-7000-7600x3d",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-5-7000-7600x3d",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 7600X3D",
+      "modelKey": "ryzen-5-7000-7600x3d",
+      "aliases": [
+        "100-000001721",
+        "AMD Ryzen 5 7600X3D"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 4.1,
+        "boostClockGhz": 4.7,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raphael"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/850de815-7c76-48e5-8097-a009109be14b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-5-8000-8400f",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-5-8000-8400f",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 8400F",
+      "modelKey": "ryzen-5-8000-8400f",
+      "aliases": [
+        "100-100001591BOX",
+        "Ryzen™ 5 8400F",
+        "AMD Ryzen™ 5 8400F",
+        "AMD Ryzen 5 8400F"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 4.2,
+        "boostClockGhz": 4.7,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Phoenix"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/b7d6999e-97a3-4ca1-b9d4-f266e4d60135.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-5-8000-8600g",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-5-8000-8600g",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 8600G",
+      "modelKey": "ryzen-5-8000-8600g",
+      "aliases": [
+        "100-100001237BOX",
+        "AMD Ryzen™ 5 8600G",
+        "Ryzen 5 8600G",
+        "100100001237BOX",
+        "AMD Ryzen 5 8600G"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 4.3,
+        "boostClockGhz": 5,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Phoenix"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/ac833b07-53eb-4d59-8be5-bcd20ad26e79.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-7-8000-8700f",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-7-8000-8700f",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 7 8700F",
+      "modelKey": "ryzen-7-8000-8700f",
+      "aliases": [
+        "100-100001590BOX",
+        "AMD Ryzen™ 7 8700F",
+        "AMD Ryzen 7 8700F"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 4.1,
+        "boostClockGhz": 5,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Phoenix"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/38cf0049-8c6a-417d-afd5-292d384ca632.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-7-8000-8700g",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-7-8000-8700g",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 7 8700G",
+      "modelKey": "ryzen-7-8000-8700g",
+      "aliases": [
+        "100-100001236BOX",
+        "AMD Ryzen™ 7 8700G",
+        "Ryzen 7 8700G",
+        "AMD Ryzen 7 8700G"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 4.2,
+        "boostClockGhz": 5.1,
+        "tdpW": 65,
+        "pl2W": 88,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Phoenix"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/fe3d12e9-87eb-4701-8579-5c29d61437c6.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-ryzen-9-9000-9900x",
+      "category": "cpu",
+      "variantKey": "cpu:amd:ryzen-9-9000-9900x",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 9 9900X",
+      "modelKey": "ryzen-9-9000-9900x",
+      "aliases": [
+        "100-100000662WOF",
+        "AMD Ryzen™ 9 9900X",
+        "AMD Ryzen 9 9900X"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 12,
+        "threads": 24,
+        "baseClockGhz": 4.4,
+        "boostClockGhz": 5.6,
+        "tdpW": 120,
+        "pl2W": 162,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Granite Ridge"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/b6f5b046-0856-4ef3-9689-5d75ddc92608.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i3-14000-14100f",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i3-14000-14100f",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i3 14100F",
+      "modelKey": "core-i3-14000-14100f",
+      "aliases": [
+        "BX8071514100F",
+        "14100F",
+        "Intel Core i3 14100F"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1700",
+        "cores": 4,
+        "threads": 8,
+        "baseClockGhz": 3.5,
+        "boostClockGhz": 4.7,
+        "tdpW": 58,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5",
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raptor Cove"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/9f7d0407-954b-492f-86cf-20f0c0150aed.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i5-14000-14400",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i5-14000-14400",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i5 14400",
+      "modelKey": "core-i5-14000-14400",
+      "aliases": [
+        "BX8071514400",
+        "14400",
+        "Intel Core i5 14400"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1700",
+        "cores": 10,
+        "threads": 16,
+        "baseClockGhz": 2.5,
+        "boostClockGhz": 4.7,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5",
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raptor Cove / Gracemont"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/af402682-92b0-4c17-9228-19b9b5c6dcdd.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i5-14000-14400f",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i5-14000-14400f",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i5 14400F",
+      "modelKey": "core-i5-14000-14400f",
+      "aliases": [
+        "BX8071514400F",
+        "14400F",
+        "Intel Core i5 14400F"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1700",
+        "cores": 10,
+        "threads": 16,
+        "baseClockGhz": 2.5,
+        "boostClockGhz": 4.7,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5",
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raptor Cove / Gracemont"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/0240f7db-68e5-4aac-9438-41d2f12ec15a.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i5-14000-14500",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i5-14000-14500",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i5 14500",
+      "modelKey": "core-i5-14000-14500",
+      "aliases": [
+        "BX8071514500",
+        "14500",
+        "Intel Core i5 14500"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1700",
+        "cores": 14,
+        "threads": 20,
+        "baseClockGhz": 2.6,
+        "boostClockGhz": 5,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5",
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raptor Cove / Gracemont"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/e53fd77d-8083-4243-8739-a8ec2311b25a.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i5-14000-14500t",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i5-14000-14500t",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i5 14500T OEM/Tray",
+      "modelKey": "core-i5-14000-14500t",
+      "aliases": [
+        "CM8071505092904",
+        "Intel Core i5 14500T OEM/Tray"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1700",
+        "cores": 14,
+        "threads": 20,
+        "baseClockGhz": 1.7,
+        "boostClockGhz": 4.8,
+        "tdpW": 35,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5",
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raptor Cove + Gracemont"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/0ce6ea21-ea60-41c8-807f-d284a2e98b08.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i7-14000-14700",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i7-14000-14700",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i7 14700",
+      "modelKey": "core-i7-14000-14700",
+      "aliases": [
+        "BX8071514700",
+        "14700",
+        "Intel Core i7 14700"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1700",
+        "cores": 20,
+        "threads": 28,
+        "baseClockGhz": 2.1,
+        "boostClockGhz": 5.4,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5",
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raptor Lake Refresh"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/4c755ff5-c35b-433b-a2fb-66e65d2ac68e.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i7-14000-14700f",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i7-14000-14700f",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i7 14700F",
+      "modelKey": "core-i7-14000-14700f",
+      "aliases": [
+        "BX8071514700F",
+        "Intel Core i7 14700F"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1700",
+        "cores": 20,
+        "threads": 28,
+        "baseClockGhz": 2.1,
+        "boostClockGhz": 5.4,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5",
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raptor Cove / Gracemont"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/c2900762-11b6-49bc-a728-566b56db3638.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i9-14000-14900",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i9-14000-14900",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i9 14900",
+      "modelKey": "core-i9-14000-14900",
+      "aliases": [
+        "BX8071514900",
+        "Intel Core i9 14900"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1700",
+        "cores": 24,
+        "threads": 32,
+        "baseClockGhz": 2,
+        "boostClockGhz": 5.8,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5",
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raptor Cove"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/163d1e0a-ea5a-45d7-8c43-eaff7e78107b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i9-14000-14900f",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i9-14000-14900f",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i9 14900F",
+      "modelKey": "core-i9-14000-14900f",
+      "aliases": [
+        "BX8071514900F",
+        "Intel Core i9 14900F"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1700",
+        "cores": 24,
+        "threads": 32,
+        "baseClockGhz": 2,
+        "boostClockGhz": 5.8,
+        "tdpW": 65,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5",
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raptor Cove / Gracemont"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/1292d93d-417f-4ec6-b84f-21be2d85b2b2.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-i9-14000-14900ks",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-i9-14000-14900ks",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core i9-14900KS",
+      "modelKey": "core-i9-14000-14900ks",
+      "aliases": [
+        "BX8071514900KS",
+        "735858548748",
+        "Intel Core i9-14900KS"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1700",
+        "cores": 24,
+        "threads": 32,
+        "baseClockGhz": 3.2,
+        "boostClockGhz": 5.7,
+        "tdpW": 150,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5",
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Raptor Cove / Gracemont"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/80eb4799-e845-4499-b4d2-6fdc253d9a48.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-5-200-245kf",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-5-200-245kf",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Intel Core Ultra 5 245KF",
+      "modelKey": "core-ultra-5-200-245kf",
+      "aliases": [
+        "BX80768245KF",
+        "Intel Core Ultra 5 245KF"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 14,
+        "threads": 14,
+        "baseClockGhz": 4.2,
+        "boostClockGhz": 5.2,
+        "tdpW": 125,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Lion Cove / Skymont"
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/6ac6af9c-ce11-4466-bdc2-781547645907.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-amd-ryzen-5",
+      "category": "cpu",
+      "variantKey": "cpu:amd:amd-ryzen-5",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 5 3600XT 3.8 GHz 6-Core AM4",
+      "modelKey": "amd-ryzen-5",
+      "aliases": [
+        "100-100000281BOX",
+        "AMD Ryzen 5 3600XT",
+        "AMD Ryzen 5 3600XT 3.8 GHz 6-Core AM4"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGhz": 3.8,
+        "boostClockGhz": 4.5,
+        "tdpW": 95,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Matisse"
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/9f192a62-7a9d-4fb1-8e2c-9e3b6c8610f2.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cpu-amd-amd-ryzen-7",
+      "category": "cpu",
+      "variantKey": "cpu:amd:amd-ryzen-7",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "AMD Ryzen 7 1800X 3.6 GHz 8-Core AM4 OEM/Tray",
+      "modelKey": "amd-ryzen-7",
+      "aliases": [
+        "YD180XBCM88AE",
+        "AMD Ryzen 7 1800X 3.6 GHz 8-Core AM4 OEM/Tray"
+      ],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 3.6,
+        "boostClockGhz": 4,
+        "tdpW": 95,
+        "pl2W": null,
+        "hasIgpu": true,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "maxMemoryMts": null,
+        "pcieVersion": null,
+        "pcieLanes": null,
+        "generation": "Summit Ridge"
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPU/50d672fd-cb38-42d1-9b4f-4e5de11d2065.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    }
+  ]
+}

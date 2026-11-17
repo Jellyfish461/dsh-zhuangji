@@ -1,0 +1,267 @@
+{
+  "version": "profile-2026-10-19",
+  "updatedAt": "2026-10-19T13:07:21.313Z",
+  "parts": [
+    {
+      "id": "part-cooler-thermalright-peerless-assassin-120-digital",
+      "category": "cooler",
+      "variantKey": "cooler:thermalright:peerless-assassin-120-digital",
+      "brand": "Thermalright",
+      "brandKey": "thermalright",
+      "model": "Thermalright Peerless Assassin 120 Digital 88.89 CFM Air 162mm White",
+      "modelKey": "peerless-assassin-120-digital",
+      "aliases": [
+        "Peerless Assassin 120 Digital WHITE",
+        "Thermalright Peerless Assassin 120 Digital 88.89 CFM Air 162mm White"
+      ],
+      "specs": {
+        "kind": "cooler",
+        "type": "air",
+        "tdpRatingW": null,
+        "heightMm": 162,
+        "radiatorSizeMm": null,
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1150",
+          "LGA1151",
+          "LGA1155",
+          "LGA1156",
+          "LGA1200",
+          "LGA1700",
+          "LGA1851"
+        ],
+        "noiseDb": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPUCooler/89543a27-3701-4362-9c43-cdb5ff5b90b9.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cooler-deepcool-ak620-zero-dark",
+      "category": "cooler",
+      "variantKey": "cooler:deepcool:ak620-zero-dark",
+      "brand": "DeepCool",
+      "brandKey": "deepcool",
+      "model": "Deepcool AK620 ZERO DARK",
+      "modelKey": "ak620-zero-dark",
+      "aliases": [
+        "RAK620BKNNMTG1",
+        "Deepcool AK620 ZERO DARK"
+      ],
+      "specs": {
+        "kind": "cooler",
+        "type": "air",
+        "tdpRatingW": null,
+        "heightMm": null,
+        "radiatorSizeMm": null,
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1150",
+          "LGA1151",
+          "LGA1155",
+          "LGA1200",
+          "LGA1700",
+          "LGA2011",
+          "LGA2066"
+        ],
+        "noiseDb": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPUCooler/9c2e2c15-5db4-485d-bc25-39d4738974f8.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cooler-be-quiet-dark-rock-pro",
+      "category": "cooler",
+      "variantKey": "cooler:be-quiet:dark-rock-pro",
+      "brand": "be quiet!",
+      "brandKey": "be-quiet",
+      "model": "bequiet! DARK ROCK PRO 6 Air Cooler",
+      "modelKey": "dark-rock-pro",
+      "aliases": [
+        "BK048",
+        "bequiet! DARK ROCK PRO 6 Air Cooler"
+      ],
+      "specs": {
+        "kind": "cooler",
+        "type": "air",
+        "tdpRatingW": null,
+        "heightMm": 169,
+        "radiatorSizeMm": null,
+        "supportedSockets": [
+          "AM5",
+          "LGA1851",
+          "LGA1700",
+          "LGA1200",
+          "LGA1151",
+          "LGA1150",
+          "LGA1155",
+          "AM4"
+        ],
+        "noiseDb": 20
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPUCooler/4b8b25e9-7f30-47e7-87b3-554c04e98936.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cooler-noctua-nl-lc1",
+      "category": "cooler",
+      "variantKey": "cooler:noctua:nl-lc1",
+      "brand": "Noctua",
+      "brandKey": "noctua",
+      "model": "Noctua NL-LC1-42 AIO 420mm",
+      "modelKey": "nl-lc1",
+      "aliases": [
+        "Noctua NL-LC1-42 AIO 420mm"
+      ],
+      "specs": {
+        "kind": "cooler",
+        "type": "aio",
+        "tdpRatingW": null,
+        "heightMm": 70,
+        "radiatorSizeMm": 420,
+        "supportedSockets": [
+          "AM5",
+          "AM4",
+          "LGA1954",
+          "LGA1851",
+          "LGA1700"
+        ],
+        "noiseDb": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPUCooler/45e6088f-1d70-47eb-ae9e-58a4ee5ab1aa.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cooler-valkyrie-dragonfang-black",
+      "category": "cooler",
+      "variantKey": "cooler:valkyrie:dragonfang-black",
+      "brand": "Valkyrie",
+      "brandKey": "valkyrie",
+      "model": "Valkyrie DRAGONFANG 80 CFM Water 360mm Black",
+      "modelKey": "dragonfang-black",
+      "aliases": [
+        "VK-GL360-BLACK",
+        "Valkyrie DRAGONFANG 80 CFM Water 360mm Black"
+      ],
+      "specs": {
+        "kind": "cooler",
+        "type": "aio",
+        "tdpRatingW": null,
+        "heightMm": null,
+        "radiatorSizeMm": 360,
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1150",
+          "LGA1151",
+          "LGA1155",
+          "LGA1156",
+          "LGA1200",
+          "LGA1700",
+          "LGA1851",
+          "LGA2011",
+          "LGA2066"
+        ],
+        "noiseDb": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPUCooler/092a7211-14e1-4431-80ae-a383459dab78.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-cooler-corsair-icue-link-titan-rx-rgb-lcd",
+      "category": "cooler",
+      "variantKey": "cooler:corsair:icue-link-titan-rx-rgb-lcd",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair iCUE LINK TITAN 360 RX Water 360mm LCD Black",
+      "modelKey": "icue-link-titan-rx-rgb-lcd",
+      "aliases": [
+        "CW-9061023-WW",
+        "Corsair iCUE LINK TITAN 360 RX Water 360mm LCD Black"
+      ],
+      "specs": {
+        "kind": "cooler",
+        "type": "aio",
+        "tdpRatingW": null,
+        "heightMm": 73,
+        "radiatorSizeMm": 360,
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700",
+          "LGA1851"
+        ],
+        "noiseDb": 23
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/CPUCooler/3ea9a8ff-d710-4014-8db0-ec4d9373bf43.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    }
+  ]
+}

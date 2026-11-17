@@ -1,0 +1,117 @@
+{
+  "id": "synthetic-broken-02-real",
+  "_note": "真实库可用的违规配置（T-4.4 重跑用）。fixtures/catalog/minimal-01.json 的 partId 体系与真实库不同（实测 0/10 通用），故另造一份。期望：H 级 5 条 + S 级 1 条。",
+  "_expectedViolations": [
+    {
+      "ruleId": "cpu.mb.socket-match",
+      "severity": "error",
+      "reason": "Intel LGA1700 CPU 配 AM5 主板"
+    },
+    {
+      "ruleId": "mem.type-match-mb",
+      "severity": "error",
+      "reason": "DDR4 内存配 DDR5 主板"
+    },
+    {
+      "ruleId": "gpu.case.length",
+      "severity": "error",
+      "reason": "显卡 358mm 超机箱限长 297mm"
+    },
+    {
+      "ruleId": "psu.wattage-adequate",
+      "severity": "error",
+      "reason": "450W 电源对 60W+320W 不足"
+    },
+    {
+      "ruleId": "cooler.case-height",
+      "severity": "error",
+      "reason": "风冷 169mm 超机箱限高 158mm"
+    },
+    {
+      "ruleId": "mem.single-channel-warning",
+      "severity": "warning",
+      "reason": "单条 16GB 内存运行在单通道（R5 要求 kitCount=1 且 ≥16GB）"
+    }
+  ],
+  "items": [
+    {
+      "category": "cpu",
+      "quantity": 1,
+      "partId": "part-cpu-intel-core-i3-14000-14100",
+      "rawText": "Intel Core i3 14100",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "motherboard",
+      "quantity": 1,
+      "partId": "part-motherboard-asrock-a620",
+      "rawText": "ASRock A620 M-HDV/M.2+ AM5 DDR5 Micro ATX",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "memory",
+      "quantity": 1,
+      "partId": "part-memory-adata-xpg-3200-cl16-ddr4-3200-16g-kit1",
+      "rawText": "ADATA XPG GAMMIX D45 Black DDR4-3200 CL16 16GB (1x16GB)",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "gpu",
+      "quantity": 1,
+      "partId": "part-gpu-asus-geforce-rtx-4080-asus-16g",
+      "rawText": "Asus ROG STRIX GAMING GeForce RTX 4080 16GB GDDR6X White",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "case",
+      "quantity": 1,
+      "partId": "part-case-aerocool-trinity",
+      "rawText": "Aerocool Trinity Mini V2 MicroATX Mini Tower",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "psu",
+      "quantity": 1,
+      "partId": "part-psu-adata-xpg-450w-bronze-450w",
+      "rawText": "ADATA XPG PYLON Black 450W Non-Modular 80+ Bronze Certified ATX",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "cooler",
+      "quantity": 1,
+      "partId": "part-cooler-be-quiet-dark-rock-pro",
+      "rawText": "bequiet! DARK ROCK PRO 6 Air Cooler",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    }
+  ],
+  "knownTotalCents": null,
+  "totalIsComplete": false,
+  "budgetStatus": "unknown",
+  "origin": {
+    "kind": "userText",
+    "rawText": "synthetic-broken-02-real",
+    "label": null
+  },
+  "createdAt": "2026-10-14T12:00:00+08:00"
+}

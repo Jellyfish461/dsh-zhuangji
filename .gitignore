@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.pnpm-store/
+.DS_Store
+Thumbs.db
+
+tmp/
+tools/.cache/
+packages/core/data/catalog-full/

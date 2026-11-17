@@ -1,0 +1,709 @@
+{
+  "version": "profile-2026-10-19",
+  "updatedAt": "2026-10-19T13:07:21.313Z",
+  "parts": [
+    {
+      "id": "part-memory-kingston-fury-beast-6000-cl30-ddr5-6000-32g-kit2",
+      "category": "memory",
+      "variantKey": "memory:kingston:fury-beast-6000-cl30:ddr5-6000-32g-kit2",
+      "brand": "Kingston",
+      "brandKey": "kingston",
+      "model": "Kingston FURY Beast RGB Black DDR5-6000 CL30 32GB (2x16GB)",
+      "modelKey": "fury-beast-6000-cl30",
+      "aliases": [
+        "KF560C30BBAK2-32",
+        "Kingston FURY Beast RGB Black DDR5-6000 CL30 32GB (2x16GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR5",
+        "totalCapacityGb": 32,
+        "kitCount": 2,
+        "perStickGb": 16,
+        "speedMts": 6000,
+        "casLatency": 30,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": true
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/044f0d87-2fbc-49c4-ba90-b34c8bb1b9c7.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-kingston-fury-beast-6000-cl40-ddr5-6000-32g-kit1",
+      "category": "memory",
+      "variantKey": "memory:kingston:fury-beast-6000-cl40:ddr5-6000-32g-kit1",
+      "brand": "Kingston",
+      "brandKey": "kingston",
+      "model": "Kingston FURY Beast Black / Silver DDR5-6000 CL40 32GB (1x32GB)",
+      "modelKey": "fury-beast-6000-cl40",
+      "aliases": [
+        "KF560C40BB-32",
+        "Kingston FURY Beast Black / Silver DDR5-6000 CL40 32GB (1x32GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR5",
+        "totalCapacityGb": 32,
+        "kitCount": 1,
+        "perStickGb": 32,
+        "speedMts": 6000,
+        "casLatency": 40,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": true
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/04ba0494-2071-4942-beb4-daa0585e9bfd.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-kingston-fury-beast-6000-cl40-ddr5-6000-16g-kit1",
+      "category": "memory",
+      "variantKey": "memory:kingston:fury-beast-6000-cl40:ddr5-6000-16g-kit1",
+      "brand": "Kingston",
+      "brandKey": "kingston",
+      "model": "Kingston FURY Beast Black / Silver DDR5-6000 CL40 16GB (1x16GB)",
+      "modelKey": "fury-beast-6000-cl40",
+      "aliases": [
+        "KF560C40BB-16",
+        "Kingston FURY Beast Black / Silver DDR5-6000 CL40 16GB (1x16GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR5",
+        "totalCapacityGb": 16,
+        "kitCount": 1,
+        "perStickGb": 16,
+        "speedMts": 6000,
+        "casLatency": 40,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": true
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/3bd2e869-1d39-4be8-a3a5-a60ad705ccd6.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-kingston-fury-beast-6000-cl40-ddr5-6000-8g-kit1",
+      "category": "memory",
+      "variantKey": "memory:kingston:fury-beast-6000-cl40:ddr5-6000-8g-kit1",
+      "brand": "Kingston",
+      "brandKey": "kingston",
+      "model": "Kingston FURY Beast Black DDR5-6000 CL40 8GB (1x8GB)",
+      "modelKey": "fury-beast-6000-cl40",
+      "aliases": [
+        "KF560C40BB-8",
+        "Kingston FURY Beast Black DDR5-6000 CL40 8GB (1x8GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR5",
+        "totalCapacityGb": 8,
+        "kitCount": 1,
+        "perStickGb": 8,
+        "speedMts": 6000,
+        "casLatency": 40,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": true
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/7488eb23-e9bc-4258-ad4c-2f7238243987.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-adata-xpg-3200-cl16-ddr4-3200-16g-kit1",
+      "category": "memory",
+      "variantKey": "memory:adata:xpg-3200-cl16:ddr4-3200-16g-kit1",
+      "brand": "ADATA",
+      "brandKey": "adata",
+      "model": "ADATA XPG GAMMIX D45 Black DDR4-3200 CL16 16GB (1x16GB)",
+      "modelKey": "xpg-3200-cl16",
+      "aliases": [
+        "AX4U320016G16A-CBKD45",
+        "ADATA XPG GAMMIX D45 Black DDR4-3200 CL16 16GB (1x16GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR4",
+        "totalCapacityGb": 16,
+        "kitCount": 1,
+        "perStickGb": 16,
+        "speedMts": 3200,
+        "casLatency": 16,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": false
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/0e5a6b4b-9d28-4ec6-95c2-cf321e43fdf0.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-teamgroup-xtreem-8200-cl38-ddr5-8200-48g-kit2",
+      "category": "memory",
+      "variantKey": "memory:teamgroup:xtreem-8200-cl38:ddr5-8200-48g-kit2",
+      "brand": "TEAMGROUP",
+      "brandKey": "teamgroup",
+      "model": "TEAMGROUP Xtreem Black DDR5-8200 CL38 48GB (2x24GB)",
+      "modelKey": "xtreem-8200-cl38",
+      "aliases": [
+        "FFXD548G8200HC38EDC01",
+        "TEAMGROUP Xtreem Black DDR5-8200 CL38 48GB (2x24GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR5",
+        "totalCapacityGb": 48,
+        "kitCount": 2,
+        "perStickGb": 24,
+        "speedMts": 8200,
+        "casLatency": 38,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": false
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/1165e52b-6a27-42a0-9a9b-c0657b05641b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-transcend-industrial-ddr5-u-dimm-ddr5-5600-16g-kit1",
+      "category": "memory",
+      "variantKey": "memory:transcend:industrial-ddr5-u-dimm:ddr5-5600-16g-kit1",
+      "brand": "Transcend",
+      "brandKey": "transcend",
+      "model": "Transcend Industrial U-DIMM DDR5-5600 16GB (1x16GB) CL36",
+      "modelKey": "industrial-ddr5-u-dimm",
+      "aliases": [
+        "TS2GLA64V6E6",
+        "Transcend Industrial U-DIMM DDR5-5600 16GB (1x16GB) CL36"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR5",
+        "totalCapacityGb": 16,
+        "kitCount": 1,
+        "perStickGb": 16,
+        "speedMts": 5600,
+        "casLatency": 36,
+        "rank": null,
+        "voltage": 1.1,
+        "expoProfile": true,
+        "xmpProfile": false
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/0df36e25-8a44-4d9e-be5c-96ec2e4e1953.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-g-skill-trident-z5-neo-rgb-default-ddr5-6000-128g-kit2",
+      "category": "memory",
+      "variantKey": "memory:g-skill:trident-z5-neo-rgb-default:ddr5-6000-128g-kit2",
+      "brand": "G.SKILL",
+      "brandKey": "g-skill",
+      "model": "G.Skill Trident Z5 Neo RGB 128GB (2x64GB) DDR5-6000 CL32 Black",
+      "modelKey": "trident-z5-neo-rgb-default",
+      "aliases": [
+        "F5-6000J3244G64GX2-TZ5NR",
+        "G.Skill Trident Z5 Neo RGB 128GB (2x64GB) DDR5-6000 CL32 Black"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR5",
+        "totalCapacityGb": 128,
+        "kitCount": 2,
+        "perStickGb": 64,
+        "speedMts": 6000,
+        "casLatency": 32,
+        "rank": null,
+        "voltage": 1.4,
+        "expoProfile": true,
+        "xmpProfile": false
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/54b35a59-221b-47a9-85d8-a032c1151ca5.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-gloway-lysb01ehfw722-electrncs-2400-cl16-ddr4-2400-8g-kit1",
+      "category": "memory",
+      "variantKey": "memory:gloway:lysb01ehfw722-electrncs-2400-cl16:ddr4-2400-8g-kit1",
+      "brand": "Gloway",
+      "brandKey": "gloway",
+      "model": "Gloway LYSB01EHFW722-ELECTRNCS Black / White DDR4-2400 CL16 8GB (1x8GB)",
+      "modelKey": "lysb01ehfw722-electrncs-2400-cl16",
+      "aliases": [
+        "LYSB01EHFW722-ELECTRNCS",
+        "Gloway LYSB01EHFW722-ELECTRNCS Black / White DDR4-2400 CL16 8GB (1x8GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR4",
+        "totalCapacityGb": 8,
+        "kitCount": 1,
+        "perStickGb": 8,
+        "speedMts": 2400,
+        "casLatency": 16,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": false
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/5e643701-7e62-458d-8ea6-dd08dd86cf98.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-kingbank-soarblade-rgb-default-ddr5-6000-32g-kit2",
+      "category": "memory",
+      "variantKey": "memory:kingbank:soarblade-rgb-default:ddr5-6000-32g-kit2",
+      "brand": "KINGBANK",
+      "brandKey": "kingbank",
+      "model": "KingBank RGB Computer Desktop Memory Ram DDR5 32GB(2x16GB) 6000MT/s CL36 WHITE",
+      "modelKey": "soarblade-rgb-default",
+      "aliases": [
+        "K5.01.FLM5ED9301",
+        "KingBank RGB Computer Desktop Memory Ram DDR5 32GB(2x16GB) 6000MT/s CL36 WHITE"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR5",
+        "totalCapacityGb": 32,
+        "kitCount": 2,
+        "perStickGb": 16,
+        "speedMts": 6000,
+        "casLatency": 36,
+        "rank": null,
+        "voltage": 1.4,
+        "expoProfile": false,
+        "xmpProfile": false
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/ba2f6675-529c-416c-b357-dda14bb7e303.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-apacer-au-2666-cl19-ddr4-2666-8g-kit1",
+      "category": "memory",
+      "variantKey": "memory:apacer:au-2666-cl19:ddr4-2666-8g-kit1",
+      "brand": "Apacer",
+      "brandKey": "apacer",
+      "model": "Apacer AU Black DDR4-2666 CL19 8GB (1x8GB)",
+      "modelKey": "au-2666-cl19",
+      "aliases": [
+        "AU08GGB26CQYBGH",
+        "Apacer AU Black DDR4-2666 CL19 8GB (1x8GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR4",
+        "totalCapacityGb": 8,
+        "kitCount": 1,
+        "perStickGb": 8,
+        "speedMts": 2666,
+        "casLatency": 19,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": false
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/36a62e88-79a5-438b-acdf-69534d61a2fb.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-biwin-black-opal-dw100-rgb-ddr5-ddr5-8200-32g-kit2",
+      "category": "memory",
+      "variantKey": "memory:biwin:black-opal-dw100-rgb-ddr5:ddr5-8200-32g-kit2",
+      "brand": "Biwin",
+      "brandKey": "biwin",
+      "model": "Biwin Black Opal DW100 RGB Black DDR5-8200 CL36 32GB (2x16GB)",
+      "modelKey": "black-opal-dw100-rgb-ddr5",
+      "aliases": [
+        "BXL53282DW1-D36GB",
+        "Biwin Black Opal DW100 RGB Black DDR5-8200 CL36 32GB (2x16GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR5",
+        "totalCapacityGb": 32,
+        "kitCount": 2,
+        "perStickGb": 16,
+        "speedMts": 8200,
+        "casLatency": 36,
+        "rank": null,
+        "voltage": 1.45,
+        "expoProfile": true,
+        "xmpProfile": true
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/651c6dce-de89-4380-add4-4b2de1dacc5a.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-geil-dragon-3000-cl15-ddr4-3000-32g-kit2",
+      "category": "memory",
+      "variantKey": "memory:geil:dragon-3000-cl15:ddr4-3000-32g-kit2",
+      "brand": "GeIL",
+      "brandKey": "geil",
+      "model": "GeIL Dragon White / Gold DDR4-3000 CL15 32GB (2x16GB)",
+      "modelKey": "dragon-3000-cl15",
+      "aliases": [
+        "GWW432GB3000C15DC",
+        "GeIL Dragon White / Gold DDR4-3000 CL15 32GB (2x16GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR4",
+        "totalCapacityGb": 32,
+        "kitCount": 2,
+        "perStickGb": 16,
+        "speedMts": 3000,
+        "casLatency": 15,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": false
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/a3ffc802-d035-4e86-9670-872921b7d2d9.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-micron-mt16ktf1g64az-1g6e1-1600-cl11-ddr3-1600-8g-kit1",
+      "category": "memory",
+      "variantKey": "memory:micron:mt16ktf1g64az-1g6e1-1600-cl11:ddr3-1600-8g-kit1",
+      "brand": "Micron",
+      "brandKey": "micron",
+      "model": "Micron MT16KTF1G64AZ-1G6E1 Green DDR3-1600 CL11 8GB (1x8GB)",
+      "modelKey": "mt16ktf1g64az-1g6e1-1600-cl11",
+      "aliases": [
+        "MT16KTF1G64AZ-1G6E1",
+        "8541594163",
+        "Micron MT16KTF1G64AZ-1G6E1 Green DDR3-1600 CL11 8GB (1x8GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR3",
+        "totalCapacityGb": 8,
+        "kitCount": 1,
+        "perStickGb": 8,
+        "speedMts": 1600,
+        "casLatency": 11,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": false
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/fde0d9b0-be03-46b4-aee9-326149c04730.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-crucial-classic-default-ddr5-5600-128g-kit2",
+      "category": "memory",
+      "variantKey": "memory:crucial:classic-default:ddr5-5600-128g-kit2",
+      "brand": "Crucial",
+      "brandKey": "crucial",
+      "model": "Crucial CT2K64G56C46U5 128GB (2x64GB) DDR5-5600 CL46 Black",
+      "modelKey": "classic-default",
+      "aliases": [
+        "CT2K64G56C46U5",
+        "Crucial CT2K64G56C46U5 128GB (2x64GB) DDR5-5600 CL46 Black"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR5",
+        "totalCapacityGb": 128,
+        "kitCount": 2,
+        "perStickGb": 64,
+        "speedMts": 5600,
+        "casLatency": 46,
+        "rank": null,
+        "voltage": 1.1,
+        "expoProfile": true,
+        "xmpProfile": true
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/fbf4f018-5b23-4b73-8c38-934e300306a3.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-sk-hynix-hma451u6afr8n-tf-2133-cl15-ddr4-2133-4g-kit1",
+      "category": "memory",
+      "variantKey": "memory:sk-hynix:hma451u6afr8n-tf-2133-cl15:ddr4-2133-4g-kit1",
+      "brand": "SK Hynix",
+      "brandKey": "sk-hynix",
+      "model": "SK Hynix HMA451U6AFR8N-TF DDR4-2133 CL15 4GB (1x4GB)",
+      "modelKey": "hma451u6afr8n-tf-2133-cl15",
+      "aliases": [
+        "HMA451U6AFR8N-TF",
+        "SK Hynix HMA451U6AFR8N-TF DDR4-2133 CL15 4GB (1x4GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR4",
+        "totalCapacityGb": 4,
+        "kitCount": 1,
+        "perStickGb": 4,
+        "speedMts": 2133,
+        "casLatency": 15,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": false
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/43c90305-680b-4091-9c29-757745742f16.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-netac-shadow-2666-cl19-ddr4-2666-32g-kit2",
+      "category": "memory",
+      "variantKey": "memory:netac:shadow-2666-cl19:ddr4-2666-32g-kit2",
+      "brand": "Netac",
+      "brandKey": "netac",
+      "model": "Netac Shadow II Black DDR4-2666 CL19 32GB (2x16GB)",
+      "modelKey": "shadow-2666-cl19",
+      "aliases": [
+        "NTSWD4P26DP-32K",
+        "Netac Shadow II Black DDR4-2666 CL19 32GB (2x16GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR4",
+        "totalCapacityGb": 32,
+        "kitCount": 2,
+        "perStickGb": 16,
+        "speedMts": 2666,
+        "casLatency": 19,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": false
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/62b268ce-db5a-4cde-b80f-57adc9b7151f.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-memory-lexar-ares-3600-cl18-ddr4-3600-16g-kit2",
+      "category": "memory",
+      "variantKey": "memory:lexar:ares-3600-cl18:ddr4-3600-16g-kit2",
+      "brand": "Lexar",
+      "brandKey": "lexar",
+      "model": "Lexar Ares RGB Black DDR4-3600 CL18 16GB (2x8GB)",
+      "modelKey": "ares-3600-cl18",
+      "aliases": [
+        "LD4BU008G-R3600GDLA",
+        "Lexar Ares RGB Black DDR4-3600 CL18 16GB (2x8GB)"
+      ],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR4",
+        "totalCapacityGb": 16,
+        "kitCount": 2,
+        "perStickGb": 8,
+        "speedMts": 3600,
+        "casLatency": 18,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": false,
+        "xmpProfile": false
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/RAM/3b55a763-e903-4eec-add9-b236561c7a73.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    }
+  ]
+}

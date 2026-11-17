@@ -1,0 +1,553 @@
+{
+  "version": "profile-2026-10-19",
+  "updatedAt": "2026-10-19T13:07:21.313Z",
+  "parts": [
+    {
+      "id": "part-storage-zhitai-tiplus7100-1tb",
+      "category": "storage",
+      "variantKey": "storage:zhitai:tiplus7100:1tb",
+      "brand": "致态",
+      "brandKey": "zhitai",
+      "model": "TiPlus7100（1TB）",
+      "modelKey": "tiplus7100",
+      "aliases": [
+        "TiPlus7100",
+        "致态 TiPlus7100"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 1000,
+        "nand": null,
+        "hasDram": false,
+        "tbw": null,
+        "formFactor": "M.2 2280",
+        "pcieVersion": 4
+      },
+      "lifecycle": "current",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/solid_state_drive/index1432187.shtml",
+          "fetchedAt": "2026-10-13T16:00:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-10-13T16:00:00+08:00"
+    },
+    {
+      "id": "part-storage-zhitai-tiplus7100-2tb",
+      "category": "storage",
+      "variantKey": "storage:zhitai:tiplus7100:2tb",
+      "brand": "致态",
+      "brandKey": "zhitai",
+      "model": "TiPlus7100（2TB）",
+      "modelKey": "tiplus7100",
+      "aliases": [
+        "TiPlus7100",
+        "致态 TiPlus7100"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 2000,
+        "nand": null,
+        "hasDram": false,
+        "tbw": null,
+        "formFactor": "M.2 2280",
+        "pcieVersion": 4
+      },
+      "lifecycle": "current",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/solid_state_drive/index1432188.shtml",
+          "fetchedAt": "2026-10-13T16:05:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-10-13T16:05:00+08:00"
+    },
+    {
+      "id": "part-storage-zhitai-tipro9000-1tb",
+      "category": "storage",
+      "variantKey": "storage:zhitai:tipro9000:1tb",
+      "brand": "致态",
+      "brandKey": "zhitai",
+      "model": "TiPro9000（1TB）",
+      "modelKey": "tipro9000",
+      "aliases": [
+        "TiPro9000",
+        "致态 TiPro9000"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 1000,
+        "nand": null,
+        "hasDram": true,
+        "tbw": null,
+        "formFactor": "M.2 2280",
+        "pcieVersion": 5
+      },
+      "lifecycle": "current",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/solid_state_drive/index2117180.shtml",
+          "fetchedAt": "2026-10-13T16:30:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-10-13T16:30:00+08:00"
+    },
+    {
+      "id": "part-storage-samsung-990-1000gb-1tb",
+      "category": "storage",
+      "variantKey": "storage:samsung:990-1000gb:1tb",
+      "brand": "Samsung",
+      "brandKey": "samsung",
+      "model": "Samsung 990 Pro w/Heatsink 1TB SSD M.2 PCIe 4.0 NVMe",
+      "modelKey": "990-1000gb",
+      "aliases": [
+        "MZ-V9P1T0CW",
+        "MZ-V9P1T0GW",
+        "Samsung 990 Pro w/Heatsink 1TB SSD M.2 PCIe 4.0 NVMe"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 1000,
+        "nand": null,
+        "hasDram": null,
+        "tbw": null,
+        "formFactor": "M.2 2280",
+        "pcieVersion": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/Storage/54279588-d85b-4f5b-8497-c15d645a58c4.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-storage-kingston-nv3-1000gb-1tb",
+      "category": "storage",
+      "variantKey": "storage:kingston:nv3-1000gb:1tb",
+      "brand": "Kingston",
+      "brandKey": "kingston",
+      "model": "Kingston NV3 1TB SSD M.2-2230 PCIe 4.0 x4 NVMe",
+      "modelKey": "nv3-1000gb",
+      "aliases": [
+        "SNV3SM3",
+        "1T0",
+        "SNV3SM3/1T0",
+        "Kingston NV3 1TB SSD M.2-2230 PCIe 4.0 x4 NVMe"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 1000,
+        "nand": null,
+        "hasDram": null,
+        "tbw": null,
+        "formFactor": "M.2 2230",
+        "pcieVersion": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/Storage/ec230d28-7bdb-49b0-a690-0ed4c372b0a1.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-storage-samsung-990-2000gb-2tb",
+      "category": "storage",
+      "variantKey": "storage:samsung:990-2000gb:2tb",
+      "brand": "Samsung",
+      "brandKey": "samsung",
+      "model": "Samsung 990 EVO Plus 2TB SSD M.2 PCIe 5.0 X2 NVMe",
+      "modelKey": "990-2000gb",
+      "aliases": [
+        "MZ-V9S2T0B/AM",
+        "MZ-V9S2T0BW",
+        "MZV9S2T0BAM",
+        "Samsung 990 EVO Plus 2TB SSD M.2 PCIe 5.0 X2 NVMe"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 2000,
+        "nand": null,
+        "hasDram": null,
+        "tbw": null,
+        "formFactor": "M.2 2280",
+        "pcieVersion": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/Storage/5affddfa-ce8e-4221-a106-20fc98590a4d.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-storage-kioxia-exceria-1000gb-1tb",
+      "category": "storage",
+      "variantKey": "storage:kioxia:exceria-1000gb:1tb",
+      "brand": "KIOXIA",
+      "brandKey": "kioxia",
+      "model": "KIOXIA EXCERIA 1TB M.2-2280 SSD PCIe 3.0 x4 NVMe",
+      "modelKey": "exceria-1000gb",
+      "aliases": [
+        "LRC10Z001TG8",
+        "KIOXIA EXCERIA 1TB M.2-2280 SSD PCIe 3.0 x4 NVMe"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 1000,
+        "nand": null,
+        "hasDram": null,
+        "tbw": null,
+        "formFactor": "M.2 2280",
+        "pcieVersion": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/Storage/5b6db47f-7fbc-49ee-b43d-a3c2c4de4988.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-storage-zhitai-tipro9000-2tb",
+      "category": "storage",
+      "variantKey": "storage:zhitai:tipro9000:2tb",
+      "brand": "致态",
+      "brandKey": "zhitai",
+      "model": "TiPro9000（2TB）",
+      "modelKey": "tipro9000",
+      "aliases": [
+        "TiPro9000",
+        "致态 TiPro9000"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 2000,
+        "nand": "TLC",
+        "hasDram": true,
+        "tbw": 1200,
+        "formFactor": "M.2 2280",
+        "pcieVersion": 5
+      },
+      "lifecycle": "current",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/solid_state_drive/index2117181.shtml",
+          "fetchedAt": "2026-10-13T16:10:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-10-13T16:10:00+08:00"
+    },
+    {
+      "id": "part-storage-toshiba-al13se-900gb-900gb",
+      "category": "storage",
+      "variantKey": "storage:toshiba:al13se-900gb:900gb",
+      "brand": "Toshiba",
+      "brandKey": "toshiba",
+      "model": "Toshiba AL13SE 900GB HDD 10500RPM 2.5\" SAS 6.0 Gb/s",
+      "modelKey": "al13se-900gb",
+      "aliases": [
+        "AL13SEB900",
+        "Toshiba AL13SE 900GB HDD 10500RPM 2.5\" SAS 6.0 Gb/s"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "SATA",
+        "capacityGb": 900,
+        "nand": null,
+        "hasDram": null,
+        "tbw": null,
+        "formFactor": "2.5\"",
+        "pcieVersion": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/Storage/67c7f135-69f5-4f16-b583-52c0a4f8d0ee.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-storage-fanxiang-s101-1000gb-1tb",
+      "category": "storage",
+      "variantKey": "storage:fanxiang:s101-1000gb:1tb",
+      "brand": "FanXiang",
+      "brandKey": "fanxiang",
+      "model": "FanXiang S101 1TB 2.5\" SSD SATA 6.0 Gb/s",
+      "modelKey": "s101-1000gb",
+      "aliases": [
+        "S101-1TB",
+        "S101",
+        "FanXiang S101 1TB 2.5\" SSD SATA 6.0 Gb/s"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "SATA",
+        "capacityGb": 1000,
+        "nand": null,
+        "hasDram": null,
+        "tbw": null,
+        "formFactor": "2.5\"",
+        "pcieVersion": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/Storage/4dc83a2a-15b1-4648-9686-a32f15630ed7.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-storage-kingspec-ne-2280-1000gb-1tb",
+      "category": "storage",
+      "variantKey": "storage:kingspec:ne-2280-1000gb:1tb",
+      "brand": "KingSpec",
+      "brandKey": "kingspec",
+      "model": "KingSpec NE-2280 1TB SSD M.2-2280 PCIe 3.0 X4 NVMe",
+      "modelKey": "ne-2280-1000gb",
+      "aliases": [
+        "NE-2280-1TB",
+        "KingSpec NE-2280 1TB SSD M.2-2280 PCIe 3.0 X4 NVMe"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 1000,
+        "nand": null,
+        "hasDram": null,
+        "tbw": null,
+        "formFactor": "M.2 2280",
+        "pcieVersion": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/Storage/d6ba2cbc-c3fd-4fd5-99aa-d25b23368f86.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-storage-ymtc-zhitai-512gb-512gb",
+      "category": "storage",
+      "variantKey": "storage:ymtc:zhitai-512gb:512gb",
+      "brand": "YMTC",
+      "brandKey": "ymtc",
+      "model": "YMTC ZHITAI 512GB SSD M.2-2280 PCIe 3.0 NVMe",
+      "modelKey": "zhitai-512gb",
+      "aliases": [
+        "PC005",
+        "YMTC ZHITAI 512GB SSD M.2-2280 PCIe 3.0 NVMe"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 512,
+        "nand": null,
+        "hasDram": null,
+        "tbw": null,
+        "formFactor": "M.2 2280",
+        "pcieVersion": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/Storage/c0a8d9f1-f158-414c-92fd-e6b3ccb57bdc.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-storage-plextor-m5p-128gb-128gb",
+      "category": "storage",
+      "variantKey": "storage:plextor:m5p-128gb:128gb",
+      "brand": "Plextor",
+      "brandKey": "plextor",
+      "model": "Plextor M5P 128GB SSD 2.5\" SATA",
+      "modelKey": "m5p-128gb",
+      "aliases": [
+        "PX-128M5P",
+        "Plextor M5P 128GB SSD 2.5\" SATA"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "SATA",
+        "capacityGb": 128,
+        "nand": null,
+        "hasDram": null,
+        "tbw": null,
+        "formFactor": "2.5\"",
+        "pcieVersion": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/Storage/524a3ebe-970d-4d30-a2d6-a707f1382573.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-storage-western-digital-1000gb-1tb",
+      "category": "storage",
+      "variantKey": "storage:western-digital:1000gb:1tb",
+      "brand": "Western Digital",
+      "brandKey": "western-digital",
+      "model": "Western Digital Caviar Blue 1TB 3.5\" HDD 7200RPM SATA 6.0 Gb/s",
+      "modelKey": "1000gb",
+      "aliases": [
+        "WD10EZEX",
+        "WD10EZEX-60WN4A0",
+        "Western Digital Caviar Blue 1TB 3.5\" HDD 7200RPM SATA 6.0 Gb/s"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "SATA",
+        "capacityGb": 1000,
+        "nand": null,
+        "hasDram": null,
+        "tbw": null,
+        "formFactor": "3.5\"",
+        "pcieVersion": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/Storage/600f5cc3-e0c4-4382-8c7d-b4af5f691b7a.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-storage-seagate-firecuda-520-2tb",
+      "category": "storage",
+      "variantKey": "storage:seagate:firecuda-520:2tb",
+      "brand": "Seagate",
+      "brandKey": "seagate",
+      "model": "Seagate FireCuda 520 2 TB M.2-2280 PCIe 4.0 X4 NVME Solid State Drive",
+      "modelKey": "firecuda-520",
+      "aliases": [
+        "ZP2000GM3A002",
+        "Seagate FireCuda 520 2 TB M.2-2280 PCIe 4.0 X4 NVME Solid State Drive"
+      ],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 2000,
+        "nand": null,
+        "hasDram": null,
+        "tbw": null,
+        "formFactor": "M.2 2280",
+        "pcieVersion": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/Storage/375806ca-1d9d-49d1-8254-536893c129ae.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    }
+  ]
+}

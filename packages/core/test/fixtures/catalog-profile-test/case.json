@@ -1,0 +1,4953 @@
+{
+  "version": "profile-2026-10-19",
+  "updatedAt": "2026-10-19T13:07:21.313Z",
+  "parts": [
+    {
+      "id": "part-case-aerocool-trinity",
+      "category": "case",
+      "variantKey": "case:aerocool:trinity",
+      "brand": "AeroCool",
+      "brandKey": "aerocool",
+      "model": "Aerocool Trinity Mini V2 MicroATX Mini Tower Black Tempered Glass Side Panel",
+      "modelKey": "trinity",
+      "aliases": [
+        "Trinity Mini-G-BK-v2",
+        "ACCS-PV32033.11",
+        "Aerocool Trinity Mini V2 MicroATX Mini Tower Black Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 297,
+        "maxCoolerHeightMm": 158,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/7a39c2c3-d65c-431f-bb74-ca13246e2026.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-c5-curve",
+      "category": "case",
+      "variantKey": "case:antec:c5-curve",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec C5 Curve ARGB ATX Mid Tower White with Tempered Glass Side Panel",
+      "modelKey": "c5-curve",
+      "aliases": [
+        "Antec C5 Curve ARGB ATX Mid Tower White with Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 410,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/568dbac5-fa3a-4d4e-a285-06396c15572b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-asus-proart-pa602",
+      "category": "case",
+      "variantKey": "case:asus:proart-pa602",
+      "brand": "ASUS",
+      "brandKey": "asus",
+      "model": "Asus ProArt PA602 Wood Edition ATX Mid Tower Solid Panel Black / Brown",
+      "modelKey": "proart-pa602",
+      "aliases": [
+        "Asus ProArt PA602 Wood Edition ATX Mid Tower Solid Panel Black / Brown"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 440,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/155a43f9-cab3-4e5f-995c-e1e48cd269e5.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-crystal-series-570x-rgb-rgb",
+      "category": "case",
+      "variantKey": "case:corsair:crystal-series-570x-rgb-rgb",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair Crystal Series 570X RGB CC-9011098-WW Steel / Tempered Glass ATX Mid Tower Case",
+      "modelKey": "crystal-series-570x-rgb-rgb",
+      "aliases": [
+        "CC-9011098-WW",
+        "Corsair Crystal Series 570X RGB CC-9011098-WW Steel / Tempered Glass ATX Mid Tower Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 370,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/81ad8bbc-6b65-4232-84c0-4691ed19a1ec.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-cougar-darkblader",
+      "category": "case",
+      "variantKey": "case:cougar:darkblader",
+      "brand": "Cougar",
+      "brandKey": "cougar",
+      "model": "Cougar DarkBlader X5 ATX Mid Tower White Tempered Glass Side Panel",
+      "modelKey": "darkblader",
+      "aliases": [
+        "Dark Blader X5 White",
+        "DARK BLADER X5 WHITE",
+        "Cougar DarkBlader X5 ATX Mid Tower White Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/0ed4c639-74e5-4be7-a359-90071c8c4dc3.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-define-one",
+      "category": "case",
+      "variantKey": "case:fractal-design:define-one",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Define One Black Glass",
+      "modelKey": "define-one",
+      "aliases": [
+        "Fractal Design Define One Black Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX",
+          "ATX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 368,
+        "maxCoolerHeightMm": 171,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/260c5313-5380-4e06-9558-38f5df574d4f.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-gamemax-abyss-mini",
+      "category": "case",
+      "variantKey": "case:gamemax:abyss-mini",
+      "brand": "GAMEMAX",
+      "brandKey": "gamemax",
+      "model": "Gamemax Mini Abyss USB3.0 Micro ATX Tower Tempered Glass Gaming Computer Case w/ 1 x 120mm ARGB LED Fan x Rear (Pre-Installed)",
+      "modelKey": "abyss-mini",
+      "aliases": [
+        "N82E16811445020",
+        "GMX-ABYSSMINI",
+        "Gamemax Mini Abyss USB3.0 Micro ATX Tower Tempered Glass Gaming Computer Case w/ 1 x 120mm ARGB LED Fan x Rear (Pre-Installed)"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 340,
+        "maxCoolerHeightMm": 155,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/318d4b2d-fda1-403b-9606-2f143f32ad5e.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-geometric-future-model-5",
+      "category": "case",
+      "variantKey": "case:geometric-future:model-5",
+      "brand": "Geometric Future",
+      "brandKey": "geometric-future",
+      "model": "Geometric Future Model 5 Fanless ATX Mid Tower White Tempered Glass Side Panel",
+      "modelKey": "model-5",
+      "aliases": [
+        "GEO-M5-W",
+        "Geometric Future Model 5 Fanless ATX Mid Tower White Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 460,
+        "maxCoolerHeightMm": 180,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/07a8e032-f9b3-4f70-85c4-e722416c313e.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-b4-aerodeck",
+      "category": "case",
+      "variantKey": "case:lian-li:b4-aerodeck",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "LIAN LI B4 Vertical Aerodeck Black",
+      "modelKey": "b4-aerodeck",
+      "aliases": [
+        "LIAN LI B4 Vertical Aerodeck Black"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 358,
+        "maxCoolerHeightMm": 159,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/1a32e9b2-4aad-4dc7-a5c9-6212a206d54c.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-nzxt-h6-rgb",
+      "category": "case",
+      "variantKey": "case:nzxt:h6-rgb",
+      "brand": "NZXT",
+      "brandKey": "nzxt",
+      "model": "NZXT H6 RGB+ (2026) ATX Mid Tower White Tempered Glass",
+      "modelKey": "h6-rgb",
+      "aliases": [
+        "CC-H62FW-P1",
+        "NZXT H6 RGB+ (2026) ATX Mid Tower White Tempered Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 360,
+        "maxCoolerHeightMm": 165,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/6b734e18-04e6-4256-a58d-7c9b9458a9fe.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-pc-cooler-c3-t700",
+      "category": "case",
+      "variantKey": "case:pc-cooler:c3-t700",
+      "brand": "PC Cooler",
+      "brandKey": "pc-cooler",
+      "model": "PCCooler C3 T700 White",
+      "modelKey": "c3-t700",
+      "aliases": [
+        "PCCooler C3 T700 White"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 175,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/a0db21f6-2cd2-4a9b-807e-157eb833ea34.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-phanteks-evolv-x2-matrix",
+      "category": "case",
+      "variantKey": "case:phanteks:evolv-x2-matrix",
+      "brand": "Phanteks",
+      "brandKey": "phanteks",
+      "model": "Phanteks EVOLV X2 Matrix ATX Mid Tower White Tempered Glass Side Panel",
+      "modelKey": "evolv-x2-matrix",
+      "aliases": [
+        "Phanteks EVOLV X2 Matrix ATX Mid Tower White Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "EATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 380,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/2709e405-95c5-447c-950e-604a8e5e95e7.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-sama-s50",
+      "category": "case",
+      "variantKey": "case:sama:s50",
+      "brand": "SAMA",
+      "brandKey": "sama",
+      "model": "SAMA S50 White",
+      "modelKey": "s50",
+      "aliases": [
+        "SAMA S50 White"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX",
+          "ATX"
+        ],
+        "maxGpuLengthMm": 410,
+        "maxCoolerHeightMm": 165,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/0d5d063d-ad04-49dc-8ecc-fd979d2b2ecc.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-asus-tuf-gaming-gt502-plus",
+      "category": "case",
+      "variantKey": "case:asus:tuf-gaming-gt502-plus",
+      "brand": "ASUS",
+      "brandKey": "asus",
+      "model": "Asus TUF Gaming GT502 Plus ATX Mid Tower White Tempered Glass",
+      "modelKey": "tuf-gaming-gt502-plus",
+      "aliases": [
+        "Asus TUF Gaming GT502 Plus ATX Mid Tower White Tempered Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 163,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 20225,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/f982de92-c39b-4abb-a46c-ebdd02dbf27b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-flux-rear",
+      "category": "case",
+      "variantKey": "case:antec:flux-rear",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec FLUX REAR Mid Tower Case With Tempered Glass",
+      "modelKey": "flux-rear",
+      "aliases": [
+        "Antec FLUX REAR Mid Tower Case With Tempered Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 180,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/a06224d2-2d41-482b-a9ef-81f1750dc793.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-flux-se",
+      "category": "case",
+      "variantKey": "case:antec:flux-se",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec FLUX SE ATX Mid Tower Black / Brown with Tempered Glass Side Panel",
+      "modelKey": "flux-se",
+      "aliases": [
+        "Antec FLUX SE ATX Mid Tower Black / Brown with Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 408,
+        "maxCoolerHeightMm": 180,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/0b37c59c-7441-409f-a79e-45f7e2749d5f.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-c8-argb",
+      "category": "case",
+      "variantKey": "case:antec:c8-argb",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec C8 E-ATX Full Tower Black Tempered Glass ARGB",
+      "modelKey": "c8-argb",
+      "aliases": [
+        "Antec C8 E-ATX Full Tower Black Tempered Glass ARGB"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 440,
+        "maxCoolerHeightMm": 175,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/40ab8158-8f05-491b-ba71-4da5c1969c07.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-flux-pro-pro",
+      "category": "case",
+      "variantKey": "case:antec:flux-pro-pro",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec FLUX PRO ATX Full Tower White / Brown Tempered Glass Side Panel",
+      "modelKey": "flux-pro-pro",
+      "aliases": [
+        "Antec FLUX PRO ATX Full Tower White / Brown Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 455,
+        "maxCoolerHeightMm": 190,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/78252cc0-9a9b-4b44-a254-1aad43a5cff3.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-performance-1-ft-argb",
+      "category": "case",
+      "variantKey": "case:antec:performance-1-ft-argb",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec Performance 1 FT ATX Full Tower Black / Gray ARGB Tempered Glass",
+      "modelKey": "performance-1-ft-argb",
+      "aliases": [
+        "Antec Performance 1 FT ATX Full Tower Black / Gray ARGB Tempered Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 175,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/b7fca35a-6226-400a-84d3-df8f5b6f961a.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-b4-wood",
+      "category": "case",
+      "variantKey": "case:lian-li:b4-wood",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "LIAN LI B4 Wood White",
+      "modelKey": "b4-wood",
+      "aliases": [
+        "LIAN LI B4 Wood White"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 358,
+        "maxCoolerHeightMm": 159,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/69aa2a79-1107-40c9-bf9a-65dd36a9d023.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-o11-vision-m",
+      "category": "case",
+      "variantKey": "case:lian-li:o11-vision-m",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li O11 Vision M Black",
+      "modelKey": "o11-vision-m",
+      "aliases": [
+        "Lian Li O11 Vision M Black"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 410,
+        "maxCoolerHeightMm": 162,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/239bbf73-b1e0-4450-b5c1-6d5d13e7cc04.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-v100-mini",
+      "category": "case",
+      "variantKey": "case:lian-li:v100-mini",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li Vector V100 Mini",
+      "modelKey": "v100-mini",
+      "aliases": [
+        "V100MIX",
+        "PC-V100MIX",
+        "Lian Li Vector V100 Mini"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX",
+          "MATX"
+        ],
+        "maxGpuLengthMm": 415,
+        "maxCoolerHeightMm": 163.5,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/0c3c19d6-ba05-41aa-8936-0eafc4a14fb9.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-vector-v150",
+      "category": "case",
+      "variantKey": "case:lian-li:vector-v150",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li Vector V150 INF",
+      "modelKey": "vector-v150",
+      "aliases": [
+        "Lian Li Vector V150 INF"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX",
+          "MATX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 163.5,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/96c9c755-93db-49b5-8d4c-e3c5a9dcf77c.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-lancool-217",
+      "category": "case",
+      "variantKey": "case:lian-li:lancool-217",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li LANCOOL 217 ATX Mid Tower White / Brown with Tempered Glass Side Panel",
+      "modelKey": "lancool-217",
+      "aliases": [
+        "Lian Li LANCOOL 217 ATX Mid Tower White / Brown with Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 380,
+        "maxCoolerHeightMm": 180,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/6d429a88-4360-4754-98b0-fdbe80a6d134.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-o11-dynamic-mini-v2",
+      "category": "case",
+      "variantKey": "case:lian-li:o11-dynamic-mini-v2",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li O11 Dynamic Mini V2 ATX Mini Tower White Tempered Glass, USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A",
+      "modelKey": "o11-dynamic-mini-v2",
+      "aliases": [
+        "Lian Li O11 Dynamic Mini V2 ATX Mini Tower White Tempered Glass, USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/06b17a9b-7a6d-44fc-9e0b-08ffe4c2972d.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-v100",
+      "category": "case",
+      "variantKey": "case:lian-li:v100",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li Vector V100 ATX Mid-Tower PC Case-Tempered Glass-White-V100W",
+      "modelKey": "v100",
+      "aliases": [
+        "Lian Li Vector V100 ATX Mid-Tower PC Case-Tempered Glass-White-V100W"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 420,
+        "maxCoolerHeightMm": 178,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/4150389d-91c5-487d-907e-4bac34cb20a6.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-a3-matx",
+      "category": "case",
+      "variantKey": "case:lian-li:a3-matx",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li A3-mATX Micro ATX Mini Tower White Mesh",
+      "modelKey": "a3-matx",
+      "aliases": [
+        "Lian Li A3-mATX Micro ATX Mini Tower White Mesh"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 415,
+        "maxCoolerHeightMm": 165,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/250fb2dc-0659-4155-b11c-dbc338d8c5ed.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-automobili-lamborghini-edition",
+      "category": "case",
+      "variantKey": "case:lian-li:automobili-lamborghini-edition",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li O11D EVO RGB Automobili Lamborghini ATX Mid Tower Black / Gold Tempered Glass",
+      "modelKey": "automobili-lamborghini-edition",
+      "aliases": [
+        "Lian Li O11D EVO RGB Automobili Lamborghini ATX Mid Tower Black / Gold Tempered Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 455.7,
+        "maxCoolerHeightMm": 167,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/51f73554-bf24-4a1f-bd6d-85936a4770dc.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-lancool-207",
+      "category": "case",
+      "variantKey": "case:lian-li:lancool-207",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li Lancool 207 ATX Mid Tower White with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A",
+      "modelKey": "lancool-207",
+      "aliases": [
+        "LAN207RW",
+        "PC-LAN207RW",
+        "LANCOOL 207 WHITE",
+        "G99.LAN207RW.00",
+        "LANCOOL 207RW",
+        "LANCOOL 207 White",
+        "Lian Li Lancool 207 ATX Mid Tower White with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 375,
+        "maxCoolerHeightMm": 180,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/c0b0a371-7237-4b22-868d-00f633dc1aa0.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-o11-vision-compact",
+      "category": "case",
+      "variantKey": "case:lian-li:o11-vision-compact",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li O11 VISION COMPACT ATX Mid Tower White Tempered Glass Side Panel",
+      "modelKey": "o11-vision-compact",
+      "aliases": [
+        "Lian Li O11 VISION COMPACT ATX Mid Tower White Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 408,
+        "maxCoolerHeightMm": 167,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/612bc906-2334-42d5-8477-60cccb76a841.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-pop-2-air-black-solid",
+      "category": "case",
+      "variantKey": "case:fractal-design:pop-2-air-black-solid",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Pop 2 Air Black Solid - ATX Mid Tower",
+      "modelKey": "pop-2-air-black-solid",
+      "aliases": [
+        "FD-C-POA2A-01",
+        "Fractal Design Pop 2 Air Black Solid - ATX Mid Tower"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 416,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/fd263975-75c0-473d-964c-71b1df4ad722.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-pop-2-vision",
+      "category": "case",
+      "variantKey": "case:fractal-design:pop-2-vision",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Pop 2 Vision Black RGB",
+      "modelKey": "pop-2-vision",
+      "aliases": [
+        "Fractal Design Pop 2 Vision Black RGB"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 412,
+        "maxCoolerHeightMm": 172,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/3613009a-cd89-46dd-9440-f23af880f6cb.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-summit",
+      "category": "case",
+      "variantKey": "case:fractal-design:summit",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Summit Blackout TG Light Tint",
+      "modelKey": "summit",
+      "aliases": [
+        "Fractal Design Summit Blackout TG Light Tint"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 425,
+        "maxCoolerHeightMm": 173,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/476a1ce1-a73c-4b9e-a36b-180c9372929f.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-epoch",
+      "category": "case",
+      "variantKey": "case:fractal-design:epoch",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Epoch ATX Mid Tower Black with Tinted Tempered Glass Side Panel",
+      "modelKey": "epoch",
+      "aliases": [
+        "Fractal Design Epoch ATX Mid Tower Black with Tinted Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 372,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/695f4f5d-0820-4d08-8fce-9facc6a019e2.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-epoch-xl",
+      "category": "case",
+      "variantKey": "case:fractal-design:epoch-xl",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Epoch XL Black TG Light Tint",
+      "modelKey": "epoch-xl",
+      "aliases": [
+        "Fractal Design Epoch XL Black TG Light Tint"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "ITX",
+          "MATX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 425,
+        "maxCoolerHeightMm": 176,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/37794324-8571-4e15-9baa-717ea169e4f1.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-meshify-3",
+      "category": "case",
+      "variantKey": "case:fractal-design:meshify-3",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Meshify 3 ATX Mid Tower Black",
+      "modelKey": "meshify-3",
+      "aliases": [
+        "Fractal Design Meshify 3 ATX Mid Tower Black"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 349,
+        "maxCoolerHeightMm": 173,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/2bfe7ad9-eaeb-4d2c-ae55-6b2b234ffc12.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-meshify-3-xl",
+      "category": "case",
+      "variantKey": "case:fractal-design:meshify-3-xl",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Meshify 3 XL ATX Full Tower Black Solid",
+      "modelKey": "meshify-3-xl",
+      "aliases": [
+        "Fractal Design Meshify 3 XL ATX Full Tower Black Solid"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 512,
+        "maxCoolerHeightMm": 182,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/18319ed8-7e6e-445a-9295-9a51fda10aad.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-ax61",
+      "category": "case",
+      "variantKey": "case:antec:ax61",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec AX61 ELITE ATX Mid Tower Black Tempered Glass Side Panel",
+      "modelKey": "ax61",
+      "aliases": [
+        "AX61 ELITE",
+        "0-761345-10069-4",
+        "AX61 Elite",
+        "Antec AX61 ELITE ATX Mid Tower Black Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 320,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/2879f211-a45f-486c-ae4a-9518fabfb310.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-dapper-dark-phantom-dp301m",
+      "category": "case",
+      "variantKey": "case:antec:dapper-dark-phantom-dp301m",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec Dapper Dark Phantom DP301M Black Steel / ARGB Lighting / Tempered Glass Side Panel Compact Micro-ATX Gaming Case",
+      "modelKey": "dapper-dark-phantom-dp301m",
+      "aliases": [
+        "DP301M",
+        "0-761345-80020-4",
+        "Antec Dapper Dark Phantom DP301M Black Steel / ARGB Lighting / Tempered Glass Side Panel Compact Micro-ATX Gaming Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 360,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/4a970495-d031-4f4f-b65d-3079dbb836a9.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-dark-avenger",
+      "category": "case",
+      "variantKey": "case:antec:dark-avenger",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec Dark Avenger DA601 E-ATX Mid Tower Case/ARGB Motherboard Sync/Tempered Glass/Prizm 120 ARGB Fan Included",
+      "modelKey": "dark-avenger",
+      "aliases": [
+        "N82E16811129243",
+        "DA601",
+        "Antec Dark Avenger DA601 E-ATX Mid Tower Case/ARGB Motherboard Sync/Tempered Glass/Prizm 120 ARGB Fan Included"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "EATX",
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/3296ef53-cbbc-4a94-9854-1b71c92af5f7.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-dark-league-dp505-white",
+      "category": "case",
+      "variantKey": "case:antec:dark-league-dp505-white",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec Dark League DP505 White, High-Airflow Mesh Front Panel, 3 x 120mm ARGB Fans, ARGB & PWM Hub, 8 x Rubber Grommets & 3 x Cable Ties, Type-C 3.2 Gen2, GPU Bracket, Mid-Tower E-ATX Gaming Case",
+      "modelKey": "dark-league-dp505-white",
+      "aliases": [
+        "DP505 White",
+        "Antec Dark League DP505 White, High-Airflow Mesh Front Panel, 3 x 120mm ARGB Fans, ARGB & PWM Hub, 8 x Rubber Grommets & 3 x Cable Ties, Type-C 3.2 Gen2, GPU Bracket, Mid-Tower E-ATX Gaming Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "EATX",
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 375,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/7db9a26a-38a9-41fd-aa8a-2e3256a0e0e5.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-df700-white",
+      "category": "case",
+      "variantKey": "case:antec:df700-white",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec DF700 FLUX ATX Mid Tower Case",
+      "modelKey": "df700-white",
+      "aliases": [
+        "0-761345-80074-7DF700 FLUX White",
+        "0-761345-80074-7",
+        "Antec DF700 FLUX ATX Mid Tower Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 405,
+        "maxCoolerHeightMm": 175,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/446b2485-6925-4afb-b909-544b7cb6624c.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-antec-nx200m-black",
+      "category": "case",
+      "variantKey": "case:antec:nx200m-black",
+      "brand": "Antec",
+      "brandKey": "antec",
+      "model": "Antec NX200M Micro-ATX Tower, Mini-Tower Computer Case with 120mm Rear Fan Pre-Installed, Mesh Design in Front Panel Ventilated Airflow, NX Series, Black",
+      "modelKey": "nx200m-black",
+      "aliases": [
+        "CJ11132623",
+        "NX200M W",
+        "CAA-NX200M-WH",
+        "Antec NX200M Micro-ATX Tower, Mini-Tower Computer Case with 120mm Rear Fan Pre-Installed, Mesh Design in Front Panel Ventilated Airflow, NX Series, Black"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 275,
+        "maxCoolerHeightMm": 150,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/f08fe120-c339-456f-ab60-ee3b423620ad.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-view-370",
+      "category": "case",
+      "variantKey": "case:thermaltake:view-370",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake View 370 TG ARGB Snow Mid Tower Chassis",
+      "modelKey": "view-370",
+      "aliases": [
+        "Thermaltake View 370 TG ARGB Snow Mid Tower Chassis"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 420,
+        "maxCoolerHeightMm": 165,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/2d7ef623-4253-467a-9767-d0afcec7b98c.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-view-170-wood-edition",
+      "category": "case",
+      "variantKey": "case:thermaltake:view-170-wood-edition",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake View 170 WS ARGB Black (WOOD)",
+      "modelKey": "view-170-wood-edition",
+      "aliases": [
+        "Thermaltake View 170 WS ARGB Black (WOOD)"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 340,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/98118dfe-9ee3-45e7-af7b-240987e7c08e.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-view-270-plus-argb",
+      "category": "case",
+      "variantKey": "case:thermaltake:view-270-plus-argb",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake View 270 Plus ATX Mid Tower White Tempered Glass ARGB",
+      "modelKey": "view-270-plus-argb",
+      "aliases": [
+        "Thermaltake View 270 Plus ATX Mid Tower White Tempered Glass ARGB"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 420,
+        "maxCoolerHeightMm": 180,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/16a09b25-33f2-45af-bef6-7b10c266ea5b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-view-380-xl",
+      "category": "case",
+      "variantKey": "case:thermaltake:view-380-xl",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake View 380 XL TG ARGB ATX Mid Tower Black Tempered Glass",
+      "modelKey": "view-380-xl",
+      "aliases": [
+        "Thermaltake View 380 XL TG ARGB ATX Mid Tower Black Tempered Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 420,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/1177cd60-a293-466f-b339-c51761b6d22d.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-the-tower-300",
+      "category": "case",
+      "variantKey": "case:thermaltake:the-tower-300",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake The Tower 300 MicroATX Mini Tower Tempered Glass Side Panel - Matcha Plum",
+      "modelKey": "the-tower-300",
+      "aliases": [
+        "Thermaltake The Tower 300 MicroATX Mini Tower Tempered Glass Side Panel - Matcha Plum"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 210,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/2e071fa3-02bf-430c-ba13-4f0d351ddd16.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-view-380",
+      "category": "case",
+      "variantKey": "case:thermaltake:view-380",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake View 380 ARGB ATX Mid Tower White with Tempered Glass Side Panel",
+      "modelKey": "view-380",
+      "aliases": [
+        "Thermaltake View 380 ARGB ATX Mid Tower White with Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 415,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/1d102ab4-f1a5-4d9b-a07d-e9a1817f50ae.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-lancool",
+      "category": "case",
+      "variantKey": "case:lian-li:lancool",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li LANCOOL III ATX Mid Tower Black RGB Tempered Glass Side Panel",
+      "modelKey": "lancool",
+      "aliases": [
+        "LANCOOL 3R-X",
+        "Lancool III RGB Black",
+        "G99.LAN3RX.00",
+        "LAN3RX",
+        "PC-LAN3RX",
+        "Lian Li LANCOOL III ATX Mid Tower Black RGB Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 435,
+        "maxCoolerHeightMm": 187,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/07b25123-acb4-43f6-bfc8-2bff8bae0772.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-lancool-205-black",
+      "category": "case",
+      "variantKey": "case:lian-li:lancool-205-black",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li Lancool 205M",
+      "modelKey": "lancool-205-black",
+      "aliases": [
+        "LANCOOL205MBLACK",
+        "LANCOOL 205 M BLACK",
+        "Lian Li Lancool 205M"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 350,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/a0ac389e-1d85-4bae-a5c9-5995d3779162.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-lancool-205-mesh-c-black",
+      "category": "case",
+      "variantKey": "case:lian-li:lancool-205-mesh-c-black",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li LANCOOL 205 Mesh C ATX Mid Tower Case",
+      "modelKey": "lancool-205-mesh-c-black",
+      "aliases": [
+        "G99.OE764CX.00AM",
+        "G99.OE764CP.00",
+        "Lian Li LANCOOL 205 Mesh C ATX Mid Tower Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 350,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/310881c0-0335-4f9d-abc8-9b0edd01ecb3.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-lian-li-a4-h20-a3-mini-itx-desktop-silver-black-mesh-side-panel",
+      "category": "case",
+      "variantKey": "case:lian-li:lian-li-a4-h20-a3-mini-itx-desktop-silver-black-mesh-side-panel",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li A4-H20 A3 Mini-ITX Desktop Silver/Black Mesh Side Panel",
+      "modelKey": "lian-li-a4-h20-a3-mini-itx-desktop-silver-black-mesh-side-panel",
+      "aliases": [
+        "A4-H20 A3",
+        "A4-H20 A3 Silver",
+        "A4-H2O A3 Silver",
+        "A4-H2O A3",
+        "Lian Li A4-H20 A3 Mini-ITX Desktop Silver/Black Mesh Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 322,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/7f9aaaf2-5c12-43f6-bd9a-6bd9b11d8dc4.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-lian-li-o11-air-mini-atx-mid-tower-black-with-tempered-glass-side-panel-and-usb-3-2-gen-2-type-c-usb-3-2-gen-1-type-a",
+      "category": "case",
+      "variantKey": "case:lian-li:lian-li-o11-air-mini-atx-mid-tower-black-with-tempered-glass-side-panel-and-usb-3-2-gen-2-type-c-usb-3-2-gen-1-type-a",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li O11 Air Mini ATX Mid Tower Black with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A",
+      "modelKey": "lian-li-o11-air-mini-atx-mid-tower-black-with-tempered-glass-side-panel-and-usb-3-2-gen-2-type-c-usb-3-2-gen-1-type-a",
+      "aliases": [
+        "Lian Li O11 Air Mini ATX Mid Tower Black with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 362,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/c367e788-8d65-4083-870a-18d7ad974525.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-lian-li-o11-dynamic-evo-atx-mid-tower-black-tinted-tempered-glass-side-panel",
+      "category": "case",
+      "variantKey": "case:lian-li:lian-li-o11-dynamic-evo-atx-mid-tower-black-tinted-tempered-glass-side-panel",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li O11 Dynamic EVO ATX Mid Tower Black Tinted Tempered Glass Side Panel",
+      "modelKey": "lian-li-o11-dynamic-evo-atx-mid-tower-black-tinted-tempered-glass-side-panel",
+      "aliases": [
+        "Lian Li O11 Dynamic EVO ATX Mid Tower Black Tinted Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 426,
+        "maxCoolerHeightMm": 167,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/81f0834f-699c-4a14-8528-070fd8326421.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-o11",
+      "category": "case",
+      "variantKey": "case:lian-li:o11",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li O11 Dynamic EVO XL ATX Full Tower White Tempered Glass, USB 3.2 Gen 2 Type-CUSB 3.2 Gen 1 Type-A",
+      "modelKey": "o11",
+      "aliases": [
+        "O11DEXL-W",
+        "Lian Li O11 Dynamic EVO XL ATX Full Tower White Tempered Glass, USB 3.2 Gen 2 Type-CUSB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 460,
+        "maxCoolerHeightMm": 167,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/5e00115c-0c9a-41f6-9714-d10d20bc81ce.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-o11-dynamic-evo-black",
+      "category": "case",
+      "variantKey": "case:lian-li:o11-dynamic-evo-black",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "LIAN LI O11 Dynamic EVO O11DEX Black Aluminum / Steel / Tempered Glass ATX Mid Tower Computer Case",
+      "modelKey": "o11-dynamic-evo-black",
+      "aliases": [
+        "O11DEX",
+        "O11DEW",
+        "PC-O11DEW",
+        "PC-O11DEW-GA",
+        "LIAN LI O11 Dynamic EVO O11DEX Black Aluminum / Steel / Tempered Glass ATX Mid Tower Computer Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 426,
+        "maxCoolerHeightMm": 167,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/0348175d-007a-47a6-a4bd-db9bf8960f74.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-o11d-evo-rgb-white",
+      "category": "case",
+      "variantKey": "case:lian-li:o11d-evo-rgb-white",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "LIAN LI O11 EVO RGB White Aluminum / Steel / Tempered Glass ATX Mid Tower Computer Case",
+      "modelKey": "o11d-evo-rgb-white",
+      "aliases": [
+        "G99.O11DERGBW.0",
+        "O11DERGBW.US",
+        "O11DERGBW",
+        "G99.O11DERGBW.00",
+        "LIAN LI O11 EVO RGB White Aluminum / Steel / Tempered Glass ATX Mid Tower Computer Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 455.7,
+        "maxCoolerHeightMm": 167,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/a81168bc-869f-4ada-81aa-60f75de27b6a.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-lian-li-sup01",
+      "category": "case",
+      "variantKey": "case:lian-li:sup01",
+      "brand": "Lian Li",
+      "brandKey": "lian-li",
+      "model": "Lian Li SUP01 ATX Mid Tower Black Tempered Glass Side Panel",
+      "modelKey": "sup01",
+      "aliases": [
+        "SUP01X",
+        "G99.SUP01X.00",
+        "PC-SUP01X",
+        "Lian Li SUP01 ATX Mid Tower Black Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 88.2,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/e68e0525-655c-459a-a1fc-c6a215b68c5c.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-3200d",
+      "category": "case",
+      "variantKey": "case:corsair:3200d",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair 3200D RS Smoke",
+      "modelKey": "3200d",
+      "aliases": [
+        "Corsair 3200D RS Smoke"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 165,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/3dabc329-0636-405b-875b-142f36f7a81b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-5000d-wood-rs-modular",
+      "category": "case",
+      "variantKey": "case:corsair:5000d-wood-rs-modular",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair FRAME 5000D WOOD RS Modular Mid-Tower PC Case - White/Oak",
+      "modelKey": "5000d-wood-rs-modular",
+      "aliases": [
+        "Corsair FRAME 5000D WOOD RS Modular Mid-Tower PC Case - White/Oak"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "ITX",
+          "MATX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 450,
+        "maxCoolerHeightMm": 175,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/d3d2199b-bf0b-4aeb-9a77-0552e027cd09.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-frame-4000d-vault-series",
+      "category": "case",
+      "variantKey": "case:corsair:frame-4000d-vault-series",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair FRAME 4000D Vault Series Modular Mid-Tower PC Case – Nova",
+      "modelKey": "frame-4000d-vault-series",
+      "aliases": [
+        "Corsair FRAME 4000D Vault Series Modular Mid-Tower PC Case – Nova"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "ITX",
+          "MATX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 430,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/1bd48682-e6ca-41a0-b07d-4c785f380acb.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-warthog",
+      "category": "case",
+      "variantKey": "case:corsair:warthog",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair WARTHOG OLIVE DRAB",
+      "modelKey": "warthog",
+      "aliases": [
+        "Corsair WARTHOG OLIVE DRAB"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "EATX",
+          "ITX",
+          "ATX"
+        ],
+        "maxGpuLengthMm": 430,
+        "maxCoolerHeightMm": 190,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2026,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/49304391-cb2d-4357-8684-5a87f874b30b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-3000d",
+      "category": "case",
+      "variantKey": "case:corsair:3000d",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair 3000D AIRFLOW ATX Mid Tower White Tempered Glass Side Panel",
+      "modelKey": "3000d",
+      "aliases": [
+        "Corsair 3000D AIRFLOW ATX Mid Tower White Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 360,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/cef6dbd8-3a42-433d-979f-c7dea8e945bc.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-air-5400-lx-r-rgb-icue-link",
+      "category": "case",
+      "variantKey": "case:corsair:air-5400-lx-r-rgb-icue-link",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair AIR 5400 LX-R RGB iCUE LINK White",
+      "modelKey": "air-5400-lx-r-rgb-icue-link",
+      "aliases": [
+        "Corsair AIR 5400 LX-R RGB iCUE LINK White"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 360,
+        "maxCoolerHeightMm": 180,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/7ebdb849-a8df-466f-883a-bb82ac197aaa.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-frame-4500x-lx-r-rgb",
+      "category": "case",
+      "variantKey": "case:corsair:frame-4500x-lx-r-rgb",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair FRAME 4500X LX-R RGB iCUE LINK Panoramic Glass Mid-Tower PC Case White",
+      "modelKey": "frame-4500x-lx-r-rgb",
+      "aliases": [
+        "Corsair FRAME 4500X LX-R RGB iCUE LINK Panoramic Glass Mid-Tower PC Case White"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 460,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/2821f488-b6a1-418f-a06a-87bc3a869c29.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-icue",
+      "category": "case",
+      "variantKey": "case:corsair:icue",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair iCUE 5000T LX RGB ATX Mid Tower Black with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A",
+      "modelKey": "icue",
+      "aliases": [
+        "CC-9011298-WW",
+        "Corsair iCUE 5000T LX RGB ATX Mid Tower Black with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/2d76e4dc-ce7f-453e-b72b-757c675a35f2.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-3500x",
+      "category": "case",
+      "variantKey": "case:corsair:3500x",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair 3500X ATX Mid Tower Black with Tempered Glass Side Panel",
+      "modelKey": "3500x",
+      "aliases": [
+        "Corsair 3500X ATX Mid Tower Black with Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 425,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/990b50c0-7dc7-45ff-80b6-64b2c9d55f6d.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-3500x-call-of-duty-black-ops-6-edition",
+      "category": "case",
+      "variantKey": "case:corsair:3500x-call-of-duty-black-ops-6-edition",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair 3500X ATX Mid Tower Black / Orange CALL OF DUTY BLACK OPS 6 EDITION Tempered Glass",
+      "modelKey": "3500x-call-of-duty-black-ops-6-edition",
+      "aliases": [
+        "Corsair 3500X ATX Mid Tower Black / Orange CALL OF DUTY BLACK OPS 6 EDITION Tempered Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 410,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/4c04ba0e-a6d2-475e-8eec-d26910179f60.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-6500d",
+      "category": "case",
+      "variantKey": "case:corsair:6500d",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair 6500D Airflow ATX Mid Tower Black Tempered Glass",
+      "modelKey": "6500d",
+      "aliases": [
+        "Corsair 6500D Airflow ATX Mid Tower Black Tempered Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 190,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/49310a1f-2c7c-445c-a255-fe40a57c6e89.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-9000d",
+      "category": "case",
+      "variantKey": "case:corsair:9000d",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair 9000D ATX Full Tower RGB AIRFLOW",
+      "modelKey": "9000d",
+      "aliases": [
+        "Corsair 9000D ATX Full Tower RGB AIRFLOW"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 580,
+        "maxCoolerHeightMm": 180,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/6900025e-3f60-4c49-88ef-ef514b145890.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-core",
+      "category": "case",
+      "variantKey": "case:fractal-design:core",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Core 1000 Micro ATX Mid Tower Black USB 3.0",
+      "modelKey": "core",
+      "aliases": [
+        "FD-CA-CORE-1000-USB3-BL",
+        "FD-CA-CORE-1000-USB3",
+        "Fractal Design Core 1000 Micro ATX Mid Tower Black USB 3.0"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 350,
+        "maxCoolerHeightMm": 148,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/11264d2e-d889-49ea-b0c7-342f8040ab19.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-define-7-black-dark-tint-tempered-glass",
+      "category": "case",
+      "variantKey": "case:fractal-design:define-7-black-dark-tint-tempered-glass",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Define 7 Black Brushed Aluminum / Steel E-ATX Silent Modular Dark Tinted Tempered Glass Window Mid Tower Computer Case",
+      "modelKey": "define-7-black-dark-tint-tempered-glass",
+      "aliases": [
+        "FD-C-DEF7A-03",
+        "FD-C-DEF7A-05",
+        "Fractal Design Define 7 Black Brushed Aluminum / Steel E-ATX Silent Modular Dark Tinted Tempered Glass Window Mid Tower Computer Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 491,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/c8de101e-8c42-4116-b205-bc29f7e0246b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-define-7-gray-solid",
+      "category": "case",
+      "variantKey": "case:fractal-design:define-7-gray-solid",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Define 7 Gray Solid Brushed Aluminum/Steel E-ATX Silent Modular Mid Tower Computer Case",
+      "modelKey": "define-7-gray-solid",
+      "aliases": [
+        "FD-C-DEF7A-07",
+        "Fractal Design Define 7 Gray Solid Brushed Aluminum/Steel E-ATX Silent Modular Mid Tower Computer Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "EATX",
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 290,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/16b43d8f-2d7c-4951-b863-e4847853991a.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-define-7-white-solid",
+      "category": "case",
+      "variantKey": "case:fractal-design:define-7-white-solid",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Define 7 White Solid Brushed Aluminum/Steel E-ATX Silent Modular Mid Tower Computer Case",
+      "modelKey": "define-7-white-solid",
+      "aliases": [
+        "FD-C-DEF7A-09",
+        "FD-C-DEF7A-06",
+        "Fractal Design Define 7 White Solid Brushed Aluminum/Steel E-ATX Silent Modular Mid Tower Computer Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "EATX",
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 470,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/c61844c9-d576-4ce0-a44e-48afcecd84b1.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-define-r6-tempered-glass-black",
+      "category": "case",
+      "variantKey": "case:fractal-design:define-r6-tempered-glass-black",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Define R6 Black",
+      "modelKey": "define-r6-tempered-glass-black",
+      "aliases": [
+        "FD-CA-DEF-R6-BK-TG",
+        "FD-CA-DEF-R6C-GY-TGL",
+        "Define R6 Black"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 440,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/6edf32dc-86d3-4050-a964-5aad93b22454.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-era-2-blue-brown",
+      "category": "case",
+      "variantKey": "case:fractal-design:era-2-blue-brown",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Era 2 Mini ITX Tower Case",
+      "modelKey": "era-2-blue-brown",
+      "aliases": [
+        "FD-C-ERA2N-03",
+        "Fractal Design Era 2 Mini ITX Tower Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 326,
+        "maxCoolerHeightMm": 70,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/506a8bad-c50b-407d-abba-e11c58c20490.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-era-carbon",
+      "category": "case",
+      "variantKey": "case:fractal-design:era-carbon",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Era ITX Mini Tower Case (Carbon with Tempered Glass)",
+      "modelKey": "era-carbon",
+      "aliases": [
+        "FD-CA-ERA-ITX-BK",
+        "Fractal Design Era ITX Mini Tower Case (Carbon with Tempered Glass)"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 295,
+        "maxCoolerHeightMm": 120,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/0579bb64-a706-4b2d-b880-eaf6b8c6c602.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-focus-2",
+      "category": "case",
+      "variantKey": "case:fractal-design:focus-2",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Focus 2 ATX Mid Tower White / Black Tempered Glass Side Panel",
+      "modelKey": "focus-2",
+      "aliases": [
+        "Fractal Design Focus 2 ATX Mid Tower White / Black Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 405,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/da4825ac-f9d3-4c87-a17b-196b32361be3.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-fractal-design-terra-mini-itx-desktop",
+      "category": "case",
+      "variantKey": "case:fractal-design:fractal-design-terra-mini-itx-desktop",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Terra Mini ITX Desktop",
+      "modelKey": "fractal-design-terra-mini-itx-desktop",
+      "aliases": [
+        "Fractal Design Terra Mini ITX Desktop"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 322,
+        "maxCoolerHeightMm": 48,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/b8a437a8-cf72-4eea-933f-53cf0a4bf24d.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-meshify",
+      "category": "case",
+      "variantKey": "case:fractal-design:meshify",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Meshify C ATX Mid Tower Black",
+      "modelKey": "meshify",
+      "aliases": [
+        "FD-CA-MESH-C-BKO",
+        "Fractal Design Meshify C ATX Mid Tower Black"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 315,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/0000caee-142c-48f6-99be-9c6f4dd18845.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-meshify-2-lite-rgb",
+      "category": "case",
+      "variantKey": "case:fractal-design:meshify-2-lite-rgb",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Meshify 2 Lite RGB ATX Mid Tower Black Tempered Glass",
+      "modelKey": "meshify-2-lite-rgb",
+      "aliases": [
+        "FD-C-MEL2A-05",
+        "Fractal Design Meshify 2 Lite RGB ATX Mid Tower Black Tempered Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 450,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/7833c0c6-b639-4461-b749-f1678b88edb6.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-meshify-3-ambience-pro-rgb-black",
+      "category": "case",
+      "variantKey": "case:fractal-design:meshify-3-ambience-pro-rgb-black",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Meshify 3 Ambience Pro RGB ATX Mid Tower Black with Tinted Tempered Glass Side Panel and USB 3.2 Gen 2x2 Type-C, USB 3.2 Gen 1 Type-A",
+      "modelKey": "meshify-3-ambience-pro-rgb-black",
+      "aliases": [
+        "FD-C-MES3A-03",
+        "Fractal Design Meshify 3 Ambience Pro RGB ATX Mid Tower Black with Tinted Tempered Glass Side Panel and USB 3.2 Gen 2x2 Type-C, USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 349,
+        "maxCoolerHeightMm": 173,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/575890ce-140f-4261-bbf7-93120723e97d.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-mood",
+      "category": "case",
+      "variantKey": "case:fractal-design:mood",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Mood Mini-ITX Tower Black Mesh Side Panel",
+      "modelKey": "mood",
+      "aliases": [
+        "FD-C-MOD1N-02",
+        "Fractal Design Mood Mini-ITX Tower Black Mesh Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 325,
+        "maxCoolerHeightMm": 114,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/220e6430-b81d-44ef-a838-36334295c5a8.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-node-304",
+      "category": "case",
+      "variantKey": "case:fractal-design:node-304",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Node 304 Mini-ITX Tower Black / White with USB 3.2 Gen 1 Type-A",
+      "modelKey": "node-304",
+      "aliases": [
+        "FD-CA-NODE-304-BL",
+        "Fractal Design Node 304 Mini-ITX Tower Black / White with USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 310,
+        "maxCoolerHeightMm": 165,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/1fd8dd0a-d739-41a1-b278-7bb4b5b70f5c.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-north",
+      "category": "case",
+      "variantKey": "case:fractal-design:north",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design North ATX Mid Tower Charcoal Black with Mesh Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A",
+      "modelKey": "north",
+      "aliases": [
+        "FD-C-NOR1C-01",
+        "Fractal Design North ATX Mid Tower Charcoal Black with Mesh Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 355,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/346e977f-72ea-48ac-821e-a6d0779f54f0.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-north-xl",
+      "category": "case",
+      "variantKey": "case:fractal-design:north-xl",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design North XL ATX Full Tower Black with Mesh Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A",
+      "modelKey": "north-xl",
+      "aliases": [
+        "FD-C-NOR1X-01",
+        "Fractal Design North XL ATX Full Tower Black with Mesh Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 413,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/0caedd51-ca9c-43a7-8f1c-d79ace9df282.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-north-xl-rc",
+      "category": "case",
+      "variantKey": "case:fractal-design:north-xl-rc",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design North XL RC ATX Full Tower Chalk White with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C / USB 3.2 Gen 1 Type-A",
+      "modelKey": "north-xl-rc",
+      "aliases": [
+        "FD-C-NOR1X-06",
+        "Fractal Design North XL RC ATX Full Tower Chalk White with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C / USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 413,
+        "maxCoolerHeightMm": 169,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/4b307959-2767-4a04-baf3-d9213293d320.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-pop-air-black-solid",
+      "category": "case",
+      "variantKey": "case:fractal-design:pop-air-black-solid",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Pop Air Black ATX High-Airflow Solid Panel Mid Tower Computer Case",
+      "modelKey": "pop-air-black-solid",
+      "aliases": [
+        "FD-C-POA1A-01",
+        "FD-C-POR1A-06",
+        "Fractal Design Pop Air Black ATX High-Airflow Solid Panel Mid Tower Computer Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 405,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/1c363f22-e0a3-4648-bbbb-580fd06e82ae.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-pop-mini-silent-black",
+      "category": "case",
+      "variantKey": "case:fractal-design:pop-mini-silent-black",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Pop Mini Micro ATX Mid Tower Black Silent",
+      "modelKey": "pop-mini-silent-black",
+      "aliases": [
+        "FD-C-POS1M-01",
+        "Fractal Design Pop Mini Micro ATX Mid Tower Black Silent"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 340,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/170ea77f-4033-4739-ab7a-78aec2c373cc.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-torrent-black-rgb-tg-light-tint",
+      "category": "case",
+      "variantKey": "case:fractal-design:torrent-black-rgb-tg-light-tint",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Torrent Compact  RGB TG Light Tint ATX Mid Tower Case",
+      "modelKey": "torrent-black-rgb-tg-light-tint",
+      "aliases": [
+        "FD-C-TOR1C-02",
+        "FD-C-TOR1A-04",
+        "Fractal Design Torrent Compact  RGB TG Light Tint ATX Mid Tower Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 330,
+        "maxCoolerHeightMm": 174,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/e25cf31b-4b91-4f29-95e4-3f2c13aec163.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-torrent-nano",
+      "category": "case",
+      "variantKey": "case:fractal-design:torrent-nano",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Torrent Nano Mini-ITX Tower Black",
+      "modelKey": "torrent-nano",
+      "aliases": [
+        "FD-C-TOR1N-04",
+        "Fractal Design Torrent Nano Mini-ITX Tower Black"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 335,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/1ff38607-62b4-4356-a2cd-79998b51b885.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-fractal-design-torrent-white-rgb-tg-clear-tint",
+      "category": "case",
+      "variantKey": "case:fractal-design:torrent-white-rgb-tg-clear-tint",
+      "brand": "Fractal Design",
+      "brandKey": "fractal-design",
+      "model": "Fractal Design Torrent EATX Mid Tower White RGB Tempered Glass",
+      "modelKey": "torrent-white-rgb-tg-clear-tint",
+      "aliases": [
+        "FD-C-TOR1A-07",
+        "Fractal Design Torrent EATX Mid Tower White RGB Tempered Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 461,
+        "maxCoolerHeightMm": 188,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/0aaeae5d-c1e4-4805-8a3d-22981b4fc4f4.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-nzxt-h9-flow-2025",
+      "category": "case",
+      "variantKey": "case:nzxt:h9-flow-2025",
+      "brand": "NZXT",
+      "brandKey": "nzxt",
+      "model": "NZXT H9 Flow (2025) ATX Mid Tower White Tempered Glass Side Panel",
+      "modelKey": "h9-flow-2025",
+      "aliases": [
+        "NZXT H9 Flow (2025) ATX Mid Tower White Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 459,
+        "maxCoolerHeightMm": 165,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "current",
+      "releaseYear": 2025,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/407abc4e-be29-4dc4-9830-6877830101bf.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-nzxt-h5-starfield-limited-edition",
+      "category": "case",
+      "variantKey": "case:nzxt:h5-starfield-limited-edition",
+      "brand": "NZXT",
+      "brandKey": "nzxt",
+      "model": "NZXT H5 Flow Starfield Limited Edition ATX Mid Tower Cabinet (White)",
+      "modelKey": "h5-starfield-limited-edition",
+      "aliases": [
+        "NZXT H5 Flow Starfield Limited Edition ATX Mid Tower Cabinet (White)"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 365,
+        "maxCoolerHeightMm": 165,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/d99436b5-1e70-438c-960d-c3b4b157f186.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-nzxt-h7-flow-2024",
+      "category": "case",
+      "variantKey": "case:nzxt:h7-flow-2024",
+      "brand": "NZXT",
+      "brandKey": "nzxt",
+      "model": "NZXT H7 Flow (2024) ATX Mid Tower Black with Tempered Glass Side Panel and USB 3.2 Gen 2x2 Type-C USB 3.2 Gen 1 Type-A",
+      "modelKey": "h7-flow-2024",
+      "aliases": [
+        "NZXT H7 Flow (2024) ATX Mid Tower Black with Tempered Glass Side Panel and USB 3.2 Gen 2x2 Type-C USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX",
+          "EATX"
+        ],
+        "maxGpuLengthMm": 410,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/03aec929-39f5-43c7-8396-3de12002b795.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-ax700",
+      "category": "case",
+      "variantKey": "case:thermaltake:ax700",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake AX700 ATX Full Tower Black with Mesh Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A",
+      "modelKey": "ax700",
+      "aliases": [
+        "CA-11B-00F1NN-00",
+        "Thermaltake AX700 ATX Full Tower Black with Mesh Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 630,
+        "maxCoolerHeightMm": 190,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/19f9a8f9-dbe9-4821-aded-eb1263186735.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-ceres",
+      "category": "case",
+      "variantKey": "case:thermaltake:ceres",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake Ceres 300 ATX Mid Tower Green Tempered Glass ARGB",
+      "modelKey": "ceres",
+      "aliases": [
+        "CA-1Y2-00MEWN-00",
+        "Thermaltake Ceres 300 ATX Mid Tower Green Tempered Glass ARGB"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 370,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/05914d55-84fa-4f6d-9b3e-d5c47097cbbb.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-core-tempered-glass-edition",
+      "category": "case",
+      "variantKey": "case:thermaltake:core-tempered-glass-edition",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake Core V71 TG ATX Full Tower Case",
+      "modelKey": "core-tempered-glass-edition",
+      "aliases": [
+        "CA-1B6-00F1WN-04",
+        "Thermaltake Core V71 TG ATX Full Tower Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 480,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/733f8afc-e24b-4fbc-8199-dcf123d48c8b.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-cte",
+      "category": "case",
+      "variantKey": "case:thermaltake:cte",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake CTE T500 Air ATX Full Tower White Tempered Glass Side Panel",
+      "modelKey": "cte",
+      "aliases": [
+        "CA-1X8-00F6WN-00",
+        "Thermaltake CTE T500 Air ATX Full Tower White Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 385,
+        "maxCoolerHeightMm": 195,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/0a0ef4d8-1875-4268-97a5-f28829619110.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-cte-c750-argb-black",
+      "category": "case",
+      "variantKey": "case:thermaltake:cte-c750-argb-black",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake CTE C750 ARGB ATX Full Tower Black Tempered Glass Side Panel",
+      "modelKey": "cte-c750-argb-black",
+      "aliases": [
+        "CA-1X6-00F1WN-01",
+        "Thermaltake CTE C750 ARGB ATX Full Tower Black Tempered Glass Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 370,
+        "maxCoolerHeightMm": 190,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/e2ad11d7-f08e-4142-b7e9-48aec125a332.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-h-570-tg-argb-snow-white",
+      "category": "case",
+      "variantKey": "case:thermaltake:h-570-tg-argb-snow-white",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake H570 ATX Mid Tower White Tempered Glass ARGB",
+      "modelKey": "h-570-tg-argb-snow-white",
+      "aliases": [
+        "CA-1T9-00M6WN-01",
+        "CA-1T9-00M6WN-00",
+        "Thermaltake H570 ATX Mid Tower White Tempered Glass ARGB"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 375,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/3d27fdd9-bc63-4a3e-a137-250da2d72e55.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-h550",
+      "category": "case",
+      "variantKey": "case:thermaltake:h550",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake H550 ATX Mid Tower Black Tempered Glass ARGB",
+      "modelKey": "h550",
+      "aliases": [
+        "CA-1P4-00M1WN-00",
+        "Thermaltake H550 ATX Mid Tower Black Tempered Glass ARGB"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 300,
+        "maxCoolerHeightMm": 165,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/ad0ea57c-6340-4cbf-bece-36e9927d10dc.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-level",
+      "category": "case",
+      "variantKey": "case:thermaltake:level",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake Level 20 RS ARGB ATX Mid Tower Black with Tempered Glass Side Panel and USB 3.2 Gen 1 Type-A USB 2.0 Type-A",
+      "modelKey": "level",
+      "aliases": [
+        "CA-1P8-00M1WN-00",
+        "Thermaltake Level 20 RS ARGB ATX Mid Tower Black with Tempered Glass Side Panel and USB 3.2 Gen 1 Type-A USB 2.0 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 172,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/12f47b35-0bcd-43d1-bbcf-af4d45ceb361.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-level-20",
+      "category": "case",
+      "variantKey": "case:thermaltake:level-20",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake Level 20 MT ARGB Mid Tower Chassis",
+      "modelKey": "level-20",
+      "aliases": [
+        "CA-1M7-00M1WN-00",
+        "Thermaltake Level 20 MT ARGB Mid Tower Chassis"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 366,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/7794911d-074d-40a2-91fc-aebab4aadd29.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-level-20-snow",
+      "category": "case",
+      "variantKey": "case:thermaltake:level-20-snow",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Level 20 HT Black",
+      "modelKey": "level-20-snow",
+      "aliases": [
+        "CA-1P6-00F6WN-00",
+        "CA-1P6-00F1WN-00",
+        "Level 20 HT Black"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "EATX",
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": 260,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/36949e18-b413-425c-a951-e51b704bef00.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-level-20-vt",
+      "category": "case",
+      "variantKey": "case:thermaltake:level-20-vt",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake Level 20 VT MicroATX Desktop Case",
+      "modelKey": "level-20-vt",
+      "aliases": [
+        "CA-1L2-00S1WN-00",
+        "Thermaltake Level 20 VT MicroATX Desktop Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 350,
+        "maxCoolerHeightMm": 185,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/8408651e-0e29-4d34-a1f9-4f091c659b96.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-s-series",
+      "category": "case",
+      "variantKey": "case:thermaltake:s-series",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake S100 Tempered Glass Micro Chassis",
+      "modelKey": "s-series",
+      "aliases": [
+        "CA-1Q9-00S1WN-00",
+        "CA-1Q9-00S6WN-00",
+        "Thermaltake S100 Tempered Glass Micro Chassis"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 330,
+        "maxCoolerHeightMm": 165,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/8cfaa079-9c84-4e82-a31c-bd329a569790.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-s200",
+      "category": "case",
+      "variantKey": "case:thermaltake:s200",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake S200 ATX Mid Tower White Tempered Glass Side Panel ARGB",
+      "modelKey": "s200",
+      "aliases": [
+        "CA-1X2-00M6WN-00",
+        "Thermaltake S200 ATX Mid Tower White Tempered Glass Side Panel ARGB"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 330,
+        "maxCoolerHeightMm": 166,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/34d2cfd3-742e-40d9-bcfe-4dcac3173d5c.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-the-tower-250",
+      "category": "case",
+      "variantKey": "case:thermaltake:the-tower-250",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake The Tower 250 Mini-ITX Tower Blue / Pink with Tempered Glass Side Panel, USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A, and Dimensions 300 x 281 x 506",
+      "modelKey": "the-tower-250",
+      "aliases": [
+        "CA-1Z9-00SLWN-00",
+        "Thermaltake The Tower 250 Mini-ITX Tower Blue / Pink with Tempered Glass Side Panel, USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A, and Dimensions 300 x 281 x 506"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 360,
+        "maxCoolerHeightMm": 210,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/2b71e7ab-5fe2-43c3-bcba-7ef7fad882eb.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-tower-300-black",
+      "category": "case",
+      "variantKey": "case:thermaltake:tower-300-black",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake Tower 300 Black Micro-ATX Case; 2x140mm CT Fan Included; Support Up to 420mm Radiator; Horizontal display capable with optional Chassis Stand Kit/Optional LCD Kit; CA-1Y4-00S1WN-00",
+      "modelKey": "tower-300-black",
+      "aliases": [
+        "CA-1Y4-00S1WN-00",
+        "CA1Y400S1WN00",
+        "Thermaltake Tower 300 Black Micro-ATX Case; 2x140mm CT Fan Included; Support Up to 420mm Radiator; Horizontal display capable with optional Chassis Stand Kit/Optional LCD Kit; CA-1Y4-00S1WN-00"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 280,
+        "maxCoolerHeightMm": 210,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/19cb9d3e-0c55-4ac2-9822-5eacbd0462e0.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-tr100",
+      "category": "case",
+      "variantKey": "case:thermaltake:tr100",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake TR100 Mini-ITX Desktop Green / Black Mesh Side Panel",
+      "modelKey": "tr100",
+      "aliases": [
+        "CA-11A-00SENN-00",
+        "Thermaltake TR100 Mini-ITX Desktop Green / Black Mesh Side Panel"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 360,
+        "maxCoolerHeightMm": 68,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/49bd62ad-9121-45d3-ba7f-1a727efea0e0.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-tt-premium-s300-tg-black-s300-black",
+      "category": "case",
+      "variantKey": "case:thermaltake:tt-premium-s300-tg-black-s300-black",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake S300 Tempered Glass Edition ATX Mid-Tower Computer Case with 120mm Rear Fan Pre-Installed CA-1P5-00M1WN-00",
+      "modelKey": "tt-premium-s300-tg-black-s300-black",
+      "aliases": [
+        "CA-1P5-00M1WN-00",
+        "CA-1Q9-00S1WN-00",
+        "Thermaltake S300 Tempered Glass Edition ATX Mid-Tower Computer Case with 120mm Rear Fan Pre-Installed CA-1P5-00M1WN-00"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 360,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/8a1d80f9-0ef5-4fe0-a67b-57c1fad6320a.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-thermaltake-view-tempered-glass-edition",
+      "category": "case",
+      "variantKey": "case:thermaltake:view-tempered-glass-edition",
+      "brand": "Thermaltake",
+      "brandKey": "thermaltake",
+      "model": "Thermaltake View 31 Tempered Glass Edition",
+      "modelKey": "view-tempered-glass-edition",
+      "aliases": [
+        "CA-1H8-00M1WN-00",
+        "Thermaltake View 31 Tempered Glass Edition"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 420,
+        "maxCoolerHeightMm": 180,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/81434fad-afe9-4e00-9517-f7729d80debe.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-cooler-master-elite-301",
+      "category": "case",
+      "variantKey": "case:cooler-master:elite-301",
+      "brand": "Cooler Master",
+      "brandKey": "cooler-master",
+      "model": "Cooler Master Elite 301 Micro ATX Mid Tower Black Tempered Glass",
+      "modelKey": "elite-301",
+      "aliases": [
+        "Cooler Master Elite 301 Micro ATX Mid Tower Black Tempered Glass"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 365,
+        "maxCoolerHeightMm": 163.5,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/4faf901b-b96c-4d96-97dc-7eaed0197ea8.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-cooler-master-masterbox-nr200",
+      "category": "case",
+      "variantKey": "case:cooler-master:masterbox-nr200",
+      "brand": "Cooler Master",
+      "brandKey": "cooler-master",
+      "model": "Cooler Master MasterBox NR200 Mini-ITX Desktop White with Front Panel USB 3.2 Gen 1 Type-A",
+      "modelKey": "masterbox-nr200",
+      "aliases": [
+        "Cooler Master MasterBox NR200 Mini-ITX Desktop White with Front Panel USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 330,
+        "maxCoolerHeightMm": 155,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/dea5730a-5872-479a-9b62-529135905669.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-cooler-master-masterbox-nr200p-v2",
+      "category": "case",
+      "variantKey": "case:cooler-master:masterbox-nr200p-v2",
+      "brand": "Cooler Master",
+      "brandKey": "cooler-master",
+      "model": "Cooler Master NR200P V2 Mini-ITX Case",
+      "modelKey": "masterbox-nr200p-v2",
+      "aliases": [
+        "Cooler Master NR200P V2 Mini-ITX Case"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 356,
+        "maxCoolerHeightMm": 67,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "previous",
+      "releaseYear": 2024,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/44ab0fa6-87df-4b80-888c-e9e000d067ec.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-2000d-airflow-white",
+      "category": "case",
+      "variantKey": "case:corsair:2000d-airflow-white",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "Corsair iCUE 2000D RGB AIRFLOW Mini-ITX Mini Tower Computer Case - White",
+      "modelKey": "2000d-airflow-white",
+      "aliases": [
+        "CC-9011247-WW",
+        "CC-9011245-WW",
+        "Corsair iCUE 2000D RGB AIRFLOW Mini-ITX Mini Tower Computer Case - White"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ITX"
+        ],
+        "maxGpuLengthMm": 320,
+        "maxCoolerHeightMm": 165,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/cedd37e9-290b-45a9-92d9-f0abadce19c8.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-280x-black",
+      "category": "case",
+      "variantKey": "case:corsair:280x-black",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "CORSAIR CRYSTAL 280X RGB White Micro-ATX Case, 2 RGB Fans, Lighting Node PRO included, Tempered Glass - Black (CC-9011135-WW)",
+      "modelKey": "280x-black",
+      "aliases": [
+        "CC-9011135-WW",
+        "CC-9011137-WW",
+        "CORSAIR CRYSTAL 280X RGB White Micro-ATX Case, 2 RGB Fans, Lighting Node PRO included, Tempered Glass - Black (CC-9011135-WW)"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 300,
+        "maxCoolerHeightMm": 150,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/e8469e52-6fa5-41d9-a2fe-1004fbf739e4.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-corsair-carbide-series-275r",
+      "category": "case",
+      "variantKey": "case:corsair:carbide-series-275r",
+      "brand": "Corsair",
+      "brandKey": "corsair",
+      "model": "CORSAIR CARBIDE 275R Mid-Tower Gaming Case, Tempered Glass- Black (CC-9011132-WW)",
+      "modelKey": "carbide-series-275r",
+      "aliases": [
+        "CC-9011132-WW",
+        "CC-9011181-WW",
+        "CORSAIR CARBIDE 275R Mid-Tower Gaming Case, Tempered Glass- Black (CC-9011132-WW)"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 370,
+        "maxCoolerHeightMm": 170,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/4edff472-0c03-4e39-8b55-046e30585f65.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-jonsbo-bo400",
+      "category": "case",
+      "variantKey": "case:jonsbo:bo400",
+      "brand": "Jonsbo",
+      "brandKey": "jonsbo",
+      "model": "Jonsbo BO400 ATX Mid Tower Gray / Black Tempered Glass Side Panel, USB 3.2 Gen 2 Type-C USB 3.2 Gen 1 Type-A",
+      "modelKey": "bo400",
+      "aliases": [
+        "bo400_gray",
+        "Jonsbo BO400 ATX Mid Tower Gray / Black Tempered Glass Side Panel, USB 3.2 Gen 2 Type-C USB 3.2 Gen 1 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 435,
+        "maxCoolerHeightMm": null,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/2a44140b-2b36-478f-9225-470f0f4bbf36.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-segotep-argus",
+      "category": "case",
+      "variantKey": "case:segotep:argus",
+      "brand": "Segotep",
+      "brandKey": "segotep",
+      "model": "Segotep Argus ATX Mid Tower Black Tempered Glass Side Panel USB 3.2 Gen 1 Type-A USB 2.0 Type-A",
+      "modelKey": "argus",
+      "aliases": [
+        "CP-ST-ATX-ARGUS",
+        "Segotep Argus ATX Mid Tower Black Tempered Glass Side Panel USB 3.2 Gen 1 Type-A USB 2.0 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 323,
+        "maxCoolerHeightMm": null,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/b9211763-cfed-4f1f-b282-e51d69440cec.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-aigo-az300",
+      "category": "case",
+      "variantKey": "case:aigo:az300",
+      "brand": "aigo",
+      "brandKey": "aigo",
+      "model": "aigo AZ300 ATX Mid Tower Black Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A, USB 2.0 Type-A",
+      "modelKey": "az300",
+      "aliases": [
+        "AZ300 Black",
+        "aigo AZ300 ATX Mid Tower Black Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A, USB 2.0 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 400,
+        "maxCoolerHeightMm": null,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/ca0f6d6d-0120-4647-8f85-53779bf65d5e.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    },
+    {
+      "id": "part-case-golden-field-mage",
+      "category": "case",
+      "variantKey": "case:golden-field:mage",
+      "brand": "Golden Field",
+      "brandKey": "golden-field",
+      "model": "Golden Field MAGE ATX Mid Tower Pink / Black with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A, USB 2.0 Type-A",
+      "modelKey": "mage",
+      "aliases": [
+        "MAGE-P",
+        "Golden Field MAGE ATX Mid Tower Pink / Black with Tempered Glass Side Panel and USB 3.2 Gen 2 Type-C, USB 3.2 Gen 1 Type-A, USB 2.0 Type-A"
+      ],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": [
+          "ATX",
+          "MATX",
+          "ITX"
+        ],
+        "maxGpuLengthMm": 350,
+        "maxCoolerHeightMm": null,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": null
+      },
+      "lifecycle": "eol",
+      "releaseYear": null,
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "buildcores-opendb",
+          "url": "https://github.com/buildcores/buildcores-open-db/blob/main/open-db/PCCase/f99f92f7-803e-4184-93ea-e4b0882d4661.json",
+          "fetchedAt": "2026-10-12T00:32:47.478+00:00",
+          "grade": "E2",
+          "authority": "S2-curated"
+        }
+      ],
+      "updatedAt": "2026-10-12T00:32:47.478+00:00"
+    }
+  ]
+}

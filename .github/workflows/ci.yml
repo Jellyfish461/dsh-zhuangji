@@ -1,0 +1,61 @@
+name: CI
+
+# 门槛来源：docs/PROJECT.md §11 完成定义
+#   typecheck / lint 全 0 error、测试全绿
+# 以及 §6 阶段 A5：构建产物必须与源码同步（防"改了 core 忘了重建 lib"这一静默故障）
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck
+        run: pnpm -w typecheck
+
+      - name: Lint
+        run: pnpm -w lint
+
+      - name: Test
+        run: pnpm -w test
+
+      # 🔴 关键一步：插件把 core 内联进 lib/index.js，产物是**提交入库**的。
+      # 若有人改了 core/数据却忘了 `pnpm --filter dsh-plugin-zhuangji build`，
+      # 仓库里就会留着与源码不一致的产物 —— 用户装到的是旧规则，且没有任何测试会报错。
+      # 这里重新构建一次，然后用 `git status --porcelain`（含未跟踪文件）比对。
+      - name: Build plugin
+        run: pnpm --filter dsh-plugin-zhuangji build
+
+      - name: Build output must match committed artifacts
+        run: |
+          if [ -n "$(git status --porcelain packages/dsh-plugin)" ]; then
+            echo "::error::插件构建产物与提交不一致 —— 请运行 pnpm --filter dsh-plugin-zhuangji build 并提交结果"
+            git status --porcelain packages/dsh-plugin
+            git --no-pager diff --stat packages/dsh-plugin
+            exit 1
+          fi
+          echo "构建产物与提交一致 ✅"
+
+      # 把"打包清单"也纳入 CI：`files` 引用了不存在的路径时 npm 会**静默忽略**，
+      # 这类缺陷不会让任何测试变红（历史上许可证就这样漏发过一次）。
+      - name: Pack manifest sanity
+        run: node tools/check-pack.mjs
+
+      - name: Doc links
+        run: pwsh -File tools/check-doc-links.ps1

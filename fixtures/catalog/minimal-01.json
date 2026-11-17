@@ -1,0 +1,569 @@
+{
+  "version": "0.1.0-mvp0",
+  "updatedAt": "2026-02-15T00:00:00+08:00",
+  "_note": "MVP-0 最小型号库。字段刻意留有 null —— 这正是要测试 CoverageGap 的场景。数据取自 ZOL 真实配置单与公开规格。",
+  "parts": [
+    {
+      "id": "part-cpu-amd-9800x3d",
+      "category": "cpu",
+      "variantKey": "cpu:amd:9800x3d",
+      "brand": "AMD",
+      "brandKey": "amd",
+      "model": "Ryzen 7 9800X3D",
+      "modelKey": "9800x3d",
+      "aliases": ["9800X3D", "R7 9800X3D", "锐龙7 9800X3D"],
+      "specs": {
+        "kind": "cpu",
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGhz": 4.7,
+        "boostClockGhz": 5.2,
+        "tdpW": 120,
+        "pl2W": 162,
+        "hasIgpu": true,
+        "memoryTypes": ["DDR5"],
+        "maxMemoryMts": 5600,
+        "pcieVersion": 5,
+        "pcieLanes": 24,
+        "generation": "Zen5"
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/cpu/index2113342.shtml",
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-motherboard-msi-x870e-carbon-wifi",
+      "category": "motherboard",
+      "variantKey": "motherboard:msi:mpg-x870e-carbon-wifi",
+      "brand": "微星",
+      "brandKey": "msi",
+      "model": "MPG X870E CARBON WIFI",
+      "modelKey": "mpg-x870e-carbon-wifi",
+      "aliases": ["X870E CARBON", "MPG X870E CARBON"],
+      "specs": {
+        "kind": "motherboard",
+        "socket": "AM5",
+        "chipset": "X870E",
+        "formFactor": "ATX",
+        "memoryType": "DDR5",
+        "memorySlots": 4,
+        "maxMemoryMts": 8400,
+        "vrmPhases": 18,
+        "m2Slots": 4,
+        "sataPorts": 4,
+        "hasFrontUsbC": true,
+        "biosMinCpuGeneration": null
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/motherboard/index2109000.shtml",
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-memory-teamgroup-xtreem-ddr5-8200-48g",
+      "category": "memory",
+      "variantKey": "memory:teamgroup:xtreem-zenith:ddr5-8200-48g-kit2",
+      "brand": "十铨科技",
+      "brandKey": "teamgroup",
+      "model": "XTREEM 幻镜 DDR5 8200 48GB（2×24GB）",
+      "modelKey": "xtreem-zenith",
+      "aliases": ["XTREEM 幻镜", "T-FORCE XTREEM"],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR5",
+        "totalCapacityGb": 48,
+        "kitCount": 2,
+        "perStickGb": 24,
+        "speedMts": 8200,
+        "casLatency": null,
+        "rank": null,
+        "voltage": null,
+        "expoProfile": true,
+        "xmpProfile": true
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/memory/index2109150.shtml",
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-storage-zhitai-tipro9000-2tb",
+      "category": "storage",
+      "variantKey": "storage:zhitai:tipro9000:2tb",
+      "brand": "致态",
+      "brandKey": "zhitai",
+      "model": "TiPro9000 2TB",
+      "modelKey": "tipro9000",
+      "aliases": ["TiPro9000", "致态 TiPro9000"],
+      "specs": {
+        "kind": "storage",
+        "interface": "NVMe",
+        "capacityGb": 2000,
+        "nand": "TLC",
+        "hasDram": true,
+        "tbw": 1200,
+        "formFactor": "M.2 2280",
+        "pcieVersion": 5
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/solid_state_drive/index2117181.shtml",
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-gpu-galax-5070ti-moren-oc-16g",
+      "category": "gpu",
+      "variantKey": "gpu:galax:5070ti-moren-oc:16g",
+      "brand": "影驰",
+      "brandKey": "galax",
+      "model": "GeForce RTX 5070 Ti 魔刃 OC",
+      "modelKey": "5070ti-moren-oc",
+      "aliases": ["5070 Ti 魔刃", "RTX5070Ti 魔刃 OC"],
+      "specs": {
+        "kind": "gpu",
+        "chipset": "RTX 5070 Ti",
+        "vramGb": 16,
+        "vramType": "GDDR7",
+        "lengthMm": null,
+        "thicknessSlots": null,
+        "powerConnectors": null,
+        "tdpW": 300,
+        "peakPowerW": null,
+        "pcieVersion": 5,
+        "pcieLanes": 16
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/vga/index2121384.shtml",
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-psu-seasonic-focus-gx-850",
+      "category": "psu",
+      "variantKey": "psu:seasonic:focus-gx:850w",
+      "brand": "海韵",
+      "brandKey": "seasonic",
+      "model": "FOCUS GX-850",
+      "modelKey": "focus-gx",
+      "aliases": ["FOCUS GX850", "海韵 GX-850"],
+      "specs": {
+        "kind": "psu",
+        "wattageW": 850,
+        "efficiency": "80Plus Gold",
+        "modular": "full",
+        "lengthMm": 140,
+        "connectors": null,
+        "atxVersion": "ATX 3.0"
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/power/index1379628.shtml",
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-cooler-corsair-titan-360-rx-rgb",
+      "category": "cooler",
+      "variantKey": "cooler:corsair:titan-360-rx-rgb",
+      "brand": "美商海盗船",
+      "brandKey": "corsair",
+      "model": "TITAN 360 RX RGB",
+      "modelKey": "titan-360-rx-rgb",
+      "aliases": ["TITAN 360 RX", "海盗船 TITAN 360"],
+      "specs": {
+        "kind": "cooler",
+        "type": "aio",
+        "tdpRatingW": 300,
+        "heightMm": null,
+        "radiatorSizeMm": 360,
+        "supportedSockets": ["AM5", "AM4", "LGA1851", "LGA1700"],
+        "noiseDb": null
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/cooling_product/index2114874.shtml",
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-case-asus-tuf-gaming-gt501",
+      "category": "case",
+      "variantKey": "case:asus:tuf-gaming-gt501",
+      "brand": "华硕",
+      "brandKey": "asus",
+      "model": "TUF GAMING GT501",
+      "modelKey": "tuf-gaming-gt501",
+      "aliases": ["GT501", "TUF GT501"],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": ["ATX", "MATX", "ITX", "EATX"],
+        "maxGpuLengthMm": null,
+        "maxCoolerHeightMm": null,
+        "radiatorSupport": null,
+        "fanSlots": null,
+        "includedFans": null,
+        "frontUsbC": false
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/case/index1270509.shtml",
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-monitor-aoc-ag277ux",
+      "category": "monitor",
+      "variantKey": "monitor:aoc:ag277ux",
+      "brand": "AOC",
+      "brandKey": "aoc",
+      "model": "AG277UX",
+      "modelKey": "ag277ux",
+      "aliases": ["AG277UX"],
+      "specs": {
+        "kind": "extra",
+        "resolution": "3840x2160",
+        "refreshHz": 160,
+        "panel": "IPS"
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/lcd/index2144651.shtml",
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-keyboard-mouse-razer-sano-akuma",
+      "category": "keyboard_mouse",
+      "variantKey": "keyboard_mouse:razer:sano-akuma-lite",
+      "brand": "Razer",
+      "brandKey": "razer",
+      "model": "萨诺狼蛛轻装版 + 狂蛇轻装版",
+      "modelKey": "sano-akuma-lite",
+      "aliases": ["萨诺狼蛛", "狂蛇轻装版"],
+      "specs": {
+        "kind": "extra",
+        "type": "keyboard-mouse-combo"
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "zol",
+          "url": "https://detail.zol.com.cn/keyboards_mouse/index1313523.shtml",
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E2",
+          "authority": "S3-aggregator"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-cpu-intel-core-ultra-7-265k",
+      "category": "cpu",
+      "variantKey": "cpu:intel:core-ultra-7-265k",
+      "brand": "Intel",
+      "brandKey": "intel",
+      "model": "Core Ultra 7 265K",
+      "modelKey": "core-ultra-7-265k",
+      "aliases": ["Ultra 7 265K", "265K"],
+      "specs": {
+        "kind": "cpu",
+        "socket": "LGA1851",
+        "cores": 20,
+        "threads": 20,
+        "baseClockGhz": 3.9,
+        "boostClockGhz": 5.5,
+        "tdpW": 125,
+        "pl2W": 250,
+        "hasIgpu": true,
+        "memoryTypes": ["DDR5"],
+        "maxMemoryMts": 6400,
+        "pcieVersion": 5,
+        "pcieLanes": 24,
+        "generation": "Arrow Lake"
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "fixture",
+          "url": null,
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E1",
+          "authority": "unknown"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-memory-kingston-fury-ddr4-3200-32g-single",
+      "category": "memory",
+      "variantKey": "memory:kingston:fury-beast:ddr4-3200-32g-single",
+      "brand": "金士顿",
+      "brandKey": "kingston",
+      "model": "FURY Beast DDR4 3200 32GB（单条）",
+      "modelKey": "fury-beast",
+      "aliases": ["FURY Beast DDR4", "骇客神条 DDR4"],
+      "specs": {
+        "kind": "memory",
+        "memoryType": "DDR4",
+        "totalCapacityGb": 32,
+        "kitCount": 1,
+        "perStickGb": 32,
+        "speedMts": 3200,
+        "casLatency": 16,
+        "rank": "single",
+        "voltage": 1.35,
+        "expoProfile": false,
+        "xmpProfile": true
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "fixture",
+          "url": null,
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E1",
+          "authority": "unknown"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-gpu-asus-rog-strix-rtx4090-o24g",
+      "category": "gpu",
+      "variantKey": "gpu:asus:rog-strix-rtx4090-o24g:24g",
+      "brand": "华硕",
+      "brandKey": "asus",
+      "model": "ROG STRIX RTX 4090 O24G GAMING",
+      "modelKey": "rog-strix-rtx4090-o24g",
+      "aliases": ["ROG STRIX 4090", "4090 猛禽"],
+      "specs": {
+        "kind": "gpu",
+        "chipset": "RTX 4090",
+        "vramGb": 24,
+        "vramType": "GDDR6X",
+        "lengthMm": 357.6,
+        "thicknessSlots": 3.5,
+        "powerConnectors": ["12VHPWR"],
+        "tdpW": 450,
+        "peakPowerW": 600,
+        "pcieVersion": 4,
+        "pcieLanes": 16
+      },
+      "lifecycle": "previous",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "fixture",
+          "url": null,
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E1",
+          "authority": "unknown"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-psu-generic-500w",
+      "category": "psu",
+      "variantKey": "psu:generic:atx-500:500w",
+      "brand": "Generic",
+      "brandKey": "generic",
+      "model": "ATX-500 额定 500W",
+      "modelKey": "atx-500",
+      "aliases": ["500W 电源"],
+      "specs": {
+        "kind": "psu",
+        "wattageW": 500,
+        "efficiency": null,
+        "modular": "none",
+        "lengthMm": null,
+        "connectors": ["8pin"],
+        "atxVersion": null
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "fixture",
+          "url": null,
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E1",
+          "authority": "unknown"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-cooler-noctua-nh-d15",
+      "category": "cooler",
+      "variantKey": "cooler:noctua:nh-d15",
+      "brand": "猫头鹰",
+      "brandKey": "noctua",
+      "model": "NH-D15",
+      "modelKey": "nh-d15",
+      "aliases": ["NH-D15", "D15"],
+      "specs": {
+        "kind": "cooler",
+        "type": "air",
+        "tdpRatingW": 250,
+        "heightMm": 165,
+        "radiatorSizeMm": null,
+        "supportedSockets": ["AM5", "AM4", "LGA1851", "LGA1700"],
+        "noiseDb": 24.6
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "fixture",
+          "url": null,
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E1",
+          "authority": "unknown"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-case-generic-mid-tower-320",
+      "category": "case",
+      "variantKey": "case:generic:mid-tower-320",
+      "brand": "Generic",
+      "brandKey": "generic",
+      "model": "中塔机箱（显卡限长 320mm / 散热限高 160mm）",
+      "modelKey": "mid-tower-320",
+      "aliases": ["中塔机箱"],
+      "specs": {
+        "kind": "case",
+        "supportedFormFactors": ["ATX", "MATX"],
+        "maxGpuLengthMm": 320,
+        "maxCoolerHeightMm": 160,
+        "radiatorSupport": [120, 240],
+        "fanSlots": 6,
+        "includedFans": 1,
+        "frontUsbC": false
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "fixture",
+          "url": null,
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E1",
+          "authority": "unknown"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    },
+    {
+      "id": "part-motherboard-msi-b650m-gaming-wifi",
+      "category": "motherboard",
+      "variantKey": "motherboard:msi:b650m-gaming-wifi",
+      "brand": "微星",
+      "brandKey": "msi",
+      "model": "B650M GAMING WIFI",
+      "modelKey": "b650m-gaming-wifi",
+      "aliases": ["B650M GAMING WIFI"],
+      "specs": {
+        "kind": "motherboard",
+        "socket": "AM5",
+        "chipset": "B650",
+        "formFactor": "MATX",
+        "memoryType": "DDR5",
+        "memorySlots": 2,
+        "maxMemoryMts": 7200,
+        "vrmPhases": 8,
+        "m2Slots": 2,
+        "sataPorts": 4,
+        "hasFrontUsbC": false,
+        "biosMinCpuGeneration": null
+      },
+      "lifecycle": "current",
+      "evidenceIds": [],
+      "sources": [
+        {
+          "sourceId": "fixture",
+          "url": null,
+          "fetchedAt": "2026-02-15T00:00:00+08:00",
+          "grade": "E1",
+          "authority": "unknown"
+        }
+      ],
+      "updatedAt": "2026-02-15T00:00:00+08:00"
+    }
+  ]
+}

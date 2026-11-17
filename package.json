@@ -1,0 +1,25 @@
+{
+  "name": "zhuangji",
+  "private": true,
+  "version": "0.1.0",
+  "description": "装机辅助 DSH 插件 —— 帮不懂硬件的人快速定下一台电脑的配置（monorepo 根）",
+  "scripts": {
+    "typecheck": "pnpm -r run typecheck",
+    "test": "pnpm -r run test",
+    "lint": "pnpm -r run lint",
+    "catalog:audit": "node tools/catalog-audit.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.12.0",
+    "prettier": "^3.9.9",
+    "typescript-eslint": "^8.71.1"
+  }
+}

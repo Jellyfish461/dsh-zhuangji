@@ -1,0 +1,18 @@
+{
+  "name": "core",
+  "version": "0.1.0",
+  "description": "装机辅助核心库（MVP-0）：类型契约 + 金额工具 + 规则引擎 + 16 条派生规则 + F3 配置体检。零运行时依赖。",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint src test vitest.config.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "yaml": "^2.9.1"
+  }
+}

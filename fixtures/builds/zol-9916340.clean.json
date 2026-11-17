@@ -1,0 +1,114 @@
+{
+  "id": "build-zol-9916340",
+  "items": [
+    {
+      "category": "cpu",
+      "quantity": 1,
+      "partId": "part-cpu-amd-9800x3d",
+      "rawText": "AMD Ryzen 7 9800X3D",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "motherboard",
+      "quantity": 1,
+      "partId": "part-motherboard-msi-x870e-carbon-wifi",
+      "rawText": "微星MPG X870E CARBON WIFI",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "memory",
+      "quantity": 1,
+      "partId": "part-memory-teamgroup-xtreem-ddr5-8200-48g",
+      "rawText": "十铨科技XTREEM幻镜 DDR5 8200 48GB（2×24GB）",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "storage",
+      "quantity": 1,
+      "partId": "part-storage-zhitai-tipro9000-2tb",
+      "rawText": "致态TiPro9000（2TB）",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "gpu",
+      "quantity": 1,
+      "partId": "part-gpu-galax-5070ti-moren-oc-16g",
+      "rawText": "影驰GeForce RTX 5070 Ti 魔刃 OC",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "case",
+      "quantity": 1,
+      "partId": "part-case-asus-tuf-gaming-gt501",
+      "rawText": "华硕TUF GAMING GT501 CASE",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "psu",
+      "quantity": 1,
+      "partId": "part-psu-seasonic-focus-gx-850",
+      "rawText": "海韵FOCUS GX-850",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "cooler",
+      "quantity": 1,
+      "partId": "part-cooler-corsair-titan-360-rx-rgb",
+      "rawText": "美商海盗船TITAN 360 RX RGB",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "monitor",
+      "quantity": 1,
+      "partId": "part-monitor-aoc-ag277ux",
+      "rawText": "AOC AG277UX",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "keyboard_mouse",
+      "quantity": 1,
+      "partId": "part-keyboard-mouse-razer-sano-akuma",
+      "rawText": "Razer 萨诺狼蛛轻装版+狂蛇轻装版",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    }
+  ],
+  "knownTotalCents": 0,
+  "totalIsComplete": false,
+  "budgetStatus": "unknown",
+  "origin": {
+    "kind": "zolLike",
+    "rawText": "ZOL 模拟攒机 9916340",
+    "label": "ZOL 网友方案（¥26030）"
+  },
+  "createdAt": "2026-02-15T00:00:00+08:00"
+}

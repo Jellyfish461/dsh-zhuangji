@@ -1,0 +1,90 @@
+{"title":"影驰GeForce RTX 5070 Ti 魔刃 OC 16GB 显卡","expectedVariantKey":"gpu:galax:geforce-rtx-5070-ti-galax:16g","provenance":"fixture","note":"⚠️ 标注未确证：库里该同族只有 GALAX EX Gamer 一条，但没有任何页面把「魔刃」与 EX Gamer 并列写出（详见 fixtures/aliases/README.md §6.3）。保留原值但不计入主口径，待方案负责人裁决。","verified":false}
+{"title":"影驰 RTX 5070 Ti EX Gamer 16GB 显卡","expectedVariantKey":"gpu:galax:geforce-rtx-5070-ti-galax:16g","provenance":"hand","note":"同 SKU 的另一写法（EX Gamer 是库中的系列名）"}
+{"title":"影驰 RTX 5070 Ti 魔刃 OC 8GB 显卡","expectedVariantKey":null,"provenance":"hand","note":"显存与库中 16GB 版本不符 → 必须拒绝（不得把 16G 的价格挂上去）"}
+{"title":"七彩虹 iGame GeForce RTX 5070 Ti Ultra W OC 16GB","expectedVariantKey":null,"provenance":"hand","note":"OpenDB 未收录该中文市场型号 → 诚实拒答"}
+{"title":"AMD 锐龙7 9800X3D 盒装处理器","expectedVariantKey":"cpu:amd:ryzen-7-9000-9800x3d","provenance":"hand","note":"中文品牌名 + 型号"}
+{"title":"9800X3D 散片 CPU","expectedVariantKey":"cpu:amd:ryzen-7-9000-9800x3d","provenance":"hand","note":"散片写法（不带品牌名）"}
+{"title":"AMD R5 9600X 处理器","expectedVariantKey":"cpu:amd:ryzen-5-9000-9600x","provenance":"hand","note":"R5 简写"}
+{"title":"Intel Core Ultra 7 265KF 处理器","expectedVariantKey":"cpu:intel:core-ultra-7-200-265kf","provenance":"hand","note":"Intel 新型号命名"}
+{"title":"英特尔 酷睿 Ultra 5 245K 盒装","expectedVariantKey":"cpu:intel:core-ultra-5-200-245k","provenance":"hand","note":"中文品牌名「英特尔」"}
+{"title":"金士顿 FURY Beast DDR5 6000 CL30 32GB(2×16GB) 内存","expectedVariantKey":"memory:kingston:fury-beast-6000-cl30:ddr5-6000-32g-kit2","provenance":"hand","note":"频率+CL+容量+套装全部给全"}
+{"title":"金士顿 骇客神条 DDR5 6000 32GB 内存","expectedVariantKey":null,"provenance":"hand","note":"只给中文俗称+频率容量，未给系列 → 应有候选但低置信度/拒答"}
+{"title":"海盗船 复仇者 DDR5 6000 32GB 内存条","expectedVariantKey":null,"provenance":"hand","note":"库中为英文系列名（Vengeance），中文名无法确定 SKU"}
+{"title":"致态TiPlus7100 1TB 固态硬盘","expectedVariantKey":"storage:zhitai:tiplus7100:1tb","provenance":"hand","note":"国产 SSD 主流型号"}
+{"title":"致态TiPlus7100 2TB 固态硬盘 NVMe","expectedVariantKey":"storage:zhitai:tiplus7100:2tb","provenance":"hand","note":"容量不同即不同 SKU（1TB vs 2TB 不得混）"}
+{"title":"致态TiPro9000 1TB 固态硬盘","expectedVariantKey":"storage:zhitai:tipro9000:1tb","provenance":"hand","note":"PCIe 5.0 旗舰"}
+{"title":"三星 990 PRO 1TB 固态硬盘","expectedVariantKey":"storage:samsung:990-1000gb:1tb","provenance":"hand","note":"国际品牌中文标题"}
+{"title":"航嘉WD750K全模块 新版 电源","expectedVariantKey":"psu:huntkey:wd750k:750w","provenance":"fixture","note":"中国补充包条目（T-1.3），ZOL 详情页核实"}
+{"title":"航嘉 WD600K 600W 金牌电源","expectedVariantKey":"psu:huntkey:wd600k:600w","provenance":"fixture","note":"中国补充包条目"}
+{"title":"长城 X6 GW-650SD 650W 电源","expectedVariantKey":"psu:greatwall:x6-gw-650sd:650w","provenance":"fixture","note":"中国补充包条目"}
+{"title":"海韵 FOCUS GX-850 White 850W 金牌全模组电源","expectedVariantKey":"psu:seasonic:atx3-focus-gx-850-white-850w-gold:850w","provenance":"hand","note":"标题含 White，与库中白色版对应"}
+{"title":"海韵 FOCUS GX-750 750W 金牌电源","expectedVariantKey":null,"provenance":"hand","note":"库中同时有 FOCUS 750W 与 FOCUS GX-750 White 白版；标题未写颜色 → 无法区分，拒答正确（2026-10-13 二次核对修正）"}
+{"title":"微星MPG X870E CARBON WIFI 主板","expectedVariantKey":"motherboard:msi:mpg-x870e-carbon-wifi","provenance":"fixture","note":"ZOL 真实配置单原文"}
+{"title":"华硕 TUF GAMING B650M-PLUS 主板","expectedVariantKey":"motherboard:asus:tuf-gaming-b650m-plus","provenance":"hand","note":"不带 WIFI 后缀，与 E 版/带 WIFI 版区分"}
+{"title":"利民 Peerless Assassin 120 Digital 风冷散热器","expectedVariantKey":"cooler:thermalright:peerless-assassin-120-digital","provenance":"hand","note":"中文品牌名「利民」"}
+{"title":"九州风神 AK620 ZERO DARK 风冷散热器","expectedVariantKey":"cooler:deepcool:ak620-zero-dark","provenance":"hand","note":"中文品牌名 + 库中英文系列名"}
+{"title":"九州风神 大霜塔 风冷散热器","expectedVariantKey":null,"provenance":"hand","note":"库中只有英文系列名（AK/AG），中文俗称无法定位 → 诚实拒答（T-2.3 已记录的已知缺口）"}
+{"title":"乔思伯 BO400 机箱","expectedVariantKey":"case:jonsbo:bo400","provenance":"hand","note":"国产机箱"}
+{"title":"先马 平头哥M1 机箱","expectedVariantKey":null,"provenance":"hand","note":"库中无该中文型号 → 诚实拒答"}
+{"title":"金牌电源 750W 全模组","expectedVariantKey":null,"provenance":"fixture","note":"整机商典型写法：无品牌无型号（P5：绝不猜）"}
+{"title":"华硕 TUF Gaming OG OC GeForce RTX 4090 24GB GDDR6X 显卡","expectedVariantKey":"gpu:asus:geforce-rtx-4090-asus:24g","provenance":"hand","note":"上代旗舰"}
+{"title":"二手 GTX 1080 Ti 11GB 显卡","expectedVariantKey":null,"provenance":"hand","note":"远古老卡，库中无（且为二手语境）"}
+{"title":"电脑主机一台 配置如图","expectedVariantKey":null,"provenance":"hand","note":"完全无型号信息 → 必须拒答"}
+{"title":"NVIDIA RTX 5090","expectedVariantKey":"gpu:nvidia:founders-edition-geforce-rtx-5090:32g","provenance":"harvested","note":"ZOL 显卡列表；NVIDIA 品牌 ⇒ FE 是唯一 SKU"}
+{"title":"技嘉GeForce RTX 5060 Ti GAMING OC 16G","expectedVariantKey":"gpu:gigabyte:gaming-geforce-rtx-5060-ti-16-gb-oc:16g","provenance":"harvested","note":"人工核对：库中确有 GAMING OC 16G 版"}
+{"title":"七彩虹iGame GeForce RTX 4060 Ultra W DUO 8GB","expectedVariantKey":null,"provenance":"harvested","note":"4060（2023）不在 current/previous 代际内"}
+{"title":"微星GeForce RTX 5060 8G GAMING TRIO OC","expectedVariantKey":"gpu:msi:gaming-geforce-rtx-5060-trio-oc:8g","provenance":"harvested","note":"人工核对：库中有 TRIO OC 8G"}
+{"title":"华硕TUF-RTX5070TI-O16G","expectedVariantKey":"gpu:asus:tuf-gaming-geforce-rtx-5070-ti-oc:16g","provenance":"harvested","note":"O=OC；库中 TUF 5070 Ti 有 -oc 版本"}
+{"title":"万丽雪狐GeForce RTX 5070 OC 12GB GDDR7","expectedVariantKey":null,"provenance":"harvested","note":"万丽（Manli）未收录于 OpenDB"}
+{"title":"影驰GeForce RTX 5060 Ti 魔刃MAX OC","expectedVariantKey":null,"provenance":"harvested","note":"「魔刃」为中文系列名，库中全英文系列"}
+{"title":"蓝戟Intel Arc A380 Photon 6G OC","expectedVariantKey":null,"provenance":"harvested","note":"A380 不在代际内（库中 Gunnir 仅 B580）"}
+{"title":"瀚铠Radeon RX 9070 XT 超合金PRO","expectedVariantKey":null,"provenance":"harvested","note":"「瀚铠」品牌未收录"}
+{"title":"NVIDIA RTX 5070","expectedVariantKey":"gpu:nvidia:founders-edition-geforce-rtx-5070:12g","provenance":"harvested","note":"NVIDIA 品牌 ⇒ FE"}
+{"title":"NVIDIA GeForce RTX 4090 24GB公版FE","expectedVariantKey":null,"provenance":"harvested","note":"库中无 NVIDIA FE 4090（仅第三方）"}
+{"title":"NVIDIA RTX A6000显卡","expectedVariantKey":null,"provenance":"harvested","note":"专业卡，不在收录范围"}
+{"title":"NVIDIA GeForce RTX 3060 12G","expectedVariantKey":null,"provenance":"harvested","note":"老代际（2021）"}
+{"title":"七彩虹iGame GeForce RTX 5060 Ti Advanced OC 16GB","expectedVariantKey":null,"provenance":"harvested","note":"七彩虹 iGame Advanced 未收录"}
+{"title":"七彩虹iGame GeForce RTX 3060 Advanced OC 12G","expectedVariantKey":null,"provenance":"harvested","note":"老代际 + 未收录系列"}
+{"title":"NVIDIA RTX PRO 6000 Blackwell 服务器版","expectedVariantKey":null,"provenance":"harvested","note":"库中仅 Workstation Edition，服务器版是不同产品"}
+{"title":"NVIDIA GeForce RTX 3060 Ti显卡","expectedVariantKey":null,"provenance":"harvested","note":"老代际"}
+{"title":"NVIDIA GeForce RTX 3050显卡","expectedVariantKey":null,"provenance":"harvested","note":"老代际"}
+{"title":"七彩虹iGame GeForce GTX 1660 Ultra 6G","expectedVariantKey":null,"provenance":"harvested","note":"老代际"}
+{"title":"AMD Ryzen 5 5600","expectedVariantKey":null,"provenance":"harvested","note":"5600 未收录（且库中有家族级垃圾条目 amd-ryzen-5，曾误配）"}
+{"title":"AMD Ryzen 7 9800X3D","expectedVariantKey":"cpu:amd:ryzen-7-9000-9800x3d","provenance":"harvested","note":""}
+{"title":"Intel 酷睿 i5 12600KF","expectedVariantKey":null,"provenance":"harvested","note":"12 代不在代际内"}
+{"title":"Intel 酷睿 i5 14600KF","expectedVariantKey":null,"provenance":"harvested","note":"14 代不在代际内"}
+{"title":"AMD Ryzen 7 9700X","expectedVariantKey":"cpu:amd:ryzen-7-9000-9700x","provenance":"harvested","note":""}
+{"title":"AMD Ryzen 5 9600X","expectedVariantKey":"cpu:amd:ryzen-5-9000-9600x","provenance":"harvested","note":""}
+{"title":"Intel 酷睿 i9 14900K","expectedVariantKey":null,"provenance":"harvested","note":"14 代不在代际内"}
+{"title":"Intel 酷睿 Ultra 9 285K","expectedVariantKey":"cpu:intel:core-ultra-9-200-285k","provenance":"harvested","note":""}
+{"title":"Intel 酷睿 i7 14700K","expectedVariantKey":null,"provenance":"harvested","note":"14 代不在代际内"}
+{"title":"AMD Ryzen 7 7800X3D","expectedVariantKey":null,"provenance":"harvested","note":"7000 系（2022）不在代际内"}
+{"title":"AMD Ryzen 5 7500F","expectedVariantKey":null,"provenance":"harvested","note":"2023 不在代际内"}
+{"title":"AMD Radeon RX 6700 XT显卡","expectedVariantKey":"gpu:amd:radeon-rx-6700-xt-amd:12g","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"华硕PRIME-RTX5070TI-O16G","expectedVariantKey":"gpu:asus:prime-geforce-rtx-5070-ti-oc-edition:16g","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"AMD Ryzen 5 5600GT","expectedVariantKey":"cpu:amd:ryzen-5-5000-5600gt","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"AMD Ryzen 7 5700X3D","expectedVariantKey":"cpu:amd:ryzen-7-5000-5700x3d","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"AMD Ryzen 9 9950X3D","expectedVariantKey":"cpu:amd:ryzen-9-9000-9950x3d","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"AMD Ryzen 7 7700X3D","expectedVariantKey":"cpu:amd:ryzen-7-7000-7700x3d","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"AMD Ryzen 9 5900XT","expectedVariantKey":"cpu:amd:ryzen-9-5000-5900xt","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"AMD Ryzen 7 5800XT","expectedVariantKey":"cpu:amd:ryzen-7-5000-5800xt","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"金士顿FURY Beast 32GB DDR5 6000（KF560C40BB-32）","expectedVariantKey":"memory:kingston:fury-beast-6000-cl40:ddr5-6000-32g-kit1","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"金士顿FURY Beast 16GB DDR5 6000（KF560C40BB-16）","expectedVariantKey":"memory:kingston:fury-beast-6000-cl40:ddr5-6000-16g-kit1","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"金士顿FURY Beast 8GB DDR5 6000（KF560C40BB-8）","expectedVariantKey":"memory:kingston:fury-beast-6000-cl40:ddr5-6000-8g-kit1","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"华硕ROG STRIX B850-E GAMING WIFI","expectedVariantKey":"motherboard:asus:rog-b850-e-strix-gaming-wifi","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"微星MPG Z890 EDGE TI WIFI","expectedVariantKey":"motherboard:msi:mpg-z890-edge-ti-wifi","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"微星MEG Z890 GODLIKE","expectedVariantKey":"motherboard:msi:meg-z890-godlike","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"技嘉GeForce RTX 5060 WINDFORCE 8G","expectedVariantKey":"gpu:gigabyte:windforce-geforce-rtx-5060:8g","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"致态TiPlus7100（1TB）","expectedVariantKey":"storage:zhitai:tiplus7100:1tb","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"金士顿NV3 1TB","expectedVariantKey":"storage:kingston:nv3-1000gb:1tb","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"三星990 EVO Plus(2TB)","expectedVariantKey":"storage:samsung:990-2000gb:2tb","provenance":"harvested","annotatedBy":"rule-v1","note":"人工复核更正：库中该条目 model 即 \"Samsung 990 EVO Plus 2TB\"（原标 990-evo-2000gb 有误）"}
+{"title":"铠侠EXCERIA G2（1TB）","expectedVariantKey":"storage:kioxia:exceria-1000gb:1tb","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"致态TiPro9000（2TB）","expectedVariantKey":"storage:zhitai:tipro9000:2tb","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"华硕ProArt PA602","expectedVariantKey":"case:asus:proart-pa602","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"海盗船CRYSTAL 570X RGB","expectedVariantKey":"case:corsair:crystal-series-570x-rgb-rgb","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"华硕PRIME B760M-K D4","expectedVariantKey":"motherboard:asus:prime-b760m-k-d4","provenance":"harvested","annotatedBy":"rule-v1","note":"人工复核更正：库中该条目 model 即 \"ASUS PRIME B760M-K D4\"（原标 prime-b760m-k 有误）"}
+{"title":"技嘉B850M AORUS ELITE WIFI6E ICE","expectedVariantKey":"motherboard:gigabyte:aorus-b850m-elite-wifi6e-ice","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"msi微星MAG B860M MORTAR WIFI","expectedVariantKey":"motherboard:msi:mag-b860m-mortar-wifi","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"技嘉X870 AORUS ELITE WIFI7","expectedVariantKey":"motherboard:gigabyte:aorus-x870-elite-wifi7","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"微星MPG B850M EDGE TI MAX WIFI","expectedVariantKey":"motherboard:msi:mpg-b850m-edge-ti-max-wifi","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}
+{"title":"七彩虹iGame B860M ULTRA V20","expectedVariantKey":"motherboard:colorful:b860m-igame-ultra-v20","provenance":"harvested","annotatedBy":"rule-v1","note":"rule-v1 唯一幸存者（严格全包含判据）"}

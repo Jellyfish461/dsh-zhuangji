@@ -1,0 +1,59 @@
+# 手工知识规则：平台代际知识（platform.yaml）
+#
+# 格式见 packages/core/src/rules/manual/loader.ts 的 ManualRuleSpec。
+# 🚨 契约 §7.2：每条规则必须有非空 sources，无来源不得合入（加载器会强制报错）。
+#
+# 本文件的规则引用 **平台知识表**（packages/core/data/platform-table.yaml 的 platform.* 路径）。
+# 边界纪律（exec/21 §8 R1）：写规则前先答「它的适用边界由哪个字段决定？」
+#   → 本规则的边界：mb.chipset（600 系 vs 800 系）+ cpu.generation（Zen5 代号）。
+
+rules:
+  - id: "mb.bios.600-series-update"
+    kind: "manual"
+    # S 级（使用提示）：需更新 BIOS 是"可能要动手"，不是"装不上"——主板与 CPU 本身是兼容的
+    category: "S"
+    severity: "warning"
+
+    # 适用条件：AM5 平台（socket 是型号库里的真实字段，边界明确）
+    when:
+      cpu.socket: "AM5"
+
+    # 判定：600 系芯片组 + Zen5（Granite Ridge / Ryzen 9000 系列桌面）
+    #
+    # 🚨 用 containsLike（子串）而非相等：库里的 chipset 带厂商前缀（实测 "AMD B650"），
+    #    且 600 系包含 A620/B650/X670 及其 E 后缀多个取值。
+    # 🚨 用 generation 代号而非"系列号"：库里只有 generation（"Granite Ridge"），
+    #    没有 Ryzen 系列号字段 —— 这是本规则的**已知脆弱点**，见下方说明。
+    check: >-
+      mb.chipset containsLike ['A620', 'B650', 'X670']
+      and cpu.generation containsLike ['Granite Ridge']
+
+    message: >-
+      该主板为 AM5 600 系芯片组，搭配 Ryzen 9000 系列（Zen 5）处理器时可能需要**先更新 BIOS**
+      才能被识别；否则可能通电但点不亮。
+
+    advice: >-
+      ① 下单前向卖家确认主板 BIOS 版本是否已支持该 CPU（要求"已刷到支持 Ryzen 9000 的版本"）；
+      ② 若不支持，优先选带 USB BIOS Flashback 的型号，可免 CPU 直接刷 BIOS；
+      ③ 800 系主板（B850/X870 等）出厂即支持，一般无需此步骤。
+
+    sources:
+      - "AMD, 'AMD Socket AM5 Chipsets'（官方产品页）— 原文：'A BIOS update may be required for Ryzen 8000 and 9000 series processors on 600 series boards.' https://www.amd.com/en/products/processors/chipsets/am5.html"
+
+    updatedAt: "2026-10-14"
+
+# ============================================================================
+# ⚠️ 本规则的已知脆弱点（如实记录，勿当作已解决）
+# ============================================================================
+#
+# 1. **依赖 generation 代号字符串**：库里用代号（"Granite Ridge" = Zen5 桌面）而非
+#    系列号（"Ryzen 9000"）。代号命名由上游 OpenDB 决定，**上游改名则本规则静默失效**。
+#    根本解法是给 CpuSpecs 补一个"市场系列号"字段（需契约变更，未做）。
+#    → 已加"字段路径守卫"测试（检查字段存在），但**值**的变化无法自动发现。
+#
+# 2. **未覆盖 Ryzen 8000 系列**：AMD 原文同时提到 8000 系（桌面 APU，库里对应
+#    generation "Phoenix"）。当前只判定 Granite Ridge，因为 8000 系桌面版是否
+#    普遍使用 600 系主板需要额外核实 —— **宁可少报，不可错报**（P5）。
+#
+# 3. **chipset 子串匹配是宽松匹配**：'B650' 也能匹配到 'B650E'（这是对的），
+#    但若将来出现 'A6200' 之类命名会误命中。目前库中无此类取值。

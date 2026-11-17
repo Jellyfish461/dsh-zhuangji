@@ -1,0 +1,128 @@
+{
+  "id": "build-zol-9916340",
+  "_note": "真实网友配置单，抓取自 ZOL 模拟攒机 https://zj.zol.com.cn/diy/detail/9916340.html （总计 ¥26030，疯狂游戏型，2026-01-30）。这是一份【合理】的配置，不是错的。本 fixture 用于【反误报测试】。",
+  "_expectedResult": {
+    "hardViolations": 0,
+    "reason": "该配置各项匹配：CPU AM5 配 AM5 主板、DDR5 内存配 DDR5 主板、850W 电源对 120W+300W 功耗充足、散热扣具支持 AM5",
+    "expectedCoverageGaps": [
+      "gpu.lengthMm 缺失（影驰 RTX 5070 Ti 魔刃 OC 长度未知）",
+      "case.maxGpuLengthMm 缺失（机箱显卡限长未知）→ 无法判定显卡是否装得进",
+      "psu.connectors 缺失（电源接口清单未知）→ 无法判定能否给显卡供电",
+      "case.maxCoolerHeightMm / case.radiatorSupport 缺失 → 无法判定 360 冷排是否装得下"
+    ],
+    "mustNotFlag": [
+      "内存 DDR5 8200 —— ❌ 不得报为违规。高端主板（X870E）内置独立时钟发生器，可异步运行 EXPO 8000+，厂商官方亦在宣传该组合。详细理由见 08 号文档 §3.5。"
+    ]
+  },
+  "items": [
+    {
+      "category": "cpu",
+      "quantity": 1,
+      "partId": "part-cpu-amd-9800x3d",
+      "rawText": "AMD Ryzen 7 9800X3D",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "motherboard",
+      "quantity": 1,
+      "partId": "part-motherboard-msi-x870e-carbon-wifi",
+      "rawText": "微星MPG X870E CARBON WIFI",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "memory",
+      "quantity": 1,
+      "partId": "part-memory-teamgroup-xtreem-ddr5-8200-48g",
+      "rawText": "十铨科技XTREEM幻镜 DDR5 8200 48GB（2×24GB）",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "storage",
+      "quantity": 1,
+      "partId": "part-storage-zhitai-tipro9000-2tb",
+      "rawText": "致态TiPro9000（2TB）",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "gpu",
+      "quantity": 1,
+      "partId": "part-gpu-galax-5070ti-moren-oc-16g",
+      "rawText": "影驰GeForce RTX 5070 Ti 魔刃 OC",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "case",
+      "quantity": 1,
+      "partId": "part-case-asus-tuf-gaming-gt501",
+      "rawText": "华硕TUF GAMING GT501 CASE",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "psu",
+      "quantity": 1,
+      "partId": "part-psu-seasonic-focus-gx-850",
+      "rawText": "海韵FOCUS GX-850",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "cooler",
+      "quantity": 1,
+      "partId": "part-cooler-corsair-titan-360-rx-rgb",
+      "rawText": "美商海盗船TITAN 360 RX RGB",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "monitor",
+      "quantity": 1,
+      "partId": "part-monitor-aoc-ag277ux",
+      "rawText": "AOC AG277UX",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "keyboard_mouse",
+      "quantity": 1,
+      "partId": "part-keyboard-mouse-razer-sano-akuma",
+      "rawText": "Razer 萨诺狼蛛轻装版+狂蛇轻装版",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    }
+  ],
+  "knownTotalCents": 0,
+  "totalIsComplete": false,
+  "budgetStatus": "unknown",
+  "origin": {
+    "kind": "zolLike",
+    "rawText": "ZOL 模拟攒机 9916340",
+    "label": "ZOL 网友方案（¥26030）"
+  },
+  "createdAt": "2026-02-15T00:00:00+08:00"
+}

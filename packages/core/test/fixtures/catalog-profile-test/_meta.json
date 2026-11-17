@@ -1,0 +1,26 @@
+{
+  "_note": "测试用画像库：从 OpenDB 开发快照抽取，仅供测试；不随插件分发。",
+  "version": "profile-2026-10-19",
+  "updatedAt": "2026-10-19T13:07:21.313Z",
+  "source": {
+    "repo": "buildcores/buildcores-open-db",
+    "license": "CC BY-NC-SA 4.0",
+    "builtAt": "2026-10-18T14:42:52.721+00:00",
+    "total": 12652
+  },
+  "selection": {
+    "budgets": {
+      "cpu": 1000,
+      "motherboard": 300,
+      "gpu": 300,
+      "psu": 200,
+      "case": 120,
+      "cooler": 0,
+      "memory": 0,
+      "storage": 0
+    },
+    "rule": "protected fixtures first; complete entries only; brand priority; dedupe by compatibility signature"
+  },
+  "kind": "test-profile-catalog",
+  "parts": 1038
+}

@@ -1,0 +1,104 @@
+{
+  "id": "build-synthetic-broken-01",
+  "_note": "故意造错的配置，用于验证规则命中。期望：H 级 6 条、S 级 1 条，ruleId 见 _expectedViolations。",
+  "_expectedViolations": [
+    { "ruleId": "cpu.mb.socket-match", "severity": "error", "reason": "CPU LGA1851 vs 主板 AM5" },
+    { "ruleId": "mem.type-match-mb", "severity": "error", "reason": "内存 DDR4 vs 主板 DDR5" },
+    { "ruleId": "gpu.case.length", "severity": "error", "reason": "显卡 357.6mm > 机箱限长 320mm" },
+    { "ruleId": "psu.wattage-adequate", "severity": "error", "reason": "需要 ceil((125+450)*1.3)=748W，实际 500W" },
+    { "ruleId": "psu.connector-match", "severity": "error", "reason": "RTX 4090 需要 12VHPWR，500W 电源只有 1 个 8pin，转接至少需要 2 个 8pin" },
+    { "ruleId": "cooler.case-height", "severity": "error", "reason": "风冷 165mm > 机箱限高 160mm" },
+    { "ruleId": "mem.single-channel-warning", "severity": "warning", "reason": "单条 32GB = 单通道" }
+  ],
+  "items": [
+    {
+      "category": "cpu",
+      "quantity": 1,
+      "partId": "part-cpu-intel-core-ultra-7-265k",
+      "rawText": "Intel Core Ultra 7 265K",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "motherboard",
+      "quantity": 1,
+      "partId": "part-motherboard-msi-b650m-gaming-wifi",
+      "rawText": "微星 B650M GAMING WIFI",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "memory",
+      "quantity": 1,
+      "partId": "part-memory-kingston-fury-ddr4-3200-32g-single",
+      "rawText": "金士顿 FURY Beast DDR4 3200 32GB 单条",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "gpu",
+      "quantity": 1,
+      "partId": "part-gpu-asus-rog-strix-rtx4090-o24g",
+      "rawText": "华硕 ROG STRIX RTX 4090 O24G GAMING",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "psu",
+      "quantity": 1,
+      "partId": "part-psu-generic-500w",
+      "rawText": "额定 500W 电源",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "cooler",
+      "quantity": 1,
+      "partId": "part-cooler-noctua-nh-d15",
+      "rawText": "猫头鹰 NH-D15",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "case",
+      "quantity": 1,
+      "partId": "part-case-generic-mid-tower-320",
+      "rawText": "中塔机箱",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    },
+    {
+      "category": "storage",
+      "quantity": 1,
+      "partId": "part-storage-zhitai-tipro9000-2tb",
+      "rawText": "致态 TiPro9000 2TB",
+      "matchConfidence": "exact",
+      "matchCandidates": [],
+      "priceCents": null,
+      "priceRefs": []
+    }
+  ],
+  "knownTotalCents": 0,
+  "totalIsComplete": false,
+  "budgetStatus": "unknown",
+  "origin": {
+    "kind": "userManual",
+    "rawText": null,
+    "label": "MVP-0 合成错误样例"
+  },
+  "createdAt": "2026-02-15T00:00:00+08:00"
+}

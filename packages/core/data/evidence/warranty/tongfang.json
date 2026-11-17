@@ -1,0 +1,39 @@
+{
+  "id": "ev.tongfang.warrantyPolicy-1",
+  "subjectPartId": "brand:tongfang",
+  "kind": "warrantyPolicy",
+  "value": {
+    "brand": "清华同方 / 软通华方",
+    "brandKey": "tongfang",
+    "categories": {
+      "desktopCommercial": "商用 X86 台式机：主要部件（主板、CPU、内存、硬盘、电源、网卡等）3 年 + 3 年上门；液晶显示器 3 年；键鼠 1 年",
+      "allInOne": "商用 X86 一体机：主要部件 3 年（3 年上门）；外设类 1 年",
+      "laptopCommercial": "商用 X86 笔记本（2026-06-01 起出厂）：主要部件（主板、CPU、显卡、内存、硬盘、液晶屏、网卡、键盘、电源适配器）2 年送修/寄修；其它部件 1 年；附件无保修",
+      "xinchuang": "信创笔记本/一体机/台式机/工作站：主要部件 3 年（3 年上门）；电池 1 年",
+      "server": "存储/服务器/企业级工作站：各部件（CPU、主板、内存、硬盘、电源、网卡）3 年 + 3 年上门；结构件附件无保修"
+    },
+    "returnPolicy": "自销售之日起 7 日内出现电性能故障可选维修/换货/退货；第 8–15 日可选维修或换货；退换货联系销售商且原机附件须完好",
+    "onSiteService": "7 天×24 小时上门服务；报修后 15 分钟内电话联系；全国指定主要城市第二工作日上门",
+    "warrantyBasis": "有效购机发票或合同；无法提供时以出厂日期 + 90 天宽限期起算",
+    "exclusions": [
+      "捆绑销售及非原厂附品",
+      "超保修期或非原厂产品",
+      "非授权机构/人员或客户本人维修拆卸造成的故障",
+      "意外或人为原因（操作失误、划伤、搬运磕碰、市电电压不符、进入异物）",
+      "使用非原厂配件导致的故障",
+      "盗版/未认证第三方软件及病毒导致故障",
+      "不可抗力"
+    ],
+    "hotline": "软通全线 400-610-5888；同方商用线 400-990-5090"
+  },
+  "sampleSize": null,
+  "confidence": "high",
+  "windowDays": null,
+  "collectedAt": "2026-10-13T15:30:00+08:00",
+  "source": {
+    "type": "official",
+    "ref": "https://www.isshuafang.com/zh-cn/htmls/fuwu/index.html",
+    "fetchedAt": "2026-10-13T15:30:00+08:00"
+  },
+  "notes": "同方电脑官网服务页（tongfangpc.com 301 至软通华方域名），分产品线的保修矩阵完整。"
+}

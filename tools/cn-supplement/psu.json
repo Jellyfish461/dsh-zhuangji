@@ -1,0 +1,109 @@
+[
+  {
+    "id": "part-psu-huntkey-wd750k",
+    "category": "psu",
+    "variantKey": "psu:huntkey:wd750k:750w",
+    "brand": "航嘉",
+    "brandKey": "huntkey",
+    "model": "WD750K 全模块 新版",
+    "modelKey": "wd750k",
+    "aliases": [
+      "WD750K",
+      "航嘉 WD750K",
+      "WD750K 全模块"
+    ],
+    "specs": {
+      "kind": "psu",
+      "wattageW": 750,
+      "efficiency": "80Plus Platinum",
+      "modular": "full",
+      "lengthMm": null,
+      "connectors": null,
+      "atxVersion": null
+    },
+    "lifecycle": "current",
+    "releaseYear": null,
+    "evidenceIds": [],
+    "sources": [
+      {
+        "sourceId": "zol",
+        "url": "https://detail.zol.com.cn/power/index1999767.shtml",
+        "fetchedAt": "2026-10-13T12:00:00+08:00",
+        "grade": "E2",
+        "authority": "S3-aggregator"
+      }
+    ],
+    "updatedAt": "2026-10-13T12:00:00+08:00"
+  },
+  {
+    "id": "part-psu-huntkey-wd600k",
+    "category": "psu",
+    "variantKey": "psu:huntkey:wd600k:600w",
+    "brand": "航嘉",
+    "brandKey": "huntkey",
+    "model": "WD600K",
+    "modelKey": "wd600k",
+    "aliases": [
+      "WD600K",
+      "航嘉 WD600K"
+    ],
+    "specs": {
+      "kind": "psu",
+      "wattageW": 600,
+      "efficiency": "80Plus Gold",
+      "modular": "none",
+      "lengthMm": null,
+      "connectors": null,
+      "atxVersion": null
+    },
+    "lifecycle": "current",
+    "releaseYear": null,
+    "evidenceIds": [],
+    "sources": [
+      {
+        "sourceId": "zol",
+        "url": "https://detail.zol.com.cn/power/index1228004.shtml",
+        "fetchedAt": "2026-10-13T12:10:00+08:00",
+        "grade": "E2",
+        "authority": "S3-aggregator"
+      }
+    ],
+    "updatedAt": "2026-10-13T12:10:00+08:00"
+  },
+  {
+    "id": "part-psu-greatwall-x6-650sd",
+    "category": "psu",
+    "variantKey": "psu:greatwall:x6-gw-650sd:650w",
+    "brand": "长城",
+    "brandKey": "greatwall",
+    "model": "X6（GW-650SD(90+)）",
+    "modelKey": "x6-gw-650sd",
+    "aliases": [
+      "GW-650SD",
+      "长城 X6",
+      "X6 650W"
+    ],
+    "specs": {
+      "kind": "psu",
+      "wattageW": 650,
+      "efficiency": null,
+      "modular": null,
+      "lengthMm": null,
+      "connectors": null,
+      "atxVersion": null
+    },
+    "lifecycle": "current",
+    "releaseYear": null,
+    "evidenceIds": [],
+    "sources": [
+      {
+        "sourceId": "zol",
+        "url": "https://detail.zol.com.cn/power/index1899919.shtml",
+        "fetchedAt": "2026-10-13T12:20:00+08:00",
+        "grade": "E2",
+        "authority": "S3-aggregator"
+      }
+    ],
+    "updatedAt": "2026-10-13T12:20:00+08:00"
+  }
+]

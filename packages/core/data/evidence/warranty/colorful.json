@@ -1,0 +1,37 @@
+{
+  "id": "ev.colorful.warrantyPolicy-1",
+  "subjectPartId": "brand:colorful",
+  "kind": "warrantyPolicy",
+  "value": {
+    "brand": "七彩虹",
+    "brandKey": "colorful",
+    "categories": {
+      "gpu": "七天包退、八至十五天包换、三年包修；超三年后贵重元器件损坏收合理成本费",
+      "motherboard": "七天退换、三个月包换、三年免费质保；iGame/CVN 系列（2023-03-01 起）与 COLORFIRE 系列（2024-01-01 起）无需注册享四年免费质保",
+      "ssd": "七天包退、一年换新、二年换良品（总期限三年）；战戟系列五年质保；受 TBW 限制（如 512GB=160TBW）",
+      "memory": "七天包退、三年免费质保后终身保固（三年后可能收物料费）",
+      "psu": "iGame 电源十年质保只换不修：第一年换新品、第二至十年换良品，10 年全球联保支持个人送保"
+    },
+    "returnPolicy": "显卡 7 日内质量问题可退货（按销售价一次退清）/换货/修理；第 8–15 日换货或修理",
+    "personalRma": "支持个人送保；用户承担寄出运费；无发票多数产品可按 SN 出厂时间起算质保",
+    "exclusions": [
+      "超过三包有效期、无有效凭证或凭证涂改",
+      "SN 码/质保贴撕毁模糊或与实物不符",
+      "未经授权私自拆装修理造成的损坏",
+      "运输使用保管不当（受潮腐蚀、机械损伤）",
+      "显卡曾用于挖矿/超频导致故障：自出货起 3 个月内只修不换不退",
+      "跨境产品按保外处理（谁销售谁承担）"
+    ],
+    "hotline": "400-678-5866（周一至周五 9:00-18:00）"
+  },
+  "sampleSize": null,
+  "confidence": "high",
+  "windowDays": null,
+  "collectedAt": "2026-10-13T14:30:00+08:00",
+  "source": {
+    "type": "official",
+    "ref": "https://www.colorful.cn/service/bxtl",
+    "fetchedAt": "2026-10-13T14:30:00+08:00"
+  },
+  "notes": "官网《保修条例》全文页面，条款结构完整（分品类年限/三包/送保/例外），可作 DIY 部件保修对照的基准样本之一。"
+}

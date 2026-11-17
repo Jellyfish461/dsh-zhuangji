@@ -1,0 +1,12 @@
+# 与 eslint.config.mjs 的 ignores 保持一致：非代码目录不格式化
+node_modules/
+dist/
+coverage/
+docs/
+fixtures/
+data/
+tools/
+packages/*/lib/
+packages/*/data/catalog/
+pnpm-lock.yaml
+*.md

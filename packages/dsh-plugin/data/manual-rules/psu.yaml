@@ -1,0 +1,70 @@
+# 手工知识规则：供电接口（psu.yaml）
+#
+# 格式见 packages/core/src/rules/manual/loader.ts 的 ManualRuleSpec。
+# 🚨 契约 §7.2：每条规则必须有非空 sources，无来源不得合入（加载器会强制报错）。
+#
+# ============================================================================
+# ⚠️ 2026-10-14 语义修正记录（重要，勿回退）
+# ============================================================================
+#
+# 原任务卡（exec/21 T-4.6）的语义是：
+#   「12VHPWR 显卡 + 只有 8pin 的电源 → 说明**转接是已知热风险点**」
+#
+# **实测复核后该前提不成立**，来源不支持「转接 = 风险」这一说法：
+#   · Seasonic 官方专文逐字写：a manufacturer-approved adapter remains a valid option /
+#     is an acceptable solution for a compatible configuration；且**主动否认**原生线自带优势：
+#     "on its own, it is not a guaranteed measure of lower temperatures or the absence of malfunctions"
+#   · be quiet! 把转接线作为**正式在售产品**（BC072）卖给 ATX 2.X 老电源用户
+#   · Igor's Lab 实测到 150°C 的那一次，用的是**原生 Corsair 线**，
+#     其结论是 "a structural problem with the 12VHPWR standard itself"
+#   · Igor's Lab 点名的风险件是 **NVIDIA 随卡附赠的那一款转接头**的内部工艺缺陷，
+#     同时明确说 "This connection is actually quite safe"
+#   · NVIDIA 从未发布过转接风险公告（其 sitemap 全量检索无相关页面）
+#
+# 所有来源**唯一一致支持**的是这三条：**完全插入**、**不弯折**、**线材质量**。
+#
+# 因此本规则的语义收窄为可被来源支撑的表述：
+#   「需要转接 → 提示转接引入了额外连接界面，务必完全插入并严格遵循厂商指引」
+# 而**不再**声称「转接是已知热风险点」。
+#
+# → 已同步更新 exec/21 的 T-4.6 任务卡；此为按契约纪律「报出来而非绕过去」的处理结果。
+
+rules:
+  - id: "psu.connector.adapter-risk"
+    kind: "manual"
+    # S 级（性能/使用提示），不是 H 级 —— 转接本身不会导致点不亮或装不上
+    category: "S"
+    severity: "warning"
+
+    # 适用条件：显卡需要 12V-2x6 / 12VHPWR 供电。
+    # 注意这里只用「显卡侧」条件；电源侧条件放在 check 里（因为它是"缺什么"而非"是否适用"）。
+    when:
+      gpu.powerConnectors: "$exists"
+
+    # 判定：显卡侧是 12V 高压接口，而电源侧**没有原生的**同类接口 → 必然要靠转接。
+    #
+    # 🚨 用 containsLike 而非 containsAny：库里的接口值是「类型 + 数量」格式
+    # （实测 "12VHPWR x 1" / "12V-2x6 x 2"），精确相等永远匹配不上。见 dsl.ts 文件头说明。
+    check: >-
+      gpu.powerConnectors containsLike ['12V-2x6', '12VHPWR']
+      and not (psu.connectors containsLike ['12V-2x6', '12VHPWR'])
+
+    message: >-
+      显卡使用 12V-2x6/12VHPWR 供电接口，而该电源没有原生同类接口，需通过转接线供电。
+      转接引入了额外的连接界面，请务必完全插入到位并严格遵循厂商指引。
+
+    advice: >-
+      ① 确认显卡端插头完全插入、卡扣到位、无侧板顶压（未完全插入是过热的主要成因）；
+      ② 转接线不要在插头 40mm 内向下或水平弯折（be quiet! 官方对转接线的明确要求）；
+      ③ 优先使用电源厂商认可的转接线（第三方不明来源线材无质量保证）；
+      ④ 若电源支持原生 12V-2x6，直接使用原生线可减少一个连接界面。
+
+    # 🚨 每条都必须可直接访问、且内容对得上规则语义（逐条实测打开核对过）
+    sources:
+      - "PCI-SIG, '12V-2x6 Connector Updates to PCIe Base 6.0' (ECN, 2023-08-31) — 定义 12V-2x6 并声明其取代 12VHPWR：'This connector, defined in CEM 5.1, replaces the 12VHPWR connector.' https://pcisig.com/PCI%20Express/ECN/Base/12V-2x6ConnectorUpdatestoPCIeBase_6.0"
+      - "be quiet!, '12VHPWR Adapter Cable'（BC072 产品页）— 厂商对转接线的使用要求：'Do not bend the 12VHPWR adapter cable under 40mm from the plug downwards and do not bend the cable horizontally. Only that way the adapter cable can work as intended.' https://www.bequiet.com/en/accessories/3959"
+      - "Seasonic, 'Native 12V-2×6 Cables vs Adapter Cables'（2026-09-25）— 安装条件对原生/转接**同等重要**：'The plug near the GPU must be fully inserted, secured, and free of tension.' https://seasonic.com/insights/native-12v-2x6-cables-vs-adapter-cables/"
+      - "Igor's Lab, 'NVIDIA's hot 12VHPWR adapter ... with a built-in breaking point'（2022-10-27）— 实测点名 NVIDIA 随卡附赠转接头的内部结构缺陷：'It's the adapter solution exclusively provided by NVIDIA to all board partners, which has fire-dangerous flaws in its inner construction!' https://www.igorslab.de/en/adapter-of-the-gray-analyzed-nvidias-brand-hot-12vhpwr-adapter-with-built-in-breakpoint/"
+      - "Corsair, 'What is PinProtect+?' — 电源厂商官方承认 12V-2x6 熔毁顾虑真实存在（为此专门做逐针 OCP）：'It was built to address concerns people have about their 12V-2x6 cable melting.' https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/what-is-pinprotect-plus/"
+
+    updatedAt: "2026-10-14"

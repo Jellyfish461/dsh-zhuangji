@@ -1,0 +1,8 @@
+# 装机辅助插件（dsh-plugin-zhuangji）的 bundle patch。
+# 形态照抄官方 dsh-experimental-voice-input-bundle 的 insert 模式；
+# dataRoot 用 !!js dshHomePath('zhuangji') 注入（design/16 §3.3 已查实的现成模式）。
+- insert:
+    - id: zhuangji
+      name: 'dsh-plugin-zhuangji'
+      config:
+        dataRoot: !!js dshHomePath('zhuangji')

@@ -1,0 +1,23 @@
+{
+  "id": "ev.sama.warrantyPolicy-1",
+  "subjectPartId": "brand:sama",
+  "kind": "warrantyPolicy",
+  "value": {
+    "brand": "先马",
+    "brandKey": "sama",
+    "contactOnly": true,
+    "hotline": "400-882-6560（工作日周一至周六 9:00-18:00）",
+    "psuHotline": "电源技术热线 18138719130",
+    "email": "sama@sama.cn"
+  },
+  "sampleSize": null,
+  "confidence": "low",
+  "windowDays": null,
+  "collectedAt": "2026-10-13T15:40:00+08:00",
+  "source": {
+    "type": "official",
+    "ref": "https://www.sama.cn/shouhouzhengce/",
+    "fetchedAt": "2026-10-13T15:40:00+08:00"
+  },
+  "notes": "官网《售后政策》页仅含联系方式，无条款正文（年限/三包/送保细则未公布于站内）。confidence=low：仅可证实官方售后渠道存在。"
+}

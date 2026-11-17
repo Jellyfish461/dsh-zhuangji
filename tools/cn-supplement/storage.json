@@ -1,0 +1,146 @@
+[
+  {
+    "id": "part-storage-zhitai-tiplus7100-1tb",
+    "category": "storage",
+    "variantKey": "storage:zhitai:tiplus7100:1tb",
+    "brand": "致态",
+    "brandKey": "zhitai",
+    "model": "TiPlus7100（1TB）",
+    "modelKey": "tiplus7100",
+    "aliases": [
+      "TiPlus7100",
+      "致态 TiPlus7100"
+    ],
+    "specs": {
+      "kind": "storage",
+      "interface": "NVMe",
+      "capacityGb": 1000,
+      "nand": null,
+      "hasDram": false,
+      "tbw": null,
+      "formFactor": "M.2 2280",
+      "pcieVersion": 4
+    },
+    "lifecycle": "current",
+    "releaseYear": null,
+    "evidenceIds": [],
+    "sources": [
+      {
+        "sourceId": "zol",
+        "url": "https://detail.zol.com.cn/solid_state_drive/index1432187.shtml",
+        "fetchedAt": "2026-10-13T16:00:00+08:00",
+        "grade": "E2",
+        "authority": "S3-aggregator"
+      }
+    ],
+    "updatedAt": "2026-10-13T16:00:00+08:00"
+  },
+  {
+    "id": "part-storage-zhitai-tiplus7100-2tb",
+    "category": "storage",
+    "variantKey": "storage:zhitai:tiplus7100:2tb",
+    "brand": "致态",
+    "brandKey": "zhitai",
+    "model": "TiPlus7100（2TB）",
+    "modelKey": "tiplus7100",
+    "aliases": [
+      "TiPlus7100",
+      "致态 TiPlus7100"
+    ],
+    "specs": {
+      "kind": "storage",
+      "interface": "NVMe",
+      "capacityGb": 2000,
+      "nand": null,
+      "hasDram": false,
+      "tbw": null,
+      "formFactor": "M.2 2280",
+      "pcieVersion": 4
+    },
+    "lifecycle": "current",
+    "releaseYear": null,
+    "evidenceIds": [],
+    "sources": [
+      {
+        "sourceId": "zol",
+        "url": "https://detail.zol.com.cn/solid_state_drive/index1432188.shtml",
+        "fetchedAt": "2026-10-13T16:05:00+08:00",
+        "grade": "E2",
+        "authority": "S3-aggregator"
+      }
+    ],
+    "updatedAt": "2026-10-13T16:05:00+08:00"
+  },
+  {
+    "id": "part-storage-zhitai-tipro9000-1tb",
+    "category": "storage",
+    "variantKey": "storage:zhitai:tipro9000:1tb",
+    "brand": "致态",
+    "brandKey": "zhitai",
+    "model": "TiPro9000（1TB）",
+    "modelKey": "tipro9000",
+    "aliases": [
+      "TiPro9000",
+      "致态 TiPro9000"
+    ],
+    "specs": {
+      "kind": "storage",
+      "interface": "NVMe",
+      "capacityGb": 1000,
+      "nand": null,
+      "hasDram": true,
+      "tbw": null,
+      "formFactor": "M.2 2280",
+      "pcieVersion": 5
+    },
+    "lifecycle": "current",
+    "releaseYear": null,
+    "evidenceIds": [],
+    "sources": [
+      {
+        "sourceId": "zol",
+        "url": "https://detail.zol.com.cn/solid_state_drive/index2117180.shtml",
+        "fetchedAt": "2026-10-13T16:30:00+08:00",
+        "grade": "E2",
+        "authority": "S3-aggregator"
+      }
+    ],
+    "updatedAt": "2026-10-13T16:30:00+08:00"
+  },
+  {
+    "id": "part-storage-zhitai-tipro9000-2tb",
+    "category": "storage",
+    "variantKey": "storage:zhitai:tipro9000:2tb",
+    "brand": "致态",
+    "brandKey": "zhitai",
+    "model": "TiPro9000（2TB）",
+    "modelKey": "tipro9000",
+    "aliases": [
+      "TiPro9000",
+      "致态 TiPro9000"
+    ],
+    "specs": {
+      "kind": "storage",
+      "interface": "NVMe",
+      "capacityGb": 2000,
+      "nand": "TLC",
+      "hasDram": true,
+      "tbw": 1200,
+      "formFactor": "M.2 2280",
+      "pcieVersion": 5
+    },
+    "lifecycle": "current",
+    "releaseYear": null,
+    "evidenceIds": [],
+    "sources": [
+      {
+        "sourceId": "zol",
+        "url": "https://detail.zol.com.cn/solid_state_drive/index2117181.shtml",
+        "fetchedAt": "2026-10-13T16:10:00+08:00",
+        "grade": "E2",
+        "authority": "S3-aggregator"
+      }
+    ],
+    "updatedAt": "2026-10-13T16:10:00+08:00"
+  }
+]

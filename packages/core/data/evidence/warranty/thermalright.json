@@ -1,0 +1,28 @@
+{
+  "id": "ev.thermalright.warrantyPolicy-1",
+  "subjectPartId": "brand:thermalright",
+  "kind": "warrantyPolicy",
+  "value": {
+    "brand": "利民 / 索摩乐",
+    "brandKey": "thermalright",
+    "categories": {
+      "cooler": "具体保修期按产品用户手册/包装标注为准；保修期不一致时以最长保修期为准"
+    },
+    "personalRma": "质保仅限原始购买者且不可转让；保修申请建议先联系技术支持部；无法通过原购买点提交的申请直接提交厂商",
+    "exclusions": [
+      "非保修范围内工作环境造成的损坏",
+      "由质保条款排除的商业损失",
+      "超出说明书规定使用条件的问题或损坏（页面列有『保修不涵盖由以下原因造成的问题或损坏』专节）"
+    ]
+  },
+  "sampleSize": null,
+  "confidence": "medium",
+  "windowDays": null,
+  "collectedAt": "2026-10-13T15:00:00+08:00",
+  "source": {
+    "type": "official",
+    "ref": "https://www.thermalright.com.cn/warranty",
+    "fetchedAt": "2026-10-13T15:00:00+08:00"
+  },
+  "notes": "官网《有限保修》页为通用条款，未列各型号具体年限（指向产品手册），故 confidence=medium。"
+}

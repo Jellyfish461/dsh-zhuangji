@@ -1,0 +1,47 @@
+[
+  {
+    "id": "part-cpu-loongson-3a5000",
+    "category": "cpu",
+    "variantKey": "cpu:loongson:3a5000",
+    "brand": "龙芯",
+    "brandKey": "loongson",
+    "model": "龙芯 3A5000",
+    "modelKey": "3a5000",
+    "aliases": [
+      "3A5000",
+      "Loongson 3A5000",
+      "龙芯3A5000"
+    ],
+    "specs": {
+      "kind": "cpu",
+      "socket": "FCBGA1712",
+      "cores": 4,
+      "threads": 4,
+      "baseClockGhz": 2.5,
+      "boostClockGhz": null,
+      "tdpW": 35,
+      "pl2W": null,
+      "hasIgpu": false,
+      "memoryTypes": [
+        "DDR4"
+      ],
+      "maxMemoryMts": null,
+      "pcieVersion": null,
+      "pcieLanes": null,
+      "generation": "LoongArch（龙芯3号）"
+    },
+    "lifecycle": "current",
+    "releaseYear": null,
+    "evidenceIds": [],
+    "sources": [
+      {
+        "sourceId": "zol",
+        "url": "https://detail.zol.com.cn/cpu/index1381613.shtml",
+        "fetchedAt": "2026-10-13T16:20:00+08:00",
+        "grade": "E2",
+        "authority": "S3-aggregator"
+      }
+    ],
+    "updatedAt": "2026-10-13T16:20:00+08:00"
+  }
+]
