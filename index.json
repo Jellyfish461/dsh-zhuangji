@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Zhuangji Plugins",
+    "zh": "装机辅助插件"
+  },
+  "description": {
+    "en": "Official DSH plugin index for the PC Build Assistant.",
+    "zh": "装机辅助 DSH 插件官方索引。"
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": {
+          "en": "Tools",
+          "zh": "工具"
+        }
+      }
+    },
+    "labels": {
+      "pc-build": {
+        "title": {
+          "en": "PC Build",
+          "zh": "电脑配置"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-zhuangji",
+      "title": {
+        "en": "PC Build Assistant",
+        "zh": "装机辅助"
+      },
+      "description": {
+        "en": "Deterministic PC build audit, comparison, and budget-route tools with an editable workflow skill.",
+        "zh": "确定性的电脑配置体检、比较与预算选配工具，搭配可编辑流程 skill。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iNiIgeT0iMTQiIHdpZHRoPSI1MiIgaGVpZ2h0PSIzNiIgcng9IjQiIGZpbGw9IiMyYjZjYjAiLz4KICA8cmVjdCB4PSIxMiIgeT0iMjAiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxMiIgcng9IjIiIGZpbGw9IiNlMmU4ZjAiLz4KICA8cmVjdCB4PSIzNCIgeT0iMjAiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxMiIgcng9IjIiIGZpbGw9IiNlMmU4ZjAiLz4KICA8cmVjdCB4PSIxMiIgeT0iMzYiIHdpZHRoPSI0MCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iIzkwY2RmNCIvPgogIDxjaXJjbGUgY3g9IjQ2IiBjeT0iNDYiIHI9IjEwIiBmaWxsPSIjNDhiYjc4IiBzdHJva2U9IiMxYTIwMmMiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik00MSA0Nmw0IDQgNy04IiBmaWxsPSJub25lIiBzdHJva2U9IiMxYTIwMmMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=",
+      "author": "Jellyfish461",
+      "homepage": "https://github.com/Jellyfish461/dsh-zhuangji#readme",
+      "repository": {
+        "url": "https://github.com/Jellyfish461/dsh-zhuangji",
+        "directory": "packages/dsh-plugin"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "装机",
+          "电脑配置",
+          "硬件兼容性",
+          "预算选配",
+          "pc build",
+          "hardware compatibility",
+          "budget"
+        ],
+        "labels": [
+          "pc-build"
+        ]
+      },
+      "versions": [
+        {
+          "version": "3.0.0",
+          "publishTimestamp": 1798718547,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Jellyfish461/dsh-zhuangji",
+            "commit": "bf6249e3eec1d794374f95b92aa616617f354670",
+            "path": "packages/dsh-plugin"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.3"
+          }
+        }
+      ]
+    }
+  ]
+}
