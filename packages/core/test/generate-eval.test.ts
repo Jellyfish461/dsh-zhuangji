@@ -68,15 +68,13 @@ function requirement(usage: Usage, budgetCents: number): Requirement {
   };
 }
 
-function offer(name: string, priceCents: number) {
+function reference(priceCents: number) {
   return {
-    sourceId: "eval-official-shop",
+    cents: priceCents,
+    capturedAt: TS,
     sourceUrl: "https://item.jd.com/100012043978.html",
-    sourceQuote: `${name} 当前售价 ¥${priceCents / 100}`,
-    authority: "S2-curated" as const,
-    priceGrade: "E2" as const,
+    sourceKind: "observation" as const,
     platform: "jd" as const,
-    observedAt: TS,
   };
 }
 
@@ -112,7 +110,7 @@ function candidatesFor(
       memoryTypes: ["DDR5"],
       generation: "Zen5",
     },
-    offer: offer(`${usage}-cpu`, cpuPrice),
+    reference: reference(cpuPrice),
   };
   const gpu: GenerationCandidateInput = {
     category: "gpu",
@@ -128,7 +126,7 @@ function candidatesFor(
       powerConnectors: ["8pin", "8pin"],
       tdpW: 250,
     },
-    offer: offer(`${usage}-gpu`, gpuPrice),
+    reference: reference(gpuPrice),
   };
   const component = (
     category: ComponentCandidateInput["category"],
@@ -142,7 +140,7 @@ function candidatesFor(
       rawText: `${usage} ${category}`,
       priceCents: componentPrice,
       declared,
-      offer: offer(`${usage}-${category}`, componentPrice),
+      reference: reference(componentPrice),
     };
   };
   return {

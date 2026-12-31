@@ -17,7 +17,7 @@
  *  - G3 页面自报的型号名必须与目标**精确匹配**（归一化后相等；模糊匹配不算通过）
  *  - G4 抽取结果必须达到该品类的**字段完整性下限**（如主板至少 socket + 内存类型）
  *
- * 纯函数、无 IO：输入是 `web_fetch` 的返回值（含最终 URL）与抽取结果。
+ * 纯函数、无 IO：输入是调用方传入的页面文本（含最终 URL）与抽取结果。
  */
 
 import type { Category } from "../model/index.ts";
@@ -27,7 +27,7 @@ export type GuardId = "G1" | "G2" | "G3" | "G4";
 export interface ExtractionGuardInput {
   /** 我们请求的 URL */
   requestUrl: string;
-  /** 实际到达的最终 URL（web_fetch 会报告；与请求不一致即静默重定向） */
+  /** 实际到达的最终 URL（浏览器会报告；与请求不一致即静默重定向） */
   finalUrl: string;
   /** 目标型号名（我们要抓的那个型号） */
   targetName: string;

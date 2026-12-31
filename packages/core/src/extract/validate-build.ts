@@ -435,37 +435,6 @@ export function validateBuildInput(
   if (createdAt === now && src.createdAt !== now)
     note("createdAt", "缺少 createdAt", `按当前时间 ${now} 处理`);
 
-  let generationReceipt: Build["generationReceipt"] = null;
-  if (src.generationReceipt !== undefined && src.generationReceipt !== null) {
-    const receipt = isRecord(src.generationReceipt) ? src.generationReceipt : null;
-    if (
-      receipt &&
-      typeof receipt.receiptId === "string" &&
-      receipt.receiptId !== "" &&
-      typeof receipt.issuedAt === "string" &&
-      !Number.isNaN(Date.parse(receipt.issuedAt)) &&
-      typeof receipt.expiresAt === "string" &&
-      !Number.isNaN(Date.parse(receipt.expiresAt)) &&
-      typeof receipt.buildHash === "string" &&
-      receipt.buildHash !== "" &&
-      receipt.tool === "zhuangji_build"
-    ) {
-      generationReceipt = {
-        receiptId: receipt.receiptId,
-        issuedAt: receipt.issuedAt,
-        expiresAt: receipt.expiresAt,
-        buildHash: receipt.buildHash,
-        tool: "zhuangji_build",
-      };
-    } else {
-      note(
-        "generationReceipt",
-        "generationReceipt 形状非法",
-        "按无回执处理（生成的配置单会被体检工具拒绝）",
-      );
-    }
-  }
-
   return {
     build: {
       id,
@@ -475,7 +444,6 @@ export function validateBuildInput(
       budgetStatus,
       origin,
       createdAt,
-      ...(generationReceipt ? { generationReceipt } : {}),
     },
     diagnostics,
   };

@@ -160,8 +160,32 @@ export const SPEC_STRING_ARRAY_FIELDS = new Set([
 export const SPEC_NUMBER_ARRAY_FIELDS = new Set(["radiatorSupport"]);
 
 /** 搜索页不能作为来源（无法复核具体结论） */
-const SEARCH_HOST_RE =
-  /(^|\.)(bing\.com|google\.[a-z.]+|baidu\.com|sogou\.com|so\.com|sm\.cn|search\.jd\.com)\//i;
+const SEARCH_HOSTS = ["bing.com", "baidu.com", "sogou.com", "so.com", "sm.cn"];
+
+function isSearchHost(hostname: string): boolean {
+  const host = hostname.toLowerCase();
+  return (
+    host === "search.jd.com" ||
+    SEARCH_HOSTS.some((base) => host === base || host.endsWith(`.${base}`)) ||
+    /(^|\.)google\.[a-z.]+$/.test(host)
+  );
+}
+
+export function observationUrlIssue(url: string): string | null {
+  let parsed: URL;
+  try {
+    parsed = new URL(url);
+  } catch {
+    return "sourceUrl 必须是合法 http(s) URL";
+  }
+  if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
+    return "sourceUrl 必须是 http(s)";
+  }
+  if (isSearchHost(parsed.hostname)) {
+    return "sourceUrl 不能是搜索结果页（请填具体内容页，如品牌官网规格页）";
+  }
+  return null;
+}
 
 export interface RejectedObservation {
   observation: SpecObservationInput;
@@ -406,7 +430,14 @@ function canonicalString(field: string, raw: unknown): string {
     if (/ddr4/i.test(text)) return "DDR4";
     return text.toUpperCase();
   }
-  if (field === "socket" || field === "vramType" || field === "nand") {
+  if (field === "socket") {
+    const normalized = text
+      .toUpperCase()
+      .replace(/^SOCKET[\s-]*/, "")
+      .replace(/[\s-]+/g, "");
+    return normalized.replace(/^(?:FC|C)?LGA/, "LGA");
+  }
+  if (field === "vramType" || field === "nand") {
     return text.toUpperCase();
   }
   if (field === "modular") {
@@ -568,6 +599,18 @@ export function sourceQuoteContainsValue(
     return booleanAppears(sourceQuote, canonicalValue, field);
   }
   if (typeof canonicalValue === "string") {
+    if (field === "socket") {
+      if (textAppears(sourceQuote, canonicalValue)) return true;
+      const upper = canonicalValue.toUpperCase();
+      if (upper.startsWith("LGA")) {
+        const rest = upper.slice(3);
+        return (
+          textAppears(sourceQuote, `FCLGA${rest}`) ||
+          textAppears(sourceQuote, `CLGA${rest}`)
+        );
+      }
+      return false;
+    }
     return textAppears(sourceQuote, canonicalValue);
   }
   return false;
@@ -582,6 +625,17 @@ export function validateSpecFieldValue(
   const allowed = ALLOWED_FIELDS[category];
   if (!allowed || !allowed.includes(field)) {
     return `字段 ${field} 不属于品类 ${category} 的可观测字段（可用：${allowed?.join(", ") ?? "无"}）`;
+  }
+  if (field === "chipset" && typeof value === "string") {
+    const valid =
+      category === "motherboard"
+        ? /^[ABHXZ]\d{3,4}E?$/i.test(value)
+        : category === "gpu"
+          ? /^(?:RTX|GTX|RX|Arc|TITAN)\b/i.test(value)
+          : true;
+    if (!valid) {
+      return `字段 chipset 的取值 ${JSON.stringify(value)} 不是可确认的${category === "gpu" ? " GPU 核心" : "主板芯片组"}`;
+    }
   }
   if (SPEC_STRING_ARRAY_FIELDS.has(field)) {
     if (!Array.isArray(value) || value.some((entry) => typeof entry !== "string")) {
@@ -647,12 +701,13 @@ export function validateSpecObservations(
       );
       continue;
     }
-    if (typeof o.sourceUrl !== "string" || !/^https?:\/\//i.test(o.sourceUrl)) {
+    if (typeof o.sourceUrl !== "string") {
       reject(rejected, o, "sourceUrl 必须是 http(s)");
       continue;
     }
-    if (SEARCH_HOST_RE.test(o.sourceUrl.replace(/^https?:\/\//i, ""))) {
-      reject(rejected, o, "sourceUrl 不能是搜索结果页（请填具体内容页，如品牌官网规格页）");
+    const urlIssue = observationUrlIssue(o.sourceUrl);
+    if (urlIssue !== null) {
+      reject(rejected, o, urlIssue);
       continue;
     }
     if (typeof o.sourceQuote !== "string" || o.sourceQuote.trim().length < 4) {

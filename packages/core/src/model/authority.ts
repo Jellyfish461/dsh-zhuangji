@@ -33,8 +33,8 @@ export interface SpecObservation<T> {
  * 和 `itemIndex`（配置单项）。没有逐字引用就无法区分"页面真写了"和"模型觉得应该是"——
  * 后者一律按 `unknown` 处理，不得入库。
  *
- * 插件运行期不直接接收本类型：`zhuangji_verify_spec` 抓页签回执后，由插件把回执
- * 转成此内部形状；权威等级与引用均来自工具抓取结果。
+ * v3.0 中调用方把宿主工具或用户提供的观察整理成此内部形状；权威等级与引用
+ * 均来自调用方提供的观察，插件不宣称已独立核实来源。
  */
 export interface SpecObservationInput {
   /** 对应 `Build.items` 的下标 */

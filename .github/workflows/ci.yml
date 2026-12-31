@@ -1,8 +1,6 @@
 name: CI
 
-# 门槛来源：docs/PROJECT.md §11 完成定义
-#   typecheck / lint 全 0 error、测试全绿
-# 以及 §6 阶段 A5：构建产物必须与源码同步（防"改了 core 忘了重建 lib"这一静默故障）
+# 发布门槛：typecheck / lint 全 0 error、测试全绿，构建产物与源码同步。
 
 on:
   push:
@@ -58,4 +56,9 @@ jobs:
         run: node tools/check-pack.mjs
 
       - name: Doc links
-        run: pwsh -File tools/check-doc-links.ps1
+        run: |
+          if [ -d docs ]; then
+            pwsh -File tools/check-doc-links.ps1
+          else
+            echo "公开源码包不含 docs/，跳过内部文档链接检查"
+          fi

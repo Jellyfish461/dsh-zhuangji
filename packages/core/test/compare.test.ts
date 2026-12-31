@@ -130,7 +130,15 @@ function matchedItem(category: Category, part: Part): BuildItem {
 function pricedItem(category: Category, rawText: string, sourceId: string, observedAt = TS) {
   return item(category, rawText, {
     priceCents: 100000,
-    priceRefs: [{ observationId: `obs-${category}`, sourceId, grade: "E1", observedAt }],
+    priceRefs: [
+      {
+        observationId: `obs-${category}-${rawText}`,
+        sourceId,
+        grade: "E1",
+        observedAt,
+        sourceKind: "user",
+      },
+    ],
   });
 }
 
@@ -160,7 +168,7 @@ describe("F2-01 包含范围", () => {
 });
 
 describe("F2 规格证据隔离", () => {
-  it("A/B 使用各自的 specObservations，不把同字段回执串到另一侧", () => {
+  it("A/B 使用各自的 specObservations，不把同字段观察串到另一侧", () => {
     const a = build("a", [item("cpu", "CPU A")]);
     const b = build("b", [item("cpu", "CPU B")]);
     const ctxA = ctx();
@@ -291,7 +299,7 @@ describe("F2-01 价格口径", () => {
 
     const report = compareBuilds(a, b, ctx());
     expect(report.normalization.adjustments).toContain(
-      "A 的已知价格合计与逐项求和不一致（合计 99999 分，逐项 100000 分）：价格不可比，需先统一价格列口径。",
+      "A 的已知价格合计与原子结算单元求和不一致（合计 99999 分，逐单元 100000 分）：价格不可比，需先统一价格列口径。",
     );
   });
 
@@ -769,6 +777,7 @@ describe("F2-04 升级路径与连带成本", () => {
           sourceId: "jd",
           grade: "E1",
           observedAt: TS,
+          sourceKind: "user",
         },
       ],
     };

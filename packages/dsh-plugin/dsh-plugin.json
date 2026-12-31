@@ -3,7 +3,7 @@
   "manifestVersion": "0.15",
   "id": "zhuangji.assistant",
   "name": "装机辅助",
-  "version": "1.6.0",
+  "version": "3.0.0",
   "license": "MIT",
   "facets": {
     "host": {
@@ -25,7 +25,7 @@
       {
         "icon": "./icon.svg",
         "title": "装机辅助",
-        "description": "配置体检 / 配置比较 / 按预算生成 —— 数据缺失如实标注，绝不编造结论或价格。",
+        "description": "三个无状态确定性工具与可编辑 skill：配置体检 / 配置比较 / 按预算生成。",
         "locales": ["locale/en.json", "locale/zh.json"]
       }
     ]

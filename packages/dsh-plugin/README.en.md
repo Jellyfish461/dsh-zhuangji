@@ -1,34 +1,39 @@
 # dsh-plugin-zhuangji — PC Build Assistant
 
-Helps people who are **not** hardware experts settle on a PC build quickly: paste a parts list,
-get an evidence-backed audit instead of a pile of specs to compare yourself.
+Helps people who are **not** hardware experts settle on a PC build:
+**F3 build audit · F2 build comparison · F1 budget-based build routes**.
 
-A plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH).
+v3.0 is a **thin tool surface plus an editable skill**:
 
----
+- The plugin registers only three stateless deterministic tools:
+  `zhuangji_audit`, `zhuangji_compare`, and `zhuangji_build`.
+- It registers one editable default `zhuangji` skill that describes workflow and
+  explanation style only.
+- Web, product, specification, and price retrieval is performed by DSH host tools
+  (computer use, `web_search` / `web_fetch`) and by asking the user.
+- Compatibility, budget arithmetic, bundle accounting, candidate ranking, and rule
+  evaluation are all deterministic `core` code.
 
-## What it does
+The plugin does not own login sessions, cookies, browser profiles, CUA bridges, platform
+adapters, or purchasing state machines. It never submits orders, pays, enrolls in
+memberships, or modifies accounts.
 
-| Feature | Description | Status |
-|---|---|---|
-| **F3 Build audit** | Point out hard failures (won't fit / won't boot), risks, and **what we could not verify** | ✅ Available |
-| **F2 Build comparison** | Compare two builds, condition-based advice, upgrade paths | ✅ Available |
-| **F1 Budget build** | Generate a build from requirements and a budget | ✅ Available |
+## Current shape (v3.0.0)
 
-**What it deliberately does not do**: invent prices, rank channels, score brands, or output a
-0–100 quality score. F3 does not inspect prices; F1 may use only current prices returned by DSH
-tools or confirmed by the user. Scores without authoritative failure-rate data are false precision
-— worse than admitting we don't know.
+| Component | Purpose |
+|---|---|
+| `zhuangji_audit` | F3 audit: validate a lightweight Build and return rules, budget, gaps, and unverified observations |
+| `zhuangji_compare` | F2 comparison: isolated A/B observations, per-part diffs, conditional advice, upgrade paths |
+| `zhuangji_build` | F1 budget routes: deterministic pruning, lowest-offer selection, bundle accounting, 1–3 routes |
+| `zhuangji` skill | Editable workflow instructions; users may modify, replace, or add their own skill |
+| Catalogue | **No SKU catalogue is shipped.** Specs and prices come only from caller observations or user input |
 
-**Principle**: every factual judgement (compatibility, power, dimensions) is computed by
-deterministic rules. The model only parses natural language and explains results. Missing data is
-reported as missing — never guessed.
+All three tools are stateless, have no fixed call order, and return missing data as `null`,
+`CoverageGap`, or `unverified`.
 
----
+## Install (DSH desktop)
 
-## Install
-
-Requires DSH desktop (`0.2.0-rc.2` verified) plus Node.js and pnpm.
+Target host: DSH `0.3.0-rc.3` / Cordis `4.2.1` / Schemastery `3.20.1`.
 
 ```bash
 pnpm install
@@ -36,70 +41,47 @@ pnpm --filter dsh-plugin-zhuangji build
 dsh plugin --profile desktop add D:\dsh-zhuangji\packages\dsh-plugin
 ```
 
-Restart DSH. The plugin manager should show a **装机辅助 / PC Build Assistant** card.
-Activation logs `zhuangji activated: dsh-plugin-zhuangji@1.6.0`.
+Or pack first:
 
-> Distribution: available as a GitHub Release asset.
+```bash
+pnpm --filter dsh-plugin-zhuangji build
+cd packages/dsh-plugin
+pnpm pack --pack-destination ../../dist
+dsh plugin --profile desktop add ../../dist/dsh-plugin-zhuangji-3.0.0.tgz
+```
 
----
+Restart DSH and confirm that the plugin manager shows **PC Build Assistant** and only the
+three tools above are registered.
 
-## Usage
+`node tools/check-pack.mjs` guards the packed file list, manifest fields, locales, data
+files, and v3.0 exclusions (no session/receipt/CUA bridge or bundled SKU catalogue).
 
-Start a session, paste a parts list, and ask:
+## Observations
 
-> audit this build for me
+`ObservedOffer` fields:
 
-The skill guides the model to convert the list into a structured build and call `zhuangji_audit`.
-If there is no list yet, it asks four things at once: budget (incl. monitor/peripherals?), use case,
-parts to reuse, hard preferences (colour, noise, small case, brands to avoid).
+`platform`, `store`, `url`, `model`, `sku`, `priceCents`, `stock`, `specs`, `sourceQuote`,
+`observedAt`.
 
-### Reading the output (three projections)
-
-By default you get the **conclusion layer**: one-line verdict, key reasons, risks, and questions you
-can copy straight to a seller. Ask for details to expand the **data layer** (per-part comparison,
-violations), or for "why" to expand the **evidence layer** (rule ids, source grades, coverage gaps).
-
-> "Data missing" and "source not authoritative enough" are reported separately — they are different
-> problems with different remedies.
-
----
-
-## Data & freshness
-
-| Item | Detail |
-|---|---|
-| Catalogue | **No SKU catalogue is shipped.** Runtime specs come only from locatable user declarations and `zhuangji_verify_spec` receipts backed by a freshly fetched page, target raw text, and verbatim quote |
-| Completeness | Missing required fields surface as "data missing / cannot judge"; they are never filled in by guesswork |
-| Test fixtures | Upstream OpenDB snapshots under `fixtures/` and `packages/core/test/fixtures/` are for development only and never enter the package (**CC BY-NC-SA 4.0**) |
-| Prices | Current prices/estimates only; no historical price charts or unreturned prices |
-
----
-
-## Known limitations
-
-| Item | Status |
-|---|---|
-| Real OEM parts lists | Specs must be confirmed from the official page or the seller; unavailable fields stay unresolved instead of being approximated |
-| F2 / F1 live evaluation | Implemented; live DSH acceptance still has to be verified per scenario |
-| Prices | Current prices/estimates only; no historical curves |
-| Chinese series names | Coverage is incomplete; unregistered series are rejected instead of approximated |
-| Quality scores / brand rankings / channel advice | **Out of scope by design** |
-
----
-
-## License
-
-| Scope | License |
-|---|---|
-| Code (`packages/`, `tools/`) | MIT |
-| Catalogue data (`packages/core/data/`) | **CC BY-NC-SA 4.0** |
-
-See `data/NOTICE.md` for attribution and the changes we made.
-
----
+- Amounts are integer cents (`Cents`); missing values must be `null`.
+- `sourceQuote` should be a verbatim page excerpt and `observedAt` an ISO 8601 timestamp.
+- Missing URL, timestamp, or quote is still accepted but explicitly listed in `unverified`.
+- `zhuangji_build` selects the lowest non-excluded observed price deterministically and counts
+  each `bundleId` once.
+- Inputs are treated as caller-provided data; the plugin does not claim independent source
+  verification and never invents prices or specifications.
 
 ## Development
 
 ```bash
-pnpm -w typecheck && pnpm -w lint && pnpm -w test
+pnpm -w typecheck
+pnpm -w lint
+pnpm -w test
+pnpm --filter dsh-plugin-zhuangji build
+node tools/check-pack.mjs
 ```
+
+## License
+
+Code (`packages/`, `tools/`): MIT. Catalogue/evidence data under `packages/core/data/`:
+see `data/NOTICE.md`.

@@ -10,10 +10,12 @@
 import type { CoreCategory, Requirement, Usage } from "../model/index.ts";
 import { NUMERIC_RANGES } from "../catalog/spec-observations.ts";
 import { allocateBudget, type BudgetAllocation } from "./budget.ts";
-import { validateMarketOffer, type MarketOfferSource } from "./market.ts";
+import {
+  validateReferencePrice,
+  type ReferencePriceInput,
+  type ValidatedReferencePrice,
+} from "./reference.ts";
 import { TARGET_PERF_POLICY } from "./policy.ts";
-
-export type CandidateOfferSource = MarketOfferSource;
 
 export interface GenerationCandidateInput {
   category: "cpu" | "gpu";
@@ -23,7 +25,12 @@ export interface GenerationCandidateInput {
   partId?: string | null;
   priceCents: number | null;
   declared?: Record<string, unknown>;
-  offer?: CandidateOfferSource | null;
+  /** 候选的套装标识；同组套装价格只计一次。 */
+  bundleId?: string | null;
+  /** 调用方候选下标，便于把验证结果投影回原始观察。 */
+  originIndex?: number | null;
+  /** 轻量观察或旧采集路径的价格参考；只参与路线规划。 */
+  reference?: ReferencePriceInput | null;
 }
 
 export interface ValidatedAnchorCandidate {
@@ -34,7 +41,9 @@ export interface ValidatedAnchorCandidate {
   partId: string | null;
   priceCents: number;
   declared: Record<string, unknown>;
-  offer: CandidateOfferSource;
+  bundleId: string | null;
+  originIndex: number | null;
+  reference: ValidatedReferencePrice;
 }
 
 export interface RejectedAnchorCandidate {
@@ -153,17 +162,13 @@ function validateOffer(
   candidate: GenerationCandidateInput,
   rejected: RejectedAnchorCandidate[],
   now: string,
-): CandidateOfferSource | null {
-  const validation = validateMarketOffer(
-    candidate.offer,
-    now,
-    typeof candidate.priceCents === "number" ? candidate.priceCents : undefined,
-  );
-  if (validation.offer === null) {
-    reject(rejected, candidate, validation.reason ?? "报价证据无效");
+): ValidatedReferencePrice | null {
+  const validation = validateReferencePrice(candidate.reference, now);
+  if (validation.price === null) {
+    reject(rejected, candidate, validation.reason ?? "参考价观察无效");
     return null;
   }
-  return validation.offer;
+  return validation.price;
 }
 
 function validateCandidate(
@@ -188,16 +193,8 @@ function validateCandidate(
     reject(rejected, candidate, "model 必须是明确商品型号");
     return null;
   }
-  if (
-    typeof candidate.priceCents !== "number" ||
-    !Number.isInteger(candidate.priceCents) ||
-    candidate.priceCents <= 0
-  ) {
-    reject(rejected, candidate, "priceCents 必须是正整数（分）");
-    return null;
-  }
-  const offer = validateOffer(candidate, rejected, now);
-  if (offer === null) return null;
+  const reference = validateOffer(candidate, rejected, now);
+  if (reference === null) return null;
   if (!isRecord(candidate.declared)) {
     reject(rejected, candidate, "declared 必须包含联网核实的关键规格");
     return null;
@@ -248,9 +245,17 @@ function validateCandidate(
     model: candidate.model.trim(),
     rawText: candidate.rawText,
     partId: candidate.partId ?? null,
-    priceCents: candidate.priceCents,
+    priceCents: reference.cents,
     declared: candidate.declared,
-    offer,
+    bundleId:
+      typeof candidate.bundleId === "string" && candidate.bundleId.trim() !== ""
+        ? candidate.bundleId.trim()
+        : null,
+    originIndex:
+      typeof candidate.originIndex === "number" && Number.isInteger(candidate.originIndex)
+        ? candidate.originIndex
+        : null,
+    reference,
   };
 }
 
@@ -260,6 +265,24 @@ function categoryLimit(allocation: BudgetAllocation, category: CoreCategory): nu
 
 function candidateSortValue(candidate: ValidatedAnchorCandidate, plannedCents: number): number {
   return Math.abs(candidate.priceCents - plannedCents);
+}
+
+export function sumCandidatePrices(
+  candidates: ReadonlyArray<{
+    priceCents: number;
+    bundleId: string | null;
+  }>,
+): number {
+  let total = 0;
+  const countedBundles = new Set<string>();
+  for (const candidate of candidates) {
+    if (candidate.bundleId !== null) {
+      if (countedBundles.has(candidate.bundleId)) continue;
+      countedBundles.add(candidate.bundleId);
+    }
+    total += candidate.priceCents;
+  }
+  return total;
 }
 
 export function selectAnchorCombinations(
@@ -289,11 +312,11 @@ export function selectAnchorCombinations(
     const accepted = validateCandidate(candidate, target, rejected, now);
     if (accepted === null) return [];
     const limit = accepted.category === "cpu" ? cpuLimit : gpuLimit;
-    if (accepted.priceCents > limit) {
+    if (accepted.bundleId === null && accepted.priceCents > limit) {
       reject(
         rejected,
         candidate,
-        `${accepted.category.toUpperCase()} 报价超过该品类计划上限 ${limit} 分`,
+        `${accepted.category.toUpperCase()} 参考价超过该品类计划上限 ${limit} 分`,
       );
       return [];
     }
@@ -327,7 +350,7 @@ export function selectAnchorCombinations(
   const combinations = cpus
     .flatMap((cpu) =>
       gpus.map((gpu) => {
-        const combinedPriceCents = cpu.priceCents + gpu.priceCents;
+        const combinedPriceCents = sumCandidatePrices([cpu, gpu]);
         return {
           cpu,
           gpu,
@@ -336,7 +359,11 @@ export function selectAnchorCombinations(
         };
       }),
     )
-    .filter((combination) => combination.combinedPriceCents <= cpuLimit + gpuLimit)
+    .filter((combination) =>
+      combination.cpu.bundleId !== null || combination.gpu.bundleId !== null
+        ? combination.combinedPriceCents <= allocation.planningBudgetCents
+        : combination.combinedPriceCents <= cpuLimit + gpuLimit,
+    )
     .sort(
       (left, right) =>
         left.budgetDistanceCents - right.budgetDistanceCents ||
@@ -349,7 +376,7 @@ export function selectAnchorCombinations(
   const notes = [
     "CPU/GPU 最低规格与预算适配为 estimated 策略，不是跑分排名。",
     "组合只代表进入下一步兼容性搜索的锚件，尚未证明整机可买。",
-    "报价只来自候选提供的 S1/S2 内容页证据，不补价。",
+    "路线参考价只来自调用方传入的观察，不写入最终成交价。",
   ];
   return {
     status: combinations.length > 0 ? "ok" : "insufficient",

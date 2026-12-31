@@ -6,7 +6,39 @@ versions follow [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
-当前进度与下一步只以源码仓库内的 `docs/STATUS.md` 为准；本文件只记录已发布版本。
+本文件只记录已发布版本。
+
+## [3.0.0] - 2026-12-31
+
+### Changed
+
+- 改为 **薄工具 + 可编辑 skill**：只注册 `zhuangji_audit`、`zhuangji_compare`、
+  `zhuangji_build` 三个无状态确定性工具和默认 `zhuangji` skill。
+- 工具输入改为轻量 `Build` / `ObservedOffer`，每次调用独立、可重试、无固定调用顺序。
+- 网页、规格与价格获取交给 DSH 宿主 computer use / `web_search` / `web_fetch` 和用户交互。
+- 规格缺失、来源不完整、套装关系或非法金额进入 `CoverageGap` / `unverified` / `inputErrors`。
+- 金额保持整数分，缺失保持 `null`；同一 `bundleId` 的套装价格只计一次。
+
+### Removed
+
+- 删除会话授权、规格/报价回执、动作审批、平台适配器、CUA 直连桥、浏览器配置和隐藏工作流。
+- 删除随包型号库与旧的重型工具入口。
+- 删除 CUA、浏览器自动化、审批相关依赖。
+
+## [2.0.0] - 2026-12-17
+
+### Changed
+
+- 迁移到 DSH `0.3.0-rc.3` / Cordis `4.2.1` / Schemastery `3.20.1`。
+- 规格与最终价格只接受授权浏览器直接采集的 `CaptureReceipt` / `CheckoutOffer`。
+- F1 改为先展示 1–3 条路线，用户选择后按原子结算单元批量进入订单确认页。
+- 外部动作使用 DSH 0.3 一次性审批；无应答、拒绝、取消或非 `allowed-once` 均失败关闭。
+- 支持京东、淘宝/天猫、拼多多、抖音商城的统一浏览器适配器合同。
+
+### Removed
+
+- 删除 `web_search` / `web_fetch` 价格与规格回执、旧估算稿和逐件确认工作流。
+- 删除提交订单、支付和账户修改能力。
 
 ## [1.6.0] - 2026-11-16
 

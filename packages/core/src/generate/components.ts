@@ -11,21 +11,28 @@ import type {
   CoreCategory,
   DeclaredSpecs,
   Part,
+  PlatformTable,
   ReportContext,
   Requirement,
+  Rule,
+  SpecObservationInput,
 } from "../model/index.ts";
 import { NUMERIC_RANGES } from "../catalog/spec-observations.ts";
 import { auditBuild } from "../report/audit.ts";
 import { derivedRules } from "../rules/derived/index.ts";
 import { checkPciePower } from "../rules/derived/power-connectors.ts";
 import {
+  sumCandidatePrices,
   type AnchorCombination,
   type AnchorSelection,
-  type CandidateOfferSource,
   type ValidatedAnchorCandidate,
 } from "./anchors.ts";
 import type { BudgetAllocation } from "./budget.ts";
-import { validateMarketOffer } from "./market.ts";
+import {
+  validateReferencePrice,
+  type ReferencePriceInput,
+  type ValidatedReferencePrice,
+} from "./reference.ts";
 
 const COMPONENT_CATEGORIES = ["motherboard", "memory", "storage", "psu", "cooler", "case"] as const;
 type ComponentCategory = (typeof COMPONENT_CATEGORIES)[number];
@@ -40,7 +47,9 @@ export interface ComponentCandidateInput {
   partId?: string | null;
   priceCents: number | null;
   declared?: Record<string, unknown>;
-  offer?: CandidateOfferSource | null;
+  bundleId?: string | null;
+  originIndex?: number | null;
+  reference?: ReferencePriceInput | null;
 }
 
 export interface ValidatedComponentCandidate {
@@ -51,7 +60,9 @@ export interface ValidatedComponentCandidate {
   partId: string | null;
   priceCents: number;
   declared: Record<string, unknown>;
-  offer: CandidateOfferSource;
+  bundleId: string | null;
+  originIndex: number | null;
+  reference: ValidatedReferencePrice;
 }
 
 export interface RejectedComponentCandidate {
@@ -103,17 +114,13 @@ function validateOffer(
   candidate: ComponentCandidateInput,
   rejected: RejectedComponentCandidate[],
   now: string,
-): CandidateOfferSource | null {
-  const validation = validateMarketOffer(
-    candidate.offer,
-    now,
-    typeof candidate.priceCents === "number" ? candidate.priceCents : undefined,
-  );
-  if (validation.offer === null) {
-    rejectCandidate(rejected, candidate, validation.reason ?? "报价证据无效");
+): ValidatedReferencePrice | null {
+  const validation = validateReferencePrice(candidate.reference, now);
+  if (validation.price === null) {
+    rejectCandidate(rejected, candidate, validation.reason ?? "参考价观察无效");
     return null;
   }
-  return validation.offer;
+  return validation.price;
 }
 
 function numberField(
@@ -203,27 +210,23 @@ function validateComponentCandidate(
     rejectCandidate(rejected, candidate, "model 必须是明确商品型号");
     return null;
   }
-  if (
-    typeof candidate.priceCents !== "number" ||
-    !Number.isInteger(candidate.priceCents) ||
-    candidate.priceCents <= 0
-  ) {
-    rejectCandidate(rejected, candidate, "priceCents 必须是正整数（分）");
-    return null;
-  }
+  const reference = validateOffer(candidate, rejected, now);
+  if (reference === null) return null;
+  const bundleId =
+    typeof candidate.bundleId === "string" && candidate.bundleId.trim() !== ""
+      ? candidate.bundleId.trim()
+      : null;
   const limit = allocation.allocations.find(
     (item) => item.category === candidate.category,
   )?.maxCents;
-  if (limit === undefined || candidate.priceCents > limit) {
+  if (bundleId === null && (limit === undefined || reference.cents > limit)) {
     rejectCandidate(
       rejected,
       candidate,
-      `${candidate.category} 报价超过该品类计划上限 ${limit ?? 0} 分`,
+      `${candidate.category} 参考价超过该品类计划上限 ${limit ?? 0} 分`,
     );
     return null;
   }
-  const offer = validateOffer(candidate, rejected, now);
-  if (offer === null) return null;
   if (!isRecord(candidate.declared)) {
     rejectCandidate(rejected, candidate, "declared 必须包含联网核实的关键规格");
     return null;
@@ -285,9 +288,14 @@ function validateComponentCandidate(
     model: candidate.model.trim(),
     rawText: candidate.rawText,
     partId: candidate.partId ?? null,
-    priceCents: candidate.priceCents,
+    priceCents: reference.cents,
     declared: d,
-    offer,
+    bundleId,
+    originIndex:
+      typeof candidate.originIndex === "number" && Number.isInteger(candidate.originIndex)
+        ? candidate.originIndex
+        : null,
+    reference,
   };
 }
 
@@ -468,15 +476,6 @@ export function checkCoreCompatibility(
   return reasons;
 }
 
-function priceRef(candidate: ValidatedAnchorCandidate | ValidatedComponentCandidate) {
-  return {
-    observationId: `${candidate.offer.sourceId}:${candidate.offer.observedAt}:${candidate.category}`,
-    sourceId: candidate.offer.platform,
-    grade: candidate.offer.priceGrade,
-    observedAt: candidate.offer.observedAt,
-  };
-}
-
 function buildItem(candidate: ValidatedAnchorCandidate | ValidatedComponentCandidate): BuildItem {
   const displayText = candidate.rawText.includes(candidate.brand)
     ? candidate.rawText
@@ -490,7 +489,8 @@ function buildItem(candidate: ValidatedAnchorCandidate | ValidatedComponentCandi
     matchConfidence: "none",
     matchCandidates: [],
     priceCents: candidate.priceCents,
-    priceRefs: [priceRef(candidate)],
+    priceRefs: [],
+    ...(candidate.bundleId !== null ? { bundleId: candidate.bundleId } : {}),
     declared: candidate.declared as DeclaredSpecs,
   };
 }
@@ -501,7 +501,7 @@ function makeBuild(
   now: string,
   index: number,
 ): Build {
-  const total = candidates.reduce((sum, candidate) => sum + candidate.priceCents, 0);
+  const total = sumCandidatePrices(candidates);
   return {
     id: `generated-f1-${index + 1}`,
     items: candidates.map(buildItem),
@@ -527,16 +527,57 @@ function emptyCatalog() {
   };
 }
 
-function auditContext(requirement: Requirement, now: string): ReportContext {
+function auditContext(
+  requirement: Requirement,
+  now: string,
+  rules: Rule[] = derivedRules,
+  platformTable: PlatformTable = { version: "none", platforms: {} },
+  specObservations?: readonly SpecObservationInput[],
+): ReportContext {
   return {
     requirement,
-    platformTable: { version: "none", platforms: {} },
+    platformTable,
     now,
     catalog: emptyCatalog(),
-    rules: derivedRules,
+    rules,
     evidence: [],
     pricing: [],
+    ...(specObservations === undefined
+      ? {}
+      : { specObservations: [...specObservations] }),
   };
+}
+
+type ValidatedPart = ValidatedAnchorCandidate | ValidatedComponentCandidate;
+
+function partKey(part: ValidatedPart): string {
+  return [
+    part.category,
+    part.rawText,
+    part.model,
+    String(part.priceCents),
+    part.bundleId ?? "",
+  ].join("\u0000");
+}
+
+function bundleCompletenessReasons(
+  selected: readonly ValidatedPart[],
+  allParts: readonly ValidatedPart[],
+): string[] {
+  const selectedKeys = new Set(selected.map(partKey));
+  const reasons: string[] = [];
+  const checked = new Set<string>();
+  for (const part of selected) {
+    if (part.bundleId === null || checked.has(part.bundleId)) continue;
+    checked.add(part.bundleId);
+    const members = allParts.filter((entry) => entry.bundleId === part.bundleId);
+    const missing = members.filter((entry) => !selectedKeys.has(partKey(entry)));
+    if (missing.length > 0) {
+      const labels = missing.map((entry) => `${entry.category}「${entry.rawText}」`).join("、");
+      reasons.push(`套装 ${part.bundleId} 缺少成员：${labels}`);
+    }
+  }
+  return reasons;
 }
 
 export function composeBuildCandidates(
@@ -544,6 +585,11 @@ export function composeBuildCandidates(
   anchors: AnchorSelection,
   inputs: readonly ComponentCandidateInput[],
   now = "2026-10-21T12:00:00+08:00",
+  options: {
+    rules?: Rule[];
+    platformTable?: PlatformTable;
+    specObservations?: readonly SpecObservationInput[];
+  } = {},
 ): BuildCompositionResult {
   const rejectedCandidates: RejectedComponentCandidate[] = [];
   const validated = inputs.flatMap((candidate) => {
@@ -586,6 +632,11 @@ export function composeBuildCandidates(
       (entry) => `${entry.candidate.category}:${entry.candidate.rawText}:${entry.reason}`,
     ),
   );
+  const allValidatedParts: ValidatedPart[] = [
+    ...anchors.candidates.cpu,
+    ...anchors.candidates.gpu,
+    ...validated,
+  ];
 
   for (const anchor of anchors.combinations) {
     const lists = COMPONENT_CATEGORIES.map((category) => {
@@ -611,13 +662,18 @@ export function composeBuildCandidates(
       selected: ValidatedComponentCandidate[];
       priceCents: number;
     };
+    const anchorPriceCents = sumCandidatePrices([anchor.cpu, anchor.gpu]);
     let beam: BeamState[] = [{ selected: [], priceCents: 0 }];
     for (const [categoryIndex, list] of lists.entries()) {
       const expanded = beam.flatMap((state) =>
-        list.map((candidate) => ({
-          selected: [...state.selected, candidate],
-          priceCents: state.priceCents + candidate.priceCents,
-        })),
+        list.map((candidate) => {
+          const selected = [...state.selected, candidate];
+          return {
+            selected,
+            priceCents:
+              sumCandidatePrices([anchor.cpu, anchor.gpu, ...selected]) - anchorPriceCents,
+          };
+        }),
       );
       const plannedSoFar = COMPONENT_CATEGORIES.slice(0, categoryIndex + 1).reduce(
         (sum, plannedCategory) => sum + (planned.get(plannedCategory) ?? 0),
@@ -655,7 +711,11 @@ export function composeBuildCandidates(
         cooler: product[4],
         case: product[5],
       };
-      const reasons = checkCoreCompatibility(anchor.cpu, anchor.gpu, selected);
+      const selectedParts: ValidatedPart[] = [anchor.cpu, anchor.gpu, ...product];
+      const reasons = [
+        ...checkCoreCompatibility(anchor.cpu, anchor.gpu, selected),
+        ...bundleCompletenessReasons(selectedParts, allValidatedParts),
+      ];
       if (reasons.length > 0) {
         rejectedCompositions.push({
           anchors: { cpu: anchor.cpu.rawText, gpu: anchor.gpu.rawText },
@@ -668,15 +728,31 @@ export function composeBuildCandidates(
         continue;
       }
       const build = makeBuild(
-        [anchor.cpu, anchor.gpu, ...product],
+        selectedParts,
         anchors.allocation.planningBudgetCents,
         now,
         candidates.length,
       );
-      const audit = auditBuild(build, auditContext(requirement, now));
+      const buildObservations = selectedParts.flatMap((part, buildIndex) =>
+        part.originIndex === null || options.specObservations === undefined
+          ? []
+          : options.specObservations
+              .filter((entry) => entry.itemIndex === part.originIndex)
+              .map((entry) => ({ ...entry, itemIndex: buildIndex })),
+      );
+      const audit = auditBuild(
+        build,
+        auditContext(
+          requirement,
+          now,
+          options.rules,
+          options.platformTable,
+          buildObservations.length > 0 ? buildObservations : undefined,
+        ),
+      );
       candidates.push({
         anchor,
-        parts: [anchor.cpu, anchor.gpu, ...product],
+        parts: selectedParts,
         build,
         audit,
         totalPriceCents: build.knownTotalCents,

@@ -100,8 +100,8 @@ export interface ReportContext extends RuleContext {
   /**
    * 运行时规格观测（契约 v1.8 新增，可选）。
    *
-   * agent 用 DSH 的 `web_search`/`web_fetch` 查到规格后，按 `SpecObservationInput`
-   * 提交；`resolveParts` 会把它们合并进瞬时 Part（最高等级优先、冲突标记）。
+   * 调用方把宿主工具或用户提供的规格观察转换为 `SpecObservationInput`；
+   * `resolveParts` 会把它们合并进瞬时 Part（最高等级优先、冲突标记）。
    * 缺省 = 不注入观测（纯离线判定）。
    */
   specObservations?: SpecObservationInput[];

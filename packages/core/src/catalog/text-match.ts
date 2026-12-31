@@ -27,6 +27,7 @@ export function quoteAppearsInText(text: string, quote: string): boolean {
 export function modelTokens(value: string): string[] {
   return (
     value
+      .replace(/[™®©]/g, "")
       .normalize("NFKC")
       .toLowerCase()
       .replace(/([a-z])(\d)/g, "$1 $2")
@@ -131,6 +132,79 @@ export function containsModelText(text: string, model: string): boolean {
       continue;
     }
     return true;
+  }
+  return false;
+}
+
+function shortModelTokenSequenceAppears(
+  haystack: readonly string[],
+  needle: readonly string[],
+): boolean {
+  if (needle.length === 0) return false;
+  for (let start = 0; start + needle.length <= haystack.length; start += 1) {
+    if (!needle.every((token, index) => haystack[start + index] === token)) continue;
+    let next = start + needle.length;
+    while (next < haystack.length) {
+      const token = haystack[next]!;
+      const following = haystack[next + 1];
+      if (
+        /^\d+$/.test(token) &&
+        following !== undefined &&
+        CAPACITY_UNITS.has(following)
+      ) {
+        next += 2;
+        continue;
+      }
+      if (
+        (token === "v" || token === "version" || token === "ver") &&
+        following !== undefined &&
+        /^\d+$/.test(following)
+      ) {
+        next += 2;
+        continue;
+      }
+      break;
+    }
+    const suffix = haystack[next];
+    if (
+      suffix !== undefined &&
+      (MODEL_SUFFIX_TOKENS.has(suffix) || /^\d+$/.test(suffix)) &&
+      !needle.includes(suffix)
+    ) {
+      continue;
+    }
+    return true;
+  }
+  return false;
+}
+
+/** 两个显式型号是否指向同一产品；允许品牌前缀与短型号，但不跳过版本后缀。 */
+export function modelsMatch(left: string, right: string): boolean {
+  const leftTokens = modelTokens(left);
+  const rightTokens = modelTokens(right);
+  if (leftTokens.length === 0 || rightTokens.length === 0) return false;
+  if (
+    leftTokens.length === rightTokens.length &&
+    leftTokens.every((token, index) => token === rightTokens[index])
+  ) {
+    return true;
+  }
+  if (containsModelText(left, right) || containsModelText(right, left)) return true;
+  const leftCompact = compactQuoteText(left);
+  const rightCompact = compactQuoteText(right);
+  if (
+    leftCompact.length >= 2 &&
+    leftCompact.length < 4 &&
+    /[a-z]/.test(leftCompact)
+  ) {
+    return shortModelTokenSequenceAppears(rightTokens, leftTokens);
+  }
+  if (
+    rightCompact.length >= 2 &&
+    rightCompact.length < 4 &&
+    /[a-z]/.test(rightCompact)
+  ) {
+    return shortModelTokenSequenceAppears(leftTokens, rightTokens);
   }
   return false;
 }

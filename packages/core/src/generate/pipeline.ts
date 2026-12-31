@@ -5,7 +5,10 @@ import type {
   CoverageGap,
   GeneratedOption,
   GenerationResult,
+  PlatformTable,
   Requirement,
+  Rule,
+  SpecObservationInput,
 } from "../model/index.ts";
 import {
   selectAnchorCombinations,
@@ -19,7 +22,6 @@ import {
   type ComposedBuildCandidate,
 } from "./components.ts";
 import { convergeBuildBudget, type BudgetConvergenceResult } from "./convergence.ts";
-import { createGenerationSearchPlan, type GenerationSearchPlan } from "./plan.ts";
 
 function numberValue(candidate: { declared: Record<string, unknown> }, field: string): number {
   return Number(candidate.declared[field]);
@@ -128,6 +130,9 @@ export interface GenerationPipelineInput {
   requirement: Requirement;
   cpuGpuCandidates: readonly GenerationCandidateInput[];
   componentCandidates: readonly ComponentCandidateInput[];
+  rules?: Rule[];
+  platformTable?: PlatformTable;
+  specObservations?: readonly SpecObservationInput[];
   now?: string;
 }
 
@@ -136,13 +141,11 @@ export interface GenerationAnalysis {
   anchors: AnchorSelection;
   composition: BuildCompositionResult | null;
   convergence: BudgetConvergenceResult | null;
-  searchPlan: GenerationSearchPlan;
 }
 
 /** F1 主流程，同时保留中间依据供插件三层投影。 */
 export function analyzeGeneration(input: GenerationPipelineInput): GenerationAnalysis {
   const now = input.now ?? "2026-10-21T12:00:00+08:00";
-  const searchPlan = createGenerationSearchPlan(input.requirement, now);
   const anchors = selectAnchorCombinations(input.requirement, input.cpuGpuCandidates, now);
   if (anchors.combinations.length === 0) {
     return {
@@ -158,7 +161,8 @@ export function analyzeGeneration(input: GenerationPipelineInput): GenerationAna
             kind: "insufficientEvidence",
             description: "没有价格与来源完整的 CPU/GPU 锚件组合，无法生成整机方案。",
             affectedItemIndexes: [],
-            remediation: "补充 DSH 搜索到的 CPU/GPU 当前报价、内容页与关键规格后重试。",
+            remediation:
+              "由宿主工具或用户补充 CPU/GPU 候选、规格与来源信息后重试。",
           },
         ],
         requirement: input.requirement,
@@ -166,7 +170,6 @@ export function analyzeGeneration(input: GenerationPipelineInput): GenerationAna
       anchors,
       composition: null,
       convergence: null,
-      searchPlan,
     };
   }
   const composition = composeBuildCandidates(
@@ -174,6 +177,13 @@ export function analyzeGeneration(input: GenerationPipelineInput): GenerationAna
     anchors,
     input.componentCandidates,
     now,
+    {
+      ...(input.rules === undefined ? {} : { rules: input.rules }),
+      ...(input.platformTable === undefined ? {} : { platformTable: input.platformTable }),
+      ...(input.specObservations === undefined
+        ? {}
+        : { specObservations: input.specObservations }),
+    },
   );
   const convergence = convergeBuildBudget(anchors, composition);
   if (convergence.status === "infeasible") {
@@ -187,16 +197,16 @@ export function analyzeGeneration(input: GenerationPipelineInput): GenerationAna
             kind: "insufficientEvidence",
             description:
               composition.missingCategories.length > 0
-                ? `还缺少这些品类的可核实实时报价：${composition.missingCategories.join(
+                ? `还缺少这些品类的候选：${composition.missingCategories.join(
                     "、",
                   )}；未生成完整配置。`
                 : "没有价格完整且兼容的整机候选落在计划预算内；最低观察价已返回，不能编造更便宜方案。",
             affectedItemIndexes: [],
             remediation:
               composition.missingCategories.length > 0
-                ? `继续到京东/淘宝/天猫/拼多多/抖音商城搜索 ${composition.missingCategories.join(
-                    "、",
-                  )} 的当前商品页、品牌型号和 24 小时内价格，再调用 zhuangji_build。`
+                ? `继续补充 ${composition.missingCategories.join(
+                  "、",
+                )} 的型号、规格和来源价格，再调用 zhuangji_build。`
                 : "提高预算、允许价格弹性，或补充搜索更低价且兼容的候选。",
           },
         ],
@@ -205,7 +215,6 @@ export function analyzeGeneration(input: GenerationPipelineInput): GenerationAna
       anchors,
       composition,
       convergence,
-      searchPlan,
     };
   }
   const options = selectTierOptions(convergence);
@@ -228,7 +237,6 @@ export function analyzeGeneration(input: GenerationPipelineInput): GenerationAna
       anchors,
       composition,
       convergence,
-      searchPlan,
     };
   }
   return {
@@ -242,7 +250,6 @@ export function analyzeGeneration(input: GenerationPipelineInput): GenerationAna
     anchors,
     composition,
     convergence,
-    searchPlan,
   };
 }
 

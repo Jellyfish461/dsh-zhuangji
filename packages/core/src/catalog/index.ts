@@ -136,6 +136,7 @@ export type { ExtractedFields, MatchOptions, Thresholds } from "../extract/match
 
 export { validateCatalogParts, validatePart } from "./validate.ts";
 export type { CatalogValidationReport, PartValidation, ValidateOptions } from "./validate.ts";
+export { containsModelText } from "./text-match.ts";
 
 /** 按品类查找第一个已匹配的型号（规则的快捷取件入口） */
 export function findFirstByCategory(c: Catalog, category: CoreCategory): Part | null {

@@ -55,14 +55,12 @@ function cpu(
       memoryTypes: ["DDR5"],
       generation: "Zen5",
     },
-    offer: {
-      sourceId: "amd",
+    reference: {
+      cents: priceCents,
+      capturedAt: TS,
       sourceUrl: "https://item.jd.com/100012043978.html",
-      sourceQuote: `${name} 当前售价 ¥${priceCents / 100}`,
-      authority: "S1-official",
-      priceGrade: "E1",
+      sourceKind: "observation",
       platform: "jd",
-      observedAt: TS,
     },
     ...overrides,
   };
@@ -88,14 +86,12 @@ function gpu(
       powerConnectors: ["8pin", "8pin"],
       tdpW: 250,
     },
-    offer: {
-      sourceId: "nvidia",
+    reference: {
+      cents: priceCents,
+      capturedAt: TS,
       sourceUrl: "https://item.jd.com/100012043978.html",
-      sourceQuote: `${name} 当前售价 ¥${priceCents / 100}`,
-      authority: "S1-official",
-      priceGrade: "E1",
+      sourceKind: "observation",
       platform: "jd",
-      observedAt: TS,
     },
     ...overrides,
   };
@@ -160,43 +156,39 @@ describe("F1-06 CPU/GPU 锚件", () => {
     expect(selection.rejected.some((entry) => entry.reason.includes("显存低于目标"))).toBe(true);
   });
 
-  it("S3、搜索页、缺价和低规格候选带原因拒绝", () => {
-    const s3 = gpu("gpu-s3", 320000, 12, {
-      offer: {
-        sourceId: "aggregator",
-        sourceUrl: "https://item.jd.com/100000000001.html",
-        sourceQuote: "gpu-s3 当前售价 ¥3200",
-        authority: "S3-aggregator",
-        priceGrade: "E3",
+  it("非法 URL、非法时间、缺参考价和低规格候选带原因拒绝", () => {
+    const badUrl = gpu("gpu-bad-url", 320000, 12, {
+      reference: {
+        cents: 320000,
+        capturedAt: TS,
+        sourceUrl: "not-a-url",
+        sourceKind: "observation",
         platform: "jd",
-        observedAt: TS,
       },
     });
-    const searchPage = gpu("gpu-search", 320000, 12, {
-      offer: {
-        sourceId: "search",
-        sourceUrl: "https://www.bing.com/search?q=gpu",
-        sourceQuote: "搜索结果",
-        authority: "S1-official",
-        priceGrade: "E1",
+    const badTime = gpu("gpu-bad-time", 320000, 12, {
+      reference: {
+        cents: 320000,
+        capturedAt: "not-a-time",
+        sourceUrl: "https://item.jd.com/100012043978.html",
+        sourceKind: "observation",
         platform: "jd",
-        observedAt: TS,
       },
     });
-    const noPrice = gpu("gpu-no-price", 320000, 12, { priceCents: null });
+    const noPrice = gpu("gpu-no-price", 320000, 12, { reference: null });
     const weakCpu = cpu("cpu-weak", 150000, 4, 8);
 
     const selection = selectAnchorCombinations(
       requirement(),
-      [s3, searchPage, noPrice, weakCpu],
+      [badUrl, badTime, noPrice, weakCpu],
       TS,
     );
 
     expect(selection.status).toBe("insufficient");
     expect(selection.rejected.map((entry) => entry.reason)).toEqual([
-      "成交价候选只接受 S1-official / S2-curated；S3/unknown 只能作搜索线索",
-      "offer.sourceUrl 不能是搜索结果页",
-      "priceCents 必须是正整数（分）",
+      "参考价页面 URL 非法",
+      "参考价观察时间非法",
+      "缺少参考价观察信息",
       "CPU 低于估算目标：至少 6 核 / 12 线程",
     ]);
   });
@@ -210,7 +202,7 @@ describe("F1-06 CPU/GPU 锚件", () => {
     expect(selection.rejected).toEqual([
       {
         candidate: expensiveGpu,
-        reason: "GPU 报价超过该品类计划上限 368000 分",
+        reason: "GPU 参考价超过该品类计划上限 368000 分",
       },
     ]);
   });

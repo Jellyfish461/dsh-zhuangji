@@ -2,7 +2,7 @@
  * F1-05：按用途做粗略预算分配。
  *
  * 这里产出的是“计划预算/搜索目标”，不是市场价格，也不是最终报价。
- * 真实候选和售价必须由 DSH web_search/web_fetch 返回后，再交给后续成本收敛。
+ * 真实候选与参考价必须由调用方提供观察后，再交给后续成本收敛。
  */
 
 import type { Cents, CoreCategory, Requirement, Usage } from "../model/index.ts";

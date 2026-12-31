@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "PC Build Assistant",
-    "description": "Audit a parts list, compare two builds, or generate one for a budget — with honest unknowns, never invented facts."
+    "description": "Three stateless deterministic tools plus an editable skill: audit, compare, and budget-based build routes with honest unknowns."
   }
 }

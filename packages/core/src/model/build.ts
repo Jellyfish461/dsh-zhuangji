@@ -22,13 +22,6 @@ export interface Build {
   /** 配置单来源，用于报告中的可比性判断 */
   origin: BuildOrigin;
   createdAt: string;
-  /**
-   * F1 生成回执（契约 v1.13）。
-   *
-   * 只有 `zhuangji_build` 真正生成的 Build 才带有效回执；`zhuangji_audit`
-   * 拒绝按 `origin.kind="generated"` 复检没有回执或回执与内容不匹配的配置单。
-   */
-  generationReceipt?: GenerationReceipt | null;
 }
 
 export type BudgetStatus = "feasible" | "tight" | "over" | "infeasible" | "unknown";
@@ -38,14 +31,6 @@ export interface BuildOrigin {
   /** 原始文本，保留以备回溯与人工核对 */
   rawText: string | null;
   label: string | null; // 如 "整机商A"
-}
-
-export interface GenerationReceipt {
-  receiptId: string;
-  issuedAt: string;
-  expiresAt: string;
-  buildHash: string;
-  tool: "zhuangji_build";
 }
 
 export interface BuildItem {

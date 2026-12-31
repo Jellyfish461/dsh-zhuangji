@@ -8,11 +8,13 @@
  * `data/NOTICE.md` 写在 files 里但文件不存在，许可证因此没随包分发）。
  * 这类缺陷不会让任何测试变红，只会在用户装完之后才发现。
  *
- * 检查三件事：
+ * 检查四件事：
  *   ① `files` 里每一项（去掉通配符后）都能在磁盘上找到匹配；
  *   ② `npm pack --dry-run` 的实际清单包含**必须随包分发**的文件；
  *   ③ `dsh-plugin.json`（dsh-std 0.15）的必填字段、id/apiVersion 格式、
  *      `x-display` 引用的 icon/locales 真实存在、permissions 结构合法。
+ *   ④ v3.0 薄插件守卫：只保留三个无状态工具，禁止 v2 会话/回执/CUA/平台适配
+ *      符号和依赖重新进入安装包。
  */
 
 import { execSync } from "node:child_process";
@@ -77,6 +79,45 @@ if (packed.length > 0) {
   }
 }
 
+// —— ④ v3.0 薄插件守卫 ——
+const builtEntry = path.join(PKG_DIR, "lib", "index.js");
+if (existsSync(builtEntry)) {
+  const built = readFileSync(builtEntry, "utf8");
+  const requiredTools = ["zhuangji_audit", "zhuangji_compare", "zhuangji_build"];
+  for (const toolName of requiredTools) {
+    if (!built.includes(toolName)) {
+      fail(`lib/index.js 缺少 v3.0 工具：${toolName}`);
+    }
+  }
+  const forbiddenBuilt = [
+    ["v2 重型工具", /zhuangji_session|zhuangji_capture_spec|zhuangji_capture_offer|zhuangji_action_|zhuangji_finalize/],
+    ["v2 状态对象", /SessionGrant|CaptureReceipt|CheckoutOffer|ActionApproval|MerchantStatement/],
+    ["一次性放行标识", /\bfinalId\b/],
+    ["CUA/浏览器自动化依赖", /@deepseek-ai\/dsh-computer-use|@deepseek-ai\/dsh-cua|@deepseek-ai\/dsh-user-approval|\bplaywright\b|\bdsh-cua\b/],
+  ];
+  for (const [label, pattern] of forbiddenBuilt) {
+    const match = pattern.exec(built);
+    if (match) {
+      fail(`lib/index.js 含禁止的${label}：${match[0]}`);
+    }
+  }
+}
+
+const forbiddenDeps = new Set([
+  "@deepseek-ai/dsh-computer-use",
+  "@deepseek-ai/dsh-cua",
+  "@deepseek-ai/dsh-user-approval",
+  "playwright",
+  "playwright-core",
+]);
+for (const field of ["dependencies", "devDependencies", "peerDependencies", "optionalDependencies"]) {
+  for (const dep of Object.keys(pkg[field] ?? {})) {
+    if (forbiddenDeps.has(dep)) {
+      fail(`package.json 的 ${field} 仍包含 v2 依赖：${dep}`);
+    }
+  }
+}
+
 // —— ③ dsh-plugin.json 结构 ——
 const manifestPath = path.join(PKG_DIR, "dsh-plugin.json");
 if (existsSync(manifestPath)) {
@@ -85,7 +126,6 @@ if (existsSync(manifestPath)) {
   if (m.version !== pkg.version) {
     fail(`版本不一致：package.json=${pkg.version} / dsh-plugin.json=${m.version}`);
   }
-  const builtEntry = path.join(PKG_DIR, "lib", "index.js");
   if (existsSync(builtEntry)) {
     const built = readFileSync(builtEntry, "utf8");
     if (!built.includes(`@${pkg.version}`)) {

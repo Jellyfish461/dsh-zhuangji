@@ -260,11 +260,19 @@ function distinct(values: readonly string[]): string[] {
   return [...new Set(values)].sort();
 }
 
+function atomicUnitIdForItem(item: BuildItem, itemIndex: number): string {
+  const bundleId =
+    typeof item.bundleId === "string" && item.bundleId.trim() !== ""
+      ? item.bundleId.trim()
+      : null;
+  return bundleId ?? `item:${itemIndex}`;
+}
+
 function priceSourceIds(build: Build): string[] {
   return distinct(
     build.items
       .filter((it) => it.priceCents !== null)
-      .flatMap((it) => it.priceRefs.map((r) => r.sourceId)),
+      .flatMap((it) => it.priceRefs.map((ref) => ref.sourceId)),
   );
 }
 
@@ -272,7 +280,7 @@ function priceObservedAts(build: Build): string[] {
   return distinct(
     build.items
       .filter((it) => it.priceCents !== null)
-      .flatMap((it) => it.priceRefs.map((r) => r.observedAt)),
+      .flatMap((it) => it.priceRefs.map((ref) => ref.observedAt)),
   );
 }
 
@@ -293,18 +301,28 @@ function priceAdjustments(a: Build, b: Build): string[] {
     pricedA.some((it) => it.priceRefs.length === 0) ||
     pricedB.some((it) => it.priceRefs.length === 0);
   if (!incomplete && refsMissing) {
-    out.push("价格来源或采集时间未提供：价格不可比；规格仍可比较。");
+    out.push("价格缺少调用方来源引用：价格不可比；规格仍可比较。");
   }
 
   for (const [label, build] of [
     ["A", a],
     ["B", b],
   ] as const) {
-    const priced = build.items.filter((it) => it.priceCents !== null);
-    const sum = sumCents(priced.map((it) => it.priceCents as number));
-    if (sum !== build.knownTotalCents) {
+    const unitPrices = new Map<string, number>();
+    let inconsistent = false;
+    build.items.forEach((item, itemIndex) => {
+      if (item.priceCents === null) return;
+      const unitId = atomicUnitIdForItem(item, itemIndex);
+      const existing = unitPrices.get(unitId);
+      if (existing !== undefined && existing !== item.priceCents) {
+        inconsistent = true;
+      }
+      unitPrices.set(unitId, item.priceCents);
+    });
+    const sum = sumCents([...unitPrices.values()]);
+    if (inconsistent || sum !== build.knownTotalCents) {
       out.push(
-        `${label} 的已知价格合计与逐项求和不一致（合计 ${build.knownTotalCents} 分，逐项 ${sum} 分）：` +
+        `${label} 的已知价格合计与原子结算单元求和不一致（合计 ${build.knownTotalCents} 分，逐单元 ${sum} 分）：` +
           "价格不可比，需先统一价格列口径。",
       );
     }
@@ -691,6 +709,7 @@ export function normalizeComparison(
   a: Build,
   b: Build,
   requirement: Requirement | null,
+  _now?: string,
 ): Normalization {
   const blockedBy = scopeBlockers(a, b);
   const adjustments = [
@@ -1049,7 +1068,9 @@ function directPriceDelta(
   if (aItems[0].item.quantity !== 1 || bItems[0].item.quantity !== 1) return null;
   const priceA = aItems[0].item.priceCents;
   const priceB = bItems[0].item.priceCents;
-  if (priceA === null || priceB === null) return null;
+  if (priceA === null || priceB === null) {
+    return null;
+  }
   return priceB - priceA;
 }
 
@@ -1122,7 +1143,7 @@ export interface ComparisonAnalysis {
 /**
  * 一次计算比较报告与两侧审计，供插件同时投影结论/数据/依据三层。
  *
- * A/B 的规格回执不能共享同一个 `specObservations` 数组，否则同字段证据会串到另一侧。
+ * A/B 的规格观察不能共享同一个 `specObservations` 数组，否则同字段证据会串到另一侧。
  * 兼容旧调用：省略 ctxB 时两侧仍使用同一个上下文。
  */
 export function analyzeComparison(
@@ -1131,7 +1152,7 @@ export function analyzeComparison(
   ctxA: ReportContext,
   ctxB: ReportContext = ctxA,
 ): ComparisonAnalysis {
-  const normalization = normalizeComparison(a, b, ctxA.requirement);
+  const normalization = normalizeComparison(a, b, ctxA.requirement, ctxA.now);
   const audits = {
     a: auditBuild(a, ctxA),
     b: auditBuild(b, ctxB),

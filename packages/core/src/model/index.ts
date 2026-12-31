@@ -13,3 +13,4 @@ export type * from "./rule.ts";
 export type * from "./report.ts";
 export type * from "./contracts.ts";
 export type * from "./generation.ts";
+export type * from "./stateless.ts";

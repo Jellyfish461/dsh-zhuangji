@@ -40,15 +40,13 @@ function requirement(overrides: Partial<Requirement> = {}): Requirement {
   };
 }
 
-function offer(name: string, priceCents: number) {
+function reference(priceCents: number) {
   return {
-    sourceId: "official-shop",
+    cents: priceCents,
+    capturedAt: TS,
     sourceUrl: "https://item.jd.com/100012043978.html",
-    sourceQuote: `${name} 当前售价 ¥${priceCents / 100}`,
-    authority: "S2-curated" as const,
-    priceGrade: "E2" as const,
+    sourceKind: "observation" as const,
     platform: "jd" as const,
-    observedAt: TS,
   };
 }
 
@@ -67,7 +65,7 @@ const cpu: GenerationCandidateInput = {
     memoryTypes: ["DDR5"],
     generation: "Zen5",
   },
-  offer: offer("cpu", 150000),
+  reference: reference(150000),
 };
 
 const gpu: GenerationCandidateInput = {
@@ -84,7 +82,7 @@ const gpu: GenerationCandidateInput = {
     powerConnectors: ["8pin", "8pin"],
     tdpW: 250,
   },
-  offer: offer("gpu", 320000),
+  reference: reference(320000),
 };
 
 function motherboard(overrides: Record<string, unknown> = {}): ComponentCandidateInput {
@@ -103,7 +101,7 @@ function motherboard(overrides: Record<string, unknown> = {}): ComponentCandidat
       m2Slots: 2,
       hasFrontUsbC: true,
     },
-    offer: offer("motherboard", 70000),
+    reference: reference(70000),
     ...overrides,
   };
 }
@@ -123,7 +121,7 @@ function memory(overrides: Record<string, unknown> = {}): ComponentCandidateInpu
       speedMts: 6000,
       casLatency: 30,
     },
-    offer: offer("memory", 60000),
+    reference: reference(60000),
     ...overrides,
   };
 }
@@ -140,7 +138,7 @@ function storage(overrides: Record<string, unknown> = {}): ComponentCandidateInp
       capacityGb: 1000,
       pcieVersion: 4,
     },
-    offer: offer("storage", 50000),
+    reference: reference(50000),
     ...overrides,
   };
 }
@@ -159,7 +157,7 @@ function psu(overrides: Record<string, unknown> = {}): ComponentCandidateInput {
       lengthMm: 150,
       connectors: ["8pin", "8pin", "8pin"],
     },
-    offer: offer("psu", 60000),
+    reference: reference(60000),
     ...overrides,
   };
 }
@@ -178,7 +176,7 @@ function cooler(overrides: Record<string, unknown> = {}): ComponentCandidateInpu
       radiatorSizeMm: null,
       supportedSockets: ["AM5"],
     },
-    offer: offer("cooler", 35000),
+    reference: reference(35000),
     ...overrides,
   };
 }
@@ -197,7 +195,7 @@ function pcCase(overrides: Record<string, unknown> = {}): ComponentCandidateInpu
       radiatorSupport: [240, 360],
       includedFans: 3,
     },
-    offer: offer("case", 25000),
+    reference: reference(25000),
     ...overrides,
   };
 }
@@ -247,7 +245,8 @@ describe("F1-07 其余件组合与 H 级硬剪", () => {
     expect(candidate.build.totalIsComplete).toBe(true);
     expect(candidate.build.budgetStatus).toBe("feasible");
     expect(candidate.audit.build.id).toBe("generated-f1-1");
-    expect(candidate.build.items[0].priceRefs[0].grade).toBe("E2");
+    expect(candidate.build.items[0].priceRefs).toEqual([]);
+    expect(candidate.build.items[0].priceRefs).toEqual([]);
   });
 
   it("CPU 插槽不匹配直接剪掉", () => {
@@ -352,7 +351,7 @@ describe("F1-07 其余件组合与 H 级硬剪", () => {
         ...base,
         rawText: `${base.rawText}-${index}`,
         priceCents,
-        offer: offer(`${base.category}-${index}`, priceCents),
+        reference: reference(priceCents),
       }));
     const inputs = [
       ...variants(motherboard(), [69000, 70000, 71000, 72000]),
@@ -432,13 +431,13 @@ describe("F1-09 预算收敛", () => {
       ...cpu,
       rawText: "AMD Ryzen 7 9800X3D",
       priceCents: 160000,
-      offer: offer("cpu-b", 160000),
+      reference: reference(160000),
     };
     const gpuB: GenerationCandidateInput = {
       ...gpu,
       rawText: "RTX 5070 Ti",
       priceCents: 340000,
-      offer: offer("gpu-b", 340000),
+      reference: reference(340000),
     };
     const anchors = selectAnchorCombinations(req, [cpu, cpuB, gpu, gpuB], TS);
     const builds = composeBuildCandidates(req, anchors, [
@@ -523,20 +522,20 @@ describe("F1-10 1–3 档生成输出", () => {
       rawText: "16 核 CPU",
       priceCents: 160000,
       declared: { ...cpu.declared, cores: 16, threads: 32 },
-      offer: offer("cpu-strong", 160000),
+      reference: reference(160000),
     };
     const gpuWeak: GenerationCandidateInput = {
       ...gpu,
       rawText: "12GB 显卡",
       priceCents: 280000,
-      offer: offer("gpu-weak", 280000),
+      reference: reference(280000),
     };
     const gpuStrong: GenerationCandidateInput = {
       ...gpu,
       rawText: "16GB 显卡",
       priceCents: 360000,
       declared: { ...gpu.declared, vramGb: 16 },
-      offer: offer("gpu-strong", 360000),
+      reference: reference(360000),
     };
 
     const result = generateBuildOptions({
