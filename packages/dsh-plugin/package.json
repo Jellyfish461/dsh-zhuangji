@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-zhuangji",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "装机辅助 v3.0：三个无状态确定性工具 + 可编辑 skill（体检 / 比较 / 按预算生成）",
   "type": "module",
   "main": "lib/index.js",
@@ -36,9 +36,9 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.2.1",
-    "@deepseek-ai/dsh-skill": "^0.3.0-rc.3",
-    "@deepseek-ai/dsh-tools": "^0.3.0-rc.3",
-    "@deepseek-ai/dsh-util-values": "^0.3.0-rc.3"
+    "@deepseek-ai/dsh-skill": "^0.3.0-rc.3 || ^0.4.0-rc.2",
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.3 || ^0.4.0-rc.2",
+    "@deepseek-ai/dsh-util-values": "^0.3.0-rc.3 || ^0.4.0-rc.2"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/cordis": {
@@ -73,6 +73,6 @@
   },
   "engines": {
     "node": ">=20",
-    "dsh": "^0.3.0-rc.3"
+    "dsh": "^0.3.0-rc.3 || ^0.4.0-rc.2"
   }
 }

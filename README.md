@@ -2,7 +2,7 @@
 
 一个给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）使用的电脑配置插件。
 
-当前版本：**v3.0.0** · 目标 DSH：`0.3.0-rc.3`。
+当前版本：**v3.0.1** · 支持 DSH：`0.3.0-rc.3` / `0.4.0-rc.2`。
 
 ## 功能
 
@@ -23,11 +23,11 @@
 
 ### 从 GitHub Release 安装
 
-下载 [v3.0.0 安装包](https://github.com/Jellyfish461/dsh-zhuangji/releases/download/v3.0.0/dsh-plugin-zhuangji-3.0.0.tgz)，
+下载 [v3.0.1 安装包](https://github.com/Jellyfish461/dsh-zhuangji/releases/download/v3.0.1/dsh-plugin-zhuangji-3.0.1.tgz)，
 然后在 DSH 的 **插件 → 添加插件 → 安装第三方插件** 中填写安装包的绝对路径或下载链接：
 
 ```text
-https://github.com/Jellyfish461/dsh-zhuangji/releases/download/v3.0.0/dsh-plugin-zhuangji-3.0.0.tgz
+https://github.com/Jellyfish461/dsh-zhuangji/releases/download/v3.0.1/dsh-plugin-zhuangji-3.0.1.tgz
 ```
 
 ### 从 DSH 插件市场安装
@@ -39,7 +39,7 @@ https://github.com/Jellyfish461/dsh-zhuangji/releases/download/v3.0.0/dsh-plugin
 https://github.com/Jellyfish461/dsh-zhuangji
 ```
 
-3. 搜索“装机辅助”，确认来源后安装 `3.0.0`。
+3. 搜索“装机辅助”，确认来源后安装 `3.0.1`。
 
 ## 包清单
 

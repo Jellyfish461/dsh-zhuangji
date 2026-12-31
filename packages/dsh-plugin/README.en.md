@@ -18,7 +18,7 @@ The plugin does not own login sessions, cookies, browser profiles, CUA bridges, 
 adapters, or purchasing state machines. It never submits orders, pays, enrolls in
 memberships, or modifies accounts.
 
-## Current shape (v3.0.0)
+## Current shape (v3.0.1)
 
 | Component | Purpose |
 |---|---|
@@ -33,7 +33,7 @@ All three tools are stateless, have no fixed call order, and return missing data
 
 ## Install (DSH desktop)
 
-Target host: DSH `0.3.0-rc.3` / Cordis `4.2.1` / Schemastery `3.20.1`.
+Supported hosts: DSH `0.3.0-rc.3` (Cordis `4.2.1`) and DSH `0.4.0-rc.2` (Cordis `4.3.0`).
 
 ```bash
 pnpm install
@@ -47,7 +47,7 @@ Or pack first:
 pnpm --filter dsh-plugin-zhuangji build
 cd packages/dsh-plugin
 pnpm pack --pack-destination ../../dist
-dsh plugin --profile desktop add ../../dist/dsh-plugin-zhuangji-3.0.0.tgz
+dsh plugin --profile desktop add ../../dist/dsh-plugin-zhuangji-3.0.1.tgz
 ```
 
 Restart DSH and confirm that the plugin manager shows **PC Build Assistant** and only the

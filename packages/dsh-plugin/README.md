@@ -13,7 +13,7 @@ v3.0 采用**薄工具 + 可编辑 skill**：
 插件不自建登录会话、Cookie、浏览器配置、CUA 桥、平台适配器或采购状态机，不自动下单、
 支付、开会员或修改账户。
 
-## 当前形态（v3.0.0）
+## 当前形态（v3.0.1）
 
 | 组件 | 说明 |
 |---|---|
@@ -28,7 +28,7 @@ v3.0 采用**薄工具 + 可编辑 skill**：
 
 ## 安装（DSH 桌面版）
 
-目标宿主：DSH `0.3.0-rc.3` / Cordis `4.2.1` / Schemastery `3.20.1`。
+支持宿主：DSH `0.3.0-rc.3`（Cordis `4.2.1`）与 DSH `0.4.0-rc.2`（Cordis `4.3.0`）。
 
 ```bash
 pnpm install
@@ -42,7 +42,7 @@ dsh plugin --profile desktop add D:\dsh-zhuangji\packages\dsh-plugin
 pnpm --filter dsh-plugin-zhuangji build
 cd packages/dsh-plugin
 pnpm pack --pack-destination ../../dist
-dsh plugin --profile desktop add ../../dist/dsh-plugin-zhuangji-3.0.0.tgz
+dsh plugin --profile desktop add ../../dist/dsh-plugin-zhuangji-3.0.1.tgz
 ```
 
 安装后重启 DSH，确认插件管理器显示「装机辅助」且工具列表只有上述三个工具。
