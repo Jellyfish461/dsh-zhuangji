@@ -34,8 +34,8 @@
         "zh": "装机辅助"
       },
       "description": {
-        "en": "Deterministic PC build audit, comparison, and budget-route tools with an editable workflow skill.",
-        "zh": "确定性的电脑配置体检、比较与预算选配工具，搭配可编辑流程 skill。"
+        "en": "Understand a build, compare two options, and pick parts to a budget—with deterministic checks for compatibility, price, and unknowns.",
+        "zh": "看懂配置、比较方案、按预算定配置；兼容性、价格和未知项都由确定性规则算清楚。"
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iNiIgeT0iMTQiIHdpZHRoPSI1MiIgaGVpZ2h0PSIzNiIgcng9IjQiIGZpbGw9IiMyYjZjYjAiLz4KICA8cmVjdCB4PSIxMiIgeT0iMjAiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxMiIgcng9IjIiIGZpbGw9IiNlMmU4ZjAiLz4KICA8cmVjdCB4PSIzNCIgeT0iMjAiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxMiIgcng9IjIiIGZpbGw9IiNlMmU4ZjAiLz4KICA8cmVjdCB4PSIxMiIgeT0iMzYiIHdpZHRoPSI0MCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iIzkwY2RmNCIvPgogIDxjaXJjbGUgY3g9IjQ2IiBjeT0iNDYiIHI9IjEwIiBmaWxsPSIjNDhiYjc4IiBzdHJva2U9IiMxYTIwMmMiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxwYXRoIGQ9Ik00MSA0Nmw0IDQgNy04IiBmaWxsPSJub25lIiBzdHJva2U9IiMxYTIwMmMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=",
       "author": "Jellyfish461",
@@ -61,12 +61,12 @@
       },
       "versions": [
         {
-          "version": "3.0.1",
-          "publishTimestamp": 1798719050,
+          "version": "3.0.2",
+          "publishTimestamp": 1798720663,
           "source": {
             "type": "git",
             "url": "https://github.com/Jellyfish461/dsh-zhuangji",
-            "commit": "70fd6a04d8b1fb7f8a78d4f46fe74ac3624aba5c",
+            "commit": "d3ff959ec727e6c05a2e1a79c8ec8e8acbfedc6f",
             "path": "packages/dsh-plugin"
           },
           "engines": {
