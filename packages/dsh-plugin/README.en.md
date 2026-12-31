@@ -1,35 +1,48 @@
 # dsh-plugin-zhuangji — PC Build Assistant
 
-Helps people who are **not** hardware experts settle on a PC build:
-**F3 build audit · F2 build comparison · F1 budget-based build routes**.
+A PC build plugin for people who are not hardware experts. It helps you understand a build, compare two options fairly, and turn a budget into a machine you can actually buy—while keeping the evidence and unknowns visible.
 
-v3.0 is a **thin tool surface plus an editable skill**:
+## Three core capabilities
 
-- The plugin registers only three stateless deterministic tools:
-  `zhuangji_audit`, `zhuangji_compare`, and `zhuangji_build`.
-- It registers one editable default `zhuangji` skill that describes workflow and
-  explanation style only.
-- Web, product, specification, and price retrieval is performed by DSH host tools
-  (computer use, `web_search` / `web_fetch`) and by asking the user.
-- Compatibility, budget arithmetic, bundle accounting, candidate ranking, and rule
-  evaluation are all deterministic `core` code.
+### Check a build
 
-The plugin does not own login sessions, cookies, browser profiles, CUA bridges, platform
-adapters, or purchasing state machines. It never submits orders, pays, enrolls in
-memberships, or modifies accounts.
+Paste in a parts list and get the compatibility problems, power and clearance risks, budget status, and missing details that still need confirmation.
 
-## Current shape (v3.0.1)
+Results are split into conclusions, data, and evidence, so you can start with the verdict and drill into the rules and source values. Tool: `zhuangji_audit`.
+
+### Compare two builds
+
+Put two builds on the same footing and see where the price difference actually goes: which upgrades are worth it, which changes are redundant, and how much room each option leaves for future upgrades.
+
+Unknowns never become a fake tie. The comparison keeps conditional advice: what has to be true to choose A, what has to be true to choose B, and which facts are still missing. Tool: `zhuangji_compare`.
+
+### Build to a budget
+
+Describe the use case, budget, existing parts, and preferences. The plugin combines them with candidates and prices retrieved by DSH to produce one to three adjustable build routes.
+
+Each route explains part choices, budget usage, compatibility checks, and unverified items; you can keep adjusting price, appearance, or performance and ask for a new result. Tool: `zhuangji_build`.
+
+## How it works
+
+- All three tools are stateless deterministic code, with no session binding or fixed call order.
+- Prices, budget arithmetic, compatibility, bundle accounting, candidate ranking, and rules are computed by `core`.
+- Web, product, specification, and price retrieval is handled by DSH host tools (computer use, `web_search` / `web_fetch`) and by asking the user.
+- The plugin registers an editable default `zhuangji` skill that describes workflow and explanation style only.
+- Missing data is returned as `null`, `CoverageGap`, or `unverified`; nothing is guessed or silently skipped.
+- The plugin does not own login sessions, cookies, browser profiles, CUA bridges, platform adapters, or purchasing state machines. It never submits orders, pays, enrolls in memberships, or modifies accounts.
+
+## Current shape (v3.0.2)
 
 | Component | Purpose |
 |---|---|
-| `zhuangji_audit` | F3 audit: validate a lightweight Build and return rules, budget, gaps, and unverified observations |
-| `zhuangji_compare` | F2 comparison: isolated A/B observations, per-part diffs, conditional advice, upgrade paths |
-| `zhuangji_build` | F1 budget routes: deterministic pruning, lowest-offer selection, bundle accounting, 1–3 routes |
+| `zhuangji_audit` | Build check: validate a lightweight Build and return rules, budget, gaps, and unverified observations |
+| `zhuangji_compare` | Build comparison: isolated A/B observations, per-part diffs, conditional advice, upgrade paths |
+| `zhuangji_build` | Budget routes: deterministic pruning, lowest-offer selection, bundle accounting, 1–3 routes |
 | `zhuangji` skill | Editable workflow instructions; users may modify, replace, or add their own skill |
 | Catalogue | **No SKU catalogue is shipped.** Specs and prices come only from caller observations or user input |
 
-All three tools are stateless, have no fixed call order, and return missing data as `null`,
-`CoverageGap`, or `unverified`.
+The three tools can be used independently or combined as needed; missing information is always
+made explicit.
 
 ## Install (DSH desktop)
 
@@ -47,7 +60,7 @@ Or pack first:
 pnpm --filter dsh-plugin-zhuangji build
 cd packages/dsh-plugin
 pnpm pack --pack-destination ../../dist
-dsh plugin --profile desktop add ../../dist/dsh-plugin-zhuangji-3.0.1.tgz
+dsh plugin --profile desktop add ../../dist/dsh-plugin-zhuangji-3.0.2.tgz
 ```
 
 Restart DSH and confirm that the plugin manager shows **PC Build Assistant** and only the

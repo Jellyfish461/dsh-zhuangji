@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-zhuangji",
-  "version": "3.0.1",
-  "description": "装机辅助 v3.0：三个无状态确定性工具 + 可编辑 skill（体检 / 比较 / 按预算生成）",
+  "version": "3.0.2",
+  "description": "装机辅助：看懂配置、比较方案、按预算定配置。",
   "type": "module",
   "main": "lib/index.js",
   "icon": "./icon.svg",

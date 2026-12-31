@@ -7843,7 +7843,7 @@ function createCompareTool() {
 }
 
 // src/version.ts
-var PLUGIN_VERSION = "dsh-plugin-zhuangji@3.0.1";
+var PLUGIN_VERSION = "dsh-plugin-zhuangji@3.0.2";
 
 // src/index.ts
 var name = "zhuangji";

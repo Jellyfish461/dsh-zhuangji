@@ -49,7 +49,7 @@ describe("V3 薄插件壳", () => {
 
     expect(name).toBe("zhuangji");
     expect(inject).toEqual(["tools", "skills"]);
-    expect(PLUGIN_VERSION).toBe("dsh-plugin-zhuangji@3.0.1");
+    expect(PLUGIN_VERSION).toBe("dsh-plugin-zhuangji@3.0.2");
     expect([...tools.keys()]).toEqual([
       "zhuangji_audit",
       "zhuangji_compare",
