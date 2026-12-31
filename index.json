@@ -61,16 +61,16 @@
       },
       "versions": [
         {
-          "version": "3.0.0",
-          "publishTimestamp": 1798718547,
+          "version": "3.0.1",
+          "publishTimestamp": 1798719050,
           "source": {
             "type": "git",
             "url": "https://github.com/Jellyfish461/dsh-zhuangji",
-            "commit": "bf6249e3eec1d794374f95b92aa616617f354670",
+            "commit": "70fd6a04d8b1fb7f8a78d4f46fe74ac3624aba5c",
             "path": "packages/dsh-plugin"
           },
           "engines": {
-            "dsh": "^0.3.0-rc.3"
+            "dsh": "^0.3.0-rc.3 || ^0.4.0-rc.2"
           }
         }
       ]
